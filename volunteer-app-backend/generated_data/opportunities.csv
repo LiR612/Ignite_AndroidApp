@@ -1,0 +1,801 @@
+id,organisation_id,title,skills_required,cause,commitment_type
+c3516d90-e65f-4f36-94dc-c597b4b71e39,59b6d2dc-546c-4ece-964a-d6fd7570cf3c,Leadership Volunteer Role,"['Leadership', 'Information Technology', 'Research']",Food Security,ongoing
+771a4a80-5833-44d5-9332-d1bb27c3719a,c7baa6a4-1425-427e-b10f-7d40369e8567,Accounting Volunteer Role,['Accounting'],Animals,one-time
+1ba42596-3401-461b-a336-3e7a8648f5dc,b2feb518-65fc-45aa-b39d-f3ef33152c8e,Organizational Design Volunteer Role,['Organizational Design'],Sustainability,ongoing
+67750ecd-285d-416a-98ed-af4275b30ac4,158c21b2-4ccf-4b0c-b6c6-4294d378acb1,Mentoring Volunteer Role,['Mentoring'],Gender Equality,one-time
+16e20e4b-271c-4d4d-8b39-812b7d8a8103,9b3330cd-5787-4052-8151-9b9e7bbcd927,Community Event Organizer,"['Management', 'Communications', 'Event Planning']",Community Development,one-time
+8d757207-9ba4-4625-b326-67f5dff46311,dc146958-fa9b-49b6-92fd-7fa45f936c39,Communications Volunteer Role,"['Communications', 'Crisis Management']",Health,one-time
+556f948d-0a6d-4f9a-bbd1-b2751777b5b1,86e87ab1-d7cf-406f-a4d4-f71f197027e2,Entrepreneurship Volunteer Role,['Entrepreneurship'],Homelessness,ongoing
+f7e84143-1b07-473c-b060-11b35382f9fa,1fef3fc5-abf2-476b-9d6e-85823c412a7b,Elder Care Support Volunteer,"['Search Engine Marketing', 'Caregiving', 'Organizational Design']",Health,one-time
+635b345e-c166-47db-a138-298df43bcaf1,ded26183-7006-4a0c-b2ab-9a595f35348c,Accounting Volunteer Role,['Accounting'],Education,one-time
+3722bdeb-1fa6-4d2a-8c4a-c30a65c81746,aa3e3b0f-4f80-428c-8bf8-765f0e0f72bf,Artificial Intelligence Volunteer Role,"['Artificial Intelligence', 'Social Media', 'Graphic Design']",Sustainability,ongoing
+5b36b4df-da9d-4dfe-b38f-596ce68edcda,47f15688-ea82-45db-a1e8-369ca992a3d9,Translation/Interpretation Volunteer Role,"['Translation/Interpretation', 'Human Resources']",Literacy,ongoing
+e723d40e-14e8-47f7-b4ff-b7b3b53cb37c,d25bf555-2d8c-4b41-92f3-8b8b4c361aff,Organizational Design Volunteer Role,['Organizational Design'],Sports & Recreation,ongoing
+b5e047b3-6e5c-4e38-8e4a-a3eb889cb6fa,3b4151b1-d059-44bc-a3bd-b6fbd7d6d02c,Event Media Coverage Assistant,"['Digital Marketing', 'Photography, Video and Sound']",Arts & Culture,ongoing
+c5d1793d-12b2-4cef-832c-0959bbe12be7,f4b60259-cedd-46eb-a6f6-696b7ad9d03d,Artificial Intelligence Volunteer Role,"['Artificial Intelligence', 'Organizational Design', 'Strategy Consulting']",Mental Health,one-time
+f8e6dfdf-87f7-4622-bfc1-01d298c37fc1,8fbf7dc0-b64d-4a18-9ece-6424583ec653,Animal Care/Handling Volunteer Role,['Animal Care/Handling'],Disaster Relief,ongoing
+36be77e2-bd24-4928-839d-c7ac8bf62599,ede83a1b-ada1-4277-abb9-295fa0899737,Counseling/Mental Health Support Volunteer Role,"['Counseling/Mental Health Support', 'Data Analysis', 'General Labour']",Arts & Culture,ongoing
+b6f1f27a-f6f5-4382-96fe-9e23ac48ccdc,ef085e07-dc92-4066-963a-23912b48cf9b,General Labour Volunteer Role,"['General Labour', 'Business Development']",Disaster Relief,one-time
+b5b0d2d8-8f5c-4180-8a80-e6b280a12f76,5ba3c888-e3b1-440e-89a0-81c370458340,Organizational Design Volunteer Role,"['Organizational Design', 'Animal Care/Handling']",Elder Care,ongoing
+e6d1c812-452c-4cd8-abb3-d5e9e846388f,8959bb30-4b85-4cea-8caf-ecc4e51569e9,Communications Volunteer Role,['Communications'],Peace and Justice,ongoing
+c90da8cf-9254-4e24-ae49-6f58f406ea19,8f8a12a9-c82c-4575-a7de-e35c39a52e2d,Community Education Facilitator,"['Project Management', 'Teaching/Tutoring', 'Cooking/Food Preparation']",Wildlife Conservation,one-time
+5a4a9641-9042-48d2-9f7b-19b515e6db30,b2feb518-65fc-45aa-b39d-f3ef33152c8e,Community Education Facilitator,"['Teaching/Tutoring', 'Research']",Sustainability,one-time
+dc22cac5-6237-46bb-9352-cd49acac3969,8ae9d327-6b2a-4c5d-bf33-f9360efc68c8,Translation/Interpretation Volunteer Role,"['Translation/Interpretation', 'Branding', 'First Aid/Medical']",Gender Equality,ongoing
+be8830c8-7b34-45fd-97d5-037e8b23072b,aa3e3b0f-4f80-428c-8bf8-765f0e0f72bf,Event Media Coverage Assistant,"['Event Planning', 'Photography, Video and Sound', 'Talent Recruitment']",Sustainability,one-time
+2bd26a20-6596-4fc9-8afa-cdc5d8840711,9c6f9e9c-3305-49f4-aa55-4d5c68f89ab4,Artificial Intelligence Volunteer Role,"['Artificial Intelligence', 'Mentoring', 'First Aid/Medical']",Elder Care,ongoing
+509d6265-6bf8-4d5a-b429-6ff34fd2bbb7,7692910a-a6a9-436b-ae1f-550bf6afae32,Leadership Volunteer Role,['Leadership'],Climate,ongoing
+cbf5b01b-28cc-44c7-b0f6-eefdf8051377,b5708e40-f039-47a0-b910-679ef9fef118,Digital Marketing Volunteer Role,"['Digital Marketing', 'Finance']",Youth Empowerment,one-time
+1da82d75-06f7-45e7-9852-bd58a3c482b2,6b8fc711-fecd-41f7-9246-e6f83b49ff10,Event Media Coverage Assistant,"['Photography, Video and Sound', 'Writing', 'Branding']",Youth Empowerment,one-time
+3830ad6f-52f2-4126-8a01-aa42b2f2157f,47d4f77f-310d-4881-8b52-3720415343e6,Cooking/Food Preparation Volunteer Role,"['Cooking/Food Preparation', 'Counseling/Mental Health Support']",Youth Empowerment,one-time
+1aa83076-b00c-4fe0-9ebd-9cc6ee482471,6ff1705c-dffb-45a3-82a8-42555aa267f0,Search Engine Marketing Volunteer Role,"['Search Engine Marketing', 'Organizational Design']",Wildlife Conservation,ongoing
+1fa4ed0e-04bf-47b8-8d97-bcc87e829687,84aad6c8-a641-4bfa-8ce1-25926c4d5815,Business Development Volunteer Role,"['Business Development', 'Management', 'Writing']",Education,ongoing
+c09e48a3-cf48-45ed-a412-f88628fdf644,950a5e48-2fcb-4f70-9c3f-38089e3ec02b,Construction/Carpentry Volunteer Role,"['Construction/Carpentry', 'Accounting', 'Human Resources']",Refugee Support,ongoing
+8732b453-5962-4ee4-b7bd-ccf0d9a6fe18,b98f459c-0284-4090-b1df-ff0e363fb534,Community Event Organizer,"['Information Technology', 'Event Planning', 'Legal Assistance']",Mental Health,ongoing
+ecd079fd-bb77-428c-871f-fbe9e711b9a6,d25bf555-2d8c-4b41-92f3-8b8b4c361aff,Volunteer Web Developer for NGO,"['Finance', 'Web Development']",Sports & Recreation,ongoing
+93a330f0-04dd-460c-9516-1109418c3a16,c7baa6a4-1425-427e-b10f-7d40369e8567,General Labour Volunteer Role,"['General Labour', 'Gardening/Agriculture', 'First Aid/Medical']",Animals,ongoing
+80990c44-9bc1-4ed4-ab18-115c21009982,17699a46-920e-4545-b8e3-b2bcf0838258,Organizational Design Volunteer Role,"['Organizational Design', 'Management']",Community Development,one-time
+17fbe48c-2c71-4099-b892-2dc8f6d645aa,fc6937c9-ae65-4fab-bcd6-e1dc84429b4a,Graphic Design Volunteer Role,"['Graphic Design', 'Sports Coaching']",Elder Care,ongoing
+dd36dfde-1cb0-4162-89d5-a99b3754c74c,6b8fc711-fecd-41f7-9246-e6f83b49ff10,Music / Arts Volunteer Role,"['Music / Arts', 'Research', 'Management']",Youth Empowerment,one-time
+89098e65-8e9a-473a-93b9-957a8f199b96,7692910a-a6a9-436b-ae1f-550bf6afae32,Strategy Consulting Volunteer Role,"['Strategy Consulting', 'Sales']",Climate,ongoing
+ad2b7d99-0c68-4538-a80b-e8c5be06e693,bae2d091-4771-458c-a170-56498842e09f,General Labour Volunteer Role,"['General Labour', 'Database Administration']",Food Security,one-time
+7d918cfb-b88f-45e8-b3e9-f07d60439fd0,2b3f7498-ac96-4108-99b0-97d458305460,Information Technology Volunteer Role,"['Information Technology', 'Crisis Management']",Disability Support,one-time
+078df8f3-3e93-4a3d-b761-2046597228c6,17699a46-920e-4545-b8e3-b2bcf0838258,Management Volunteer Role,"['Management', 'Animal Care/Handling']",Community Development,one-time
+dd48596e-7cd2-454f-bc36-bc634f1abd58,02818c1d-66f9-4a6e-bb50-ff3df036aea3,Engineering Volunteer Role,"['Engineering', 'Organizational Design', 'Counseling/Mental Health Support']",Education,ongoing
+c13611ee-8129-4dea-9153-e97bcca93770,96b88269-14e8-4420-bba3-ea67b9d77a84,Mentoring Volunteer Role,"['Mentoring', 'Strategy Consulting', 'Leadership']",Human Rights,one-time
+bb277fee-2a32-4093-a8e1-410e5b1a7001,d5354639-cc74-427b-8c08-80a9b27384eb,Elder Care Support Volunteer,"['Finance', 'Construction/Carpentry', 'Caregiving']",Sports & Recreation,ongoing
+830cf900-82d3-4119-ae99-143feb694560,b98f459c-0284-4090-b1df-ff0e363fb534,Research Volunteer Role,['Research'],Mental Health,one-time
+fa469ab7-f9dc-4d9e-bd5d-6b7a2e3d156b,2a0a9266-2506-4366-b81d-5f1e0a1eec08,Management Volunteer Role,['Management'],Literacy,ongoing
+d1d876b2-1b7c-446e-8a6a-9d38cb3663d6,96b88269-14e8-4420-bba3-ea67b9d77a84,Gardening/Agriculture Volunteer Role,"['Gardening/Agriculture', 'Search Engine Marketing', 'Mentoring']",Human Rights,ongoing
+b76d23f5-07be-4879-94e8-052f9dbabcda,f4b60259-cedd-46eb-a6f6-696b7ad9d03d,Research Volunteer Role,"['Research', 'Branding', 'Digital Marketing']",Mental Health,ongoing
+0dd180c6-8bb3-4f75-a5ac-810e46c8e7be,d25bf555-2d8c-4b41-92f3-8b8b4c361aff,Counseling/Mental Health Support Volunteer Role,"['Counseling/Mental Health Support', 'Strategy Consulting']",Sports & Recreation,one-time
+e54e6e45-8f1e-4a9d-b3ca-6286eb924282,a7ec1c3e-7f8c-44e7-962d-5f22616c6dbc,Research Volunteer Role,"['Research', 'Mentoring', 'Public Relations']",Peace and Justice,ongoing
+dd2c3f0b-772a-43b4-8162-b9b2b1c297b8,b7a6cc25-a9c7-4691-a809-b2c2e5ed455c,Construction/Carpentry Volunteer Role,"['Construction/Carpentry', 'Sports Coaching', 'Information Technology']",Rural Development,one-time
+cd48ebae-b18f-44df-8e20-7c7527cd67c3,5a36a65c-cc5a-4af4-9e0e-fc51aa19ba12,Sales Volunteer Role,"['Sales', 'Marketing', 'Project Management']",Education,ongoing
+2eb87e6d-8631-40fc-bd1b-c584a7354ffc,3d7abbf8-8097-49e7-a005-26b419a676ea,Sales Volunteer Role,['Sales'],Mental Health,one-time
+0e69da3c-3022-4b63-a22e-7e0cbda218ff,e6c0a64f-f056-485d-9c93-f29d90673290,Research Volunteer Role,"['Research', 'Sports Coaching', 'Search Engine Marketing']",Animals,one-time
+dc0bf21e-e8f0-4b2d-99a6-ffb08b470b1a,ded26183-7006-4a0c-b2ab-9a595f35348c,Construction/Carpentry Volunteer Role,"['Construction/Carpentry', 'First Aid/Medical']",Education,ongoing
+764a02e1-f033-4c15-84f8-421a93142c17,3d7abbf8-8097-49e7-a005-26b419a676ea,Elder Care Support Volunteer,"['Training', 'Marketing', 'Caregiving']",Mental Health,one-time
+60e8c5e4-ec4c-4cfe-abeb-604e7c449b7a,9f711f1c-79b0-4bdf-a75d-4afb370c4696,Business Development Volunteer Role,['Business Development'],Health,ongoing
+46db7ef1-257b-4d98-9bb7-7f0df568b02c,6e84b386-3813-4ae0-bd05-12be72e20055,Legal Assistance Volunteer Role,['Legal Assistance'],Disability Support,one-time
+05086a50-3af9-4079-925d-ef4e7596a512,e3fa15d7-1b74-4ce9-98eb-4e50fdb4b8d7,Artificial Intelligence Volunteer Role,"['Artificial Intelligence', 'Marketing']",Peace and Justice,ongoing
+033f7a1f-8cf1-44b0-8eba-3ba8f86842e3,6e84b386-3813-4ae0-bd05-12be72e20055,Research Volunteer Role,['Research'],Disability Support,ongoing
+27d47425-69dd-4515-897e-3870f1153d3f,995e67bd-0e24-45ed-9a92-c780d306439d,Entrepreneurship Volunteer Role,"['Entrepreneurship', 'Graphic Design', 'Counseling/Mental Health Support']",Environment,one-time
+bd9f70d8-fd95-427a-bc39-38ae23a80844,79b7d830-f52a-4633-99ef-328a55a0bd75,Volunteer Web Developer for NGO,"['Construction/Carpentry', 'Web Development', 'Event Planning']",Poverty,ongoing
+258fb1ac-2957-4c21-959c-74e4777da887,5413b960-5389-44c6-8a98-c064b8399592,Research Volunteer Role,"['Research', 'Marketing', 'Legal Assistance']",Literacy,one-time
+2fa20530-eaec-4ef5-a5ac-cd6699cc666d,7be5ba8f-29dd-47cb-8d52-0b0dc617a05b,Animal Care/Handling Volunteer Role,"['Animal Care/Handling', 'Project Management']",Mental Health,ongoing
+c3ddb9e9-7569-49a3-83d8-cfe85de1c65c,118339b1-2086-4e5e-a001-e9b0804f9221,Accounting Volunteer Role,['Accounting'],Poverty,ongoing
+d2889677-df9e-4226-8208-772661dabd82,e3fa15d7-1b74-4ce9-98eb-4e50fdb4b8d7,Volunteer Web Developer for NGO,"['Counseling/Mental Health Support', 'Web Development', 'Sports Coaching']",Peace and Justice,ongoing
+473881c2-64d6-47ba-88c8-1340a4b8dd2e,58c9bfca-2a3c-4f7b-b048-47753935682e,Training Volunteer Role,"['Training', 'Gardening/Agriculture', 'Database Administration']",Mental Health,one-time
+84dc691b-a8d7-4f84-9f9d-e207deb4516f,701200b3-0f1f-4a41-9067-5ee775febfc4,Data Analysis Volunteer Role,"['Data Analysis', 'Project Management']",Poverty,one-time
+9c777d02-0dec-4949-a464-c86c8e4b0d01,1b2cd9da-7a8c-4d01-9897-e51da4280ea2,Mentoring Volunteer Role,['Mentoring'],Gender Equality,one-time
+1b879d75-81e7-4c76-bb7e-f2bb69644130,767c91e3-e70f-42a1-a38c-e70ad8b6e042,Elder Care Support Volunteer,['Caregiving'],Homelessness,ongoing
+c7683470-0aea-4a7d-9afc-c94e9b00f99e,c47d884b-94ba-46a8-8119-795f15535ebd,Strategy Consulting Volunteer Role,"['Strategy Consulting', 'Artificial Intelligence']",Rural Development,ongoing
+69ad60bf-349f-446d-b694-dc58ab7d0489,d979bd9c-7e51-481f-9723-c7802370fefb,Crisis Management Volunteer Role,"['Crisis Management', 'Sales']",Health,one-time
+4d470123-54df-472e-a3eb-959f57ee9060,59b6d2dc-546c-4ece-964a-d6fd7570cf3c,Search Engine Marketing Volunteer Role,['Search Engine Marketing'],Food Security,one-time
+03f7e9ab-c5ab-4c38-9134-dcfc0e97ce33,5ed52cfd-2033-4ab4-94f4-e76873cbd1c4,General Labour Volunteer Role,"['General Labour', 'Legal Assistance', 'Public Relations']",Food Security,ongoing
+75811bf1-88ae-4301-b40b-91ab01a0ae73,2f1fcbc1-f7d9-4645-bfa4-104df224f5f7,Fundraising Campaign Volunteer,"['Graphic Design', 'Fundraising', 'Sales']",Sustainability,ongoing
+4526c29c-721b-4c7e-bfde-97ff2a2b1893,3877e91d-2e1f-48cd-9449-0aa8cfd1456a,Data Analysis Volunteer Role,['Data Analysis'],Water & Sanitation,one-time
+2223d8b4-3b7a-460f-8405-145695758701,9f329070-5891-4ee4-b533-0831206f81a9,Animal Care/Handling Volunteer Role,['Animal Care/Handling'],Refugee Support,ongoing
+4d9c6f99-4d73-4785-bbdf-f1c92e79fd6b,1f0e6814-ce76-49f8-bdd4-a7133cabe8dd,Volunteer Web Developer for NGO,"['Web Development', 'Information Technology']",Community Development,ongoing
+2bba4a0f-7383-4403-bcde-589eb8e99fa4,c7baa6a4-1425-427e-b10f-7d40369e8567,Marketing Volunteer Role,"['Marketing', 'Information Technology']",Animals,ongoing
+f6085ae2-bcce-45ee-8ac1-3fa71a96c865,a5fb19b5-7850-472f-a2b1-e1e6fc422cfe,Accounting Volunteer Role,"['Accounting', 'Organizational Design', 'Legal Assistance']",Arts & Culture,ongoing
+d12c557d-2306-4731-a8c8-295398585121,ea830ce1-8fd6-4ff9-923c-8d57a1d2df05,Community Event Organizer,['Event Planning'],Gender Equality,one-time
+572667aa-9c6f-48fd-94a9-7ce3e4e9145e,59b6d2dc-546c-4ece-964a-d6fd7570cf3c,Event Media Coverage Assistant,"['Search Engine Marketing', 'Photography, Video and Sound', 'Organizational Design']",Food Security,ongoing
+79b81dc6-bbba-4b4d-ade1-62c230753ed0,d1badfa1-6b53-4bbc-98e2-b2bdb4b32b71,Translation/Interpretation Volunteer Role,"['Translation/Interpretation', 'Marketing', 'Business Development']",Rural Development,ongoing
+1265aff1-25e7-4527-a5c6-b583e3b4daea,0e1a1091-1fc5-4c25-adf8-dae00157ff26,Counseling/Mental Health Support Volunteer Role,"['Counseling/Mental Health Support', 'Leadership', 'Entrepreneurship']",Disaster Relief,ongoing
+a1490a5f-9198-42b2-bfc1-07153c8ada93,9e7968c0-2da6-4f47-8f0c-971e36f8d421,Search Engine Marketing Volunteer Role,['Search Engine Marketing'],Animals,one-time
+67713899-48e7-4009-8ec3-d465c5c81c80,1be9381b-1bc0-4288-8a00-de71ae45a3c7,Training Volunteer Role,['Training'],Sustainability,one-time
+2db90cd1-2f00-4ef3-873d-d32880558a6f,f0d27aea-3071-48a3-a297-e2d401e63c6d,Information Technology Volunteer Role,['Information Technology'],Water & Sanitation,one-time
+e398d901-2c72-4bd0-884d-430325b19c35,10de366d-6720-4187-b374-0fd14f3e65a5,Management Volunteer Role,"['Management', 'Information Technology']",Rural Development,ongoing
+04035b06-24f6-45c0-975b-427d68f42428,3e802c6b-3000-4e4a-bb24-470b2deb021e,Project Management Volunteer Role,['Project Management'],Sports & Recreation,one-time
+1b573f65-0e81-4d19-9c22-2a642f76df96,ec26a19c-978f-4cbe-afed-a4f676b87244,Sales Volunteer Role,"['Sales', 'Social Media']",Gender Equality,one-time
+e64b9705-78b0-4baa-9a30-72a3de0ec14d,9fc05435-eea5-489b-8d96-26fa8aa5bb22,Finance Volunteer Role,['Finance'],Mental Health,one-time
+02552ccc-d947-48ea-8aa7-c61ddb13f85e,ef6ee87a-c55b-46b7-9e26-e9c115915c70,Fundraising Campaign Volunteer,"['Fundraising', 'Cooking/Food Preparation', 'Web Development']",Disability Support,ongoing
+7c85c47a-d22b-4dbc-b84c-1364af50c7d8,7223773e-eb45-4732-96e2-ff9eb6731222,Counseling/Mental Health Support Volunteer Role,"['Counseling/Mental Health Support', 'Sports Coaching']",Food Security,ongoing
+b47982a1-1964-4b32-abbd-c58968cac55d,8ae9d327-6b2a-4c5d-bf33-f9360efc68c8,Event Media Coverage Assistant,"['Business Development', 'Photography, Video and Sound']",Gender Equality,one-time
+91c03397-7e69-4f3c-82e9-ab290fa90876,46474f94-014f-472d-ac73-93be50fadc86,Community Event Organizer,['Event Planning'],Arts & Culture,one-time
+9cd3c022-cb2b-405a-9dab-6023092a274c,58c9bfca-2a3c-4f7b-b048-47753935682e,Engineering Volunteer Role,"['Engineering', 'Entrepreneurship', 'Research']",Mental Health,one-time
+ef286c07-1457-46e1-aae2-443a62bb2bcd,5b10d196-64c4-470d-8880-fd53ceca4ded,Management Volunteer Role,"['Management', 'Marketing', 'Project Management']",Water & Sanitation,ongoing
+810247e1-148f-4f3e-bffb-10bc231e79d5,2017cc0a-cd7b-494c-b59d-8da2cc109198,Marketing Volunteer Role,['Marketing'],Homelessness,ongoing
+041a36d9-3667-4df7-9914-f74c8618b406,7be5ba8f-29dd-47cb-8d52-0b0dc617a05b,Legal Assistance Volunteer Role,"['Legal Assistance', 'Business Development']",Mental Health,ongoing
+f98462e5-831c-4bc5-863f-cce98629da60,8fbf7dc0-b64d-4a18-9ece-6424583ec653,Volunteer Web Developer for NGO,"['Web Development', 'Strategy Consulting', 'Writing']",Disaster Relief,ongoing
+92b46945-14dc-4a59-8cef-45620c248586,02818c1d-66f9-4a6e-bb50-ff3df036aea3,Public Relations Volunteer Role,['Public Relations'],Education,ongoing
+1492ff8b-5647-4661-b7b6-9107ec54177c,9c6f9e9c-3305-49f4-aa55-4d5c68f89ab4,Construction/Carpentry Volunteer Role,"['Construction/Carpentry', 'Talent Recruitment', 'Organizational Design']",Elder Care,one-time
+4b4d1e3b-d794-4970-9ee8-a26e3243cb8a,d979bd9c-7e51-481f-9723-c7802370fefb,Gardening/Agriculture Volunteer Role,"['Gardening/Agriculture', 'Writing', 'Training']",Health,one-time
+a83ace28-ebc3-419a-9b94-1161c09dea4e,f2cf8da7-6971-4223-9fb6-cb6e3a504631,Translation/Interpretation Volunteer Role,['Translation/Interpretation'],Health,ongoing
+c6bd377d-f646-45a1-a81a-e1d99a4ec2e9,34d382ef-e72b-4458-a83a-221b6877cc39,Community Event Organizer,"['Event Planning', 'Mentoring']",Youth Empowerment,one-time
+3337dc91-618b-4013-8f1a-8effee80560b,487e8728-cf0b-4bf1-8c53-00f14183af96,Volunteer Web Developer for NGO,['Web Development'],Youth Empowerment,ongoing
+219420a2-3c05-4518-85e8-1b2cf8dde4bb,690affa9-b74b-4ac0-9ff2-c08647eaebc5,Data Analysis Volunteer Role,['Data Analysis'],Arts & Culture,one-time
+03bb2d1b-b52a-4a85-af21-4631888fad69,3d83b06c-696e-422c-a49d-9c6af496883f,Community Event Organizer,"['Crisis Management', 'Event Planning', 'Construction/Carpentry']",Environment,one-time
+12f32d36-97c2-4743-a385-fb451269b1b3,b7ce3064-e5f8-4d3f-9e77-2c749917f950,Fundraising Campaign Volunteer,"['Fundraising', 'Communications', 'Management']",Arts & Culture,one-time
+28c1280c-d04b-4ccf-aab1-777c982ca365,9b3330cd-5787-4052-8151-9b9e7bbcd927,Leadership Volunteer Role,"['Leadership', 'Social Media', 'Graphic Design']",Community Development,one-time
+a80a1f6a-d328-444a-8593-903c9756b146,b2feb518-65fc-45aa-b39d-f3ef33152c8e,Branding Volunteer Role,"['Branding', 'Management', 'Marketing']",Sustainability,one-time
+7e3730ce-5a8d-4a9e-9f9b-dfbf23061b74,690affa9-b74b-4ac0-9ff2-c08647eaebc5,Leadership Volunteer Role,"['Leadership', 'Counseling/Mental Health Support']",Arts & Culture,ongoing
+265ceb53-5891-41d6-8e2e-7f20d3b5bf4c,79b7d830-f52a-4633-99ef-328a55a0bd75,Public Relations Volunteer Role,"['Public Relations', 'Research', 'Engineering']",Poverty,one-time
+5e928d96-7ab3-4887-8f4c-8ebf648dce4e,d62b88f8-9e37-4a11-812e-09fe0bc1eba6,Elder Care Support Volunteer,"['Music / Arts', 'Search Engine Marketing', 'Caregiving']",Rural Development,one-time
+28ec2795-b6a3-4f78-b1bf-e8dee5b36658,d979bd9c-7e51-481f-9723-c7802370fefb,Volunteer Web Developer for NGO,"['Branding', 'Web Development']",Health,ongoing
+7bd87fb4-1d4c-46b5-a9a5-ad4ceb69727d,069a51fe-c242-4419-aa62-9b6e80be1f1d,Strategy Consulting Volunteer Role,"['Strategy Consulting', 'Project Management']",Human Rights,ongoing
+74379fb5-13dd-47fd-a473-2cc49953a16a,fdd18da4-da3a-4bd3-bc00-add79d909d79,Counseling/Mental Health Support Volunteer Role,"['Counseling/Mental Health Support', 'Graphic Design']",Elder Care,ongoing
+8955d527-377f-432f-8ff7-df0dab03af97,3401d3d0-2d53-42f1-974c-ea6762751ab4,Community Event Organizer,"['Management', 'Data Analysis', 'Event Planning']",Wildlife Conservation,one-time
+6bfff677-4e70-4dea-b32f-f5c12cd818c8,e52bd91d-d0c5-48dc-b2ee-27405697125e,Training Volunteer Role,['Training'],Literacy,one-time
+f3c93f64-d6f3-4882-bb0f-e37ce19f6a6e,92dfe47b-49c2-4d29-92d5-2298059802dc,Fundraising Campaign Volunteer,"['Sports Coaching', 'Fundraising', 'Translation/Interpretation']",Sports & Recreation,one-time
+4f447f35-3faf-4ae7-89e9-48ec5154a316,edffe607-0bfe-4ec9-8bc3-0937c0f1f70d,Sports Coaching Volunteer Role,"['Sports Coaching', 'Business Development', 'Engineering']",Food Security,ongoing
+14ff9689-1831-4584-86ff-eaa87c6d3c74,1c27bb04-3afe-4dda-913e-ed0f5d47cdcd,Information Technology Volunteer Role,"['Information Technology', 'Entrepreneurship', 'Construction/Carpentry']",Water & Sanitation,ongoing
+6219c17c-2c75-48bf-8476-19ba49b48916,ebf224d3-8d5b-4997-852e-830b81b24c88,Community Event Organizer,"['First Aid/Medical', 'Event Planning', 'Talent Recruitment']",Environment,ongoing
+dcd97648-ddf2-4dec-af14-270cc34f253d,89287c29-9f5f-48c5-93a3-d2489dae906e,Engineering Volunteer Role,['Engineering'],Disaster Relief,ongoing
+b06ae40b-c5a5-4278-9489-02a52a7a081f,562da79c-e719-4cba-a2fc-95fa422944d4,Mentoring Volunteer Role,"['Mentoring', 'Human Resources']",Human Rights,ongoing
+ce82f8ac-1247-4723-a634-1f11be8c0e37,728f68d2-03c2-46bd-891e-5566955608ef,Accounting Volunteer Role,"['Accounting', 'Legal Assistance', 'Branding']",Food Security,one-time
+0b41c529-6c6b-439e-82bf-053827e9d411,58c9bfca-2a3c-4f7b-b048-47753935682e,Strategy Consulting Volunteer Role,"['Strategy Consulting', 'Counseling/Mental Health Support', 'Artificial Intelligence']",Mental Health,one-time
+7a4de091-c718-4399-b236-255b170edf47,d62b88f8-9e37-4a11-812e-09fe0bc1eba6,Legal Assistance Volunteer Role,"['Legal Assistance', 'Talent Recruitment', 'Translation/Interpretation']",Rural Development,ongoing
+7e98626e-33ee-4897-b4ec-8c5dc6ce140a,5b10d196-64c4-470d-8880-fd53ceca4ded,Volunteer Web Developer for NGO,['Web Development'],Water & Sanitation,ongoing
+4f4d4bb4-f299-4ebd-8f0b-b7e04879b7cc,5f68efe7-c75d-4b1a-868f-99c07a2ed532,Communications Volunteer Role,['Communications'],Disaster Relief,ongoing
+8efdb87f-835d-4902-8f1c-04e5366692d6,5f68efe7-c75d-4b1a-868f-99c07a2ed532,Legal Assistance Volunteer Role,['Legal Assistance'],Disaster Relief,one-time
+d12918b6-06fd-49f6-9b34-eeac038f46a5,e4066e4c-afb4-4051-bbb5-07edead4f81a,Event Media Coverage Assistant,"['Photography, Video and Sound', 'First Aid/Medical']",Community Development,ongoing
+57768c6e-cae3-4ebb-859d-6e725feeb1fd,8959bb30-4b85-4cea-8caf-ecc4e51569e9,Community Event Organizer,['Event Planning'],Peace and Justice,ongoing
+6387b087-8843-4f41-b716-013ba64b741b,d92a1ca8-22fa-4a34-a817-48bee0545e9c,Community Education Facilitator,"['Teaching/Tutoring', 'Sports Coaching', 'Digital Marketing']",Mental Health,ongoing
+5edf0033-4c27-42d6-a818-58c1b48409ea,e9ced122-8d3f-447d-8831-81ac20d51669,Event Media Coverage Assistant,"['Cooking/Food Preparation', 'Data Analysis', 'Photography, Video and Sound']",Sports & Recreation,ongoing
+eef03f02-9f14-499a-b8fd-d3df61a48590,728f68d2-03c2-46bd-891e-5566955608ef,Community Education Facilitator,"['Event Planning', 'Fundraising', 'Teaching/Tutoring']",Food Security,ongoing
+92081d2c-6847-4ea2-902f-a07d4a8e3606,767c91e3-e70f-42a1-a38c-e70ad8b6e042,Community Education Facilitator,['Teaching/Tutoring'],Homelessness,ongoing
+56a9fde5-a94a-4c97-bd65-e47f9a89cf21,a5a41068-cdf6-407b-8eb2-9a6741441117,Leadership Volunteer Role,"['Leadership', 'First Aid/Medical']",Elder Care,one-time
+1b5cb4fb-7568-47b3-b0e9-d03d80d7a3b1,e6c0a64f-f056-485d-9c93-f29d90673290,Counseling/Mental Health Support Volunteer Role,['Counseling/Mental Health Support'],Animals,one-time
+c63e89cd-a3ff-47bc-bca6-95e092990bbc,68d703ab-1db7-4057-9bc0-9b061078a86c,Mentoring Volunteer Role,['Mentoring'],Youth Empowerment,ongoing
+189b55b9-1571-4646-aadc-81246365f8a3,34d382ef-e72b-4458-a83a-221b6877cc39,Data Analysis Volunteer Role,['Data Analysis'],Youth Empowerment,one-time
+0ae6d5ca-8dc4-481b-9499-474b2ca7dab8,1fef3fc5-abf2-476b-9d6e-85823c412a7b,Sales Volunteer Role,"['Sales', 'Organizational Design', 'Legal Assistance']",Health,one-time
+0079e128-9d0b-4d62-b35c-b0fb7831e799,8de29f28-4717-48c2-9216-f9297fd48130,Translation/Interpretation Volunteer Role,"['Translation/Interpretation', 'Organizational Design']",Wildlife Conservation,ongoing
+76a43eba-cace-4b69-9972-ec1cf60c1b72,3d7abbf8-8097-49e7-a005-26b419a676ea,First Aid/Medical Volunteer Role,"['First Aid/Medical', 'Information Technology']",Mental Health,one-time
+59227443-42d3-4a97-89cf-9781218638e0,3e802c6b-3000-4e4a-bb24-470b2deb021e,Business Development Volunteer Role,"['Business Development', 'Branding']",Sports & Recreation,one-time
+2d1dd15b-e03e-459f-a41e-37e30676ff45,5fa5aa22-f4fa-44a0-b096-c470ed708cf6,Engineering Volunteer Role,"['Engineering', 'Artificial Intelligence', 'Strategy Consulting']",Education,one-time
+02a62364-20ce-4aab-863a-e9f8ec90f8ea,2f1fcbc1-f7d9-4645-bfa4-104df224f5f7,Finance Volunteer Role,['Finance'],Sustainability,one-time
+b2bed98b-d396-470b-9c02-84caa1c1c618,2e39e4d5-5dcc-42b3-9e19-40914a90fe98,Community Education Facilitator,['Teaching/Tutoring'],Human Rights,ongoing
+fa264d6b-d958-46d2-9f7a-b7379d6f3021,dfab0d57-275e-4079-9789-6637f4810493,Sports Coaching Volunteer Role,"['Sports Coaching', 'Business Development', 'Translation/Interpretation']",Human Rights,ongoing
+c11509ea-55df-4043-875c-50a54b5ee900,bc32a6c8-9dd7-40a2-9cf7-c90bbe8c5b10,Counseling/Mental Health Support Volunteer Role,['Counseling/Mental Health Support'],Education,ongoing
+a6a35b51-8881-4e1f-91ba-54e85129d1d5,5ba3c888-e3b1-440e-89a0-81c370458340,Volunteer Web Developer for NGO,['Web Development'],Elder Care,ongoing
+fd9bee31-1f9f-4717-98d3-09337e659302,dfab0d57-275e-4079-9789-6637f4810493,Engineering Volunteer Role,['Engineering'],Human Rights,one-time
+05d5445c-dc55-456d-89b4-1d3247062abb,47f15688-ea82-45db-a1e8-369ca992a3d9,Mentoring Volunteer Role,"['Mentoring', 'Communications', 'Artificial Intelligence']",Literacy,ongoing
+c0fa67c5-f70b-4667-bbab-f06d69d8c4d5,dc146958-fa9b-49b6-92fd-7fa45f936c39,Fundraising Campaign Volunteer,"['Engineering', 'Fundraising', 'Web Development']",Health,ongoing
+032ba8b2-1702-415a-8b43-8735e1262e04,f5da0a91-05da-4bbc-8a33-fa51407bd19a,Management Volunteer Role,['Management'],Refugee Support,one-time
+bb9aaf30-2183-4613-9cd0-900ab60b86b5,e3fa15d7-1b74-4ce9-98eb-4e50fdb4b8d7,Mentoring Volunteer Role,"['Mentoring', 'Project Management', 'Animal Care/Handling']",Peace and Justice,one-time
+70a8143b-4862-4490-ae8e-34876ea8311f,2017cc0a-cd7b-494c-b59d-8da2cc109198,Data Analysis Volunteer Role,['Data Analysis'],Homelessness,ongoing
+d27b6a4a-f40c-4978-acc3-c50eb643e58e,79b7d830-f52a-4633-99ef-328a55a0bd75,Entrepreneurship Volunteer Role,"['Entrepreneurship', 'Training', 'Mentoring']",Poverty,one-time
+2b243002-1a14-4f0e-a065-1d8c321247bf,1f0e6814-ce76-49f8-bdd4-a7133cabe8dd,Legal Assistance Volunteer Role,"['Legal Assistance', 'Strategy Consulting']",Community Development,one-time
+5f7b3d26-a6d3-498f-9475-03cdce48d04c,5ed52cfd-2033-4ab4-94f4-e76873cbd1c4,Community Education Facilitator,"['Event Planning', 'Caregiving', 'Teaching/Tutoring']",Food Security,ongoing
+6f00513c-8029-4bf1-906c-8ec397cbf4cf,42f7a824-179b-447f-b8df-8de0bb8c510f,Research Volunteer Role,['Research'],Disability Support,ongoing
+b788870d-aa0d-46b1-bf8c-4200885137a1,68d703ab-1db7-4057-9bc0-9b061078a86c,Event Media Coverage Assistant,"['Photography, Video and Sound', 'Graphic Design']",Youth Empowerment,one-time
+9c1f9940-0aee-41d3-8574-8fc8e6dbca58,2eb037ec-bcee-4877-9763-3d40a79f5e55,Communications Volunteer Role,['Communications'],Rural Development,ongoing
+bff2b44a-e7e4-410b-b9d8-1862cab0ad9d,1c27bb04-3afe-4dda-913e-ed0f5d47cdcd,Human Resources Volunteer Role,['Human Resources'],Water & Sanitation,ongoing
+95739671-e926-4edb-875f-779fc1eb88c8,dfab0d57-275e-4079-9789-6637f4810493,Animal Care/Handling Volunteer Role,"['Animal Care/Handling', 'Communications', 'Database Administration']",Human Rights,one-time
+35799e36-b802-4dfd-8b6a-782217547549,d941c74f-03ee-4d91-9b03-09ca89f61e3d,Community Education Facilitator,"['Accounting', 'Cooking/Food Preparation', 'Teaching/Tutoring']",Wildlife Conservation,one-time
+bc996fa7-b5e3-4d8d-afbc-29a737a63300,9f711f1c-79b0-4bdf-a75d-4afb370c4696,Event Media Coverage Assistant,"['Photography, Video and Sound']",Health,one-time
+2ebc0b6d-8770-49d3-b904-96242db08cda,5de2e802-160f-46b9-9941-69430e454915,Animal Care/Handling Volunteer Role,"['Animal Care/Handling', 'Music / Arts']",Water & Sanitation,one-time
+3786e11c-1abc-49f3-8518-ae5724128b45,1d2da803-b29a-41d1-8f39-cc8f2a55bf3d,Community Event Organizer,"['Event Planning', 'Engineering']",Water & Sanitation,ongoing
+4d4814bb-6680-4233-a775-e23faa7bd735,2e39e4d5-5dcc-42b3-9e19-40914a90fe98,Elder Care Support Volunteer,"['Caregiving', 'Cooking/Food Preparation', 'Music / Arts']",Human Rights,ongoing
+9af761b1-5e6a-40d6-83a7-84dd12b47d7d,d0ba2bfa-e058-455e-ba25-7af58ef42831,Information Technology Volunteer Role,"['Information Technology', 'Animal Care/Handling']",Rural Development,ongoing
+dc304a13-b9aa-4763-a602-928258bcadcd,c6b64cce-2c46-4efc-a6a6-0069258130e4,Construction/Carpentry Volunteer Role,"['Construction/Carpentry', 'First Aid/Medical']",Sports & Recreation,ongoing
+54a2b287-f041-4cc6-bb52-6b744625fc35,f2cf8da7-6971-4223-9fb6-cb6e3a504631,Graphic Design Volunteer Role,"['Graphic Design', 'Sales', 'Writing']",Health,one-time
+e7b6554d-0b0e-4729-9f9b-3d517dce7c37,96b88269-14e8-4420-bba3-ea67b9d77a84,Volunteer Web Developer for NGO,['Web Development'],Human Rights,ongoing
+bac435d2-0f0b-4284-b69a-92f477968a87,7255bc8d-fdf0-47f0-aeb4-6c8f993345ad,Management Volunteer Role,['Management'],Community Development,one-time
+b509a3e9-cc5f-4ac1-b87c-8b297dc20bbc,b98f459c-0284-4090-b1df-ff0e363fb534,Social Media Volunteer Role,"['Social Media', 'Construction/Carpentry']",Mental Health,one-time
+8efd4b17-9d1d-45b1-94e2-3262077cde4e,487e8728-cf0b-4bf1-8c53-00f14183af96,Sports Coaching Volunteer Role,"['Sports Coaching', 'Accounting']",Youth Empowerment,one-time
+9be631d8-bf99-490a-929a-84fd657e71d0,6e84b386-3813-4ae0-bd05-12be72e20055,Elder Care Support Volunteer,"['Gardening/Agriculture', 'Caregiving']",Disability Support,one-time
+89b44c58-c1e7-48f1-abaf-c256b4a5c7df,7a609724-e208-48a1-baf2-8aef9116e625,Volunteer Web Developer for NGO,"['Web Development', 'Music / Arts']",Refugee Support,one-time
+5bcddd4e-3553-4745-b849-64ec80374482,2017cc0a-cd7b-494c-b59d-8da2cc109198,Translation/Interpretation Volunteer Role,['Translation/Interpretation'],Homelessness,ongoing
+1d956cab-8272-40a3-9fd7-68342e9e774e,3b4151b1-d059-44bc-a3bd-b6fbd7d6d02c,Community Education Facilitator,"['Event Planning', 'Teaching/Tutoring', 'Marketing']",Arts & Culture,one-time
+04ce6af1-8d90-43b1-b9d7-bd6ad9706f5a,5ed52cfd-2033-4ab4-94f4-e76873cbd1c4,Sports Coaching Volunteer Role,['Sports Coaching'],Food Security,ongoing
+4357ed6c-a2de-41d6-a11c-e825e1306351,539252dd-c9b0-4cc3-91d8-daffb8ca6e06,Database Administration Volunteer Role,['Database Administration'],Sustainability,ongoing
+be628007-a429-4076-9556-0cfda812bad1,690affa9-b74b-4ac0-9ff2-c08647eaebc5,Gardening/Agriculture Volunteer Role,['Gardening/Agriculture'],Arts & Culture,one-time
+9957dea4-f6ab-4cf6-b787-66a6ef295759,79b7d830-f52a-4633-99ef-328a55a0bd75,Project Management Volunteer Role,['Project Management'],Poverty,one-time
+2acc9d51-54d8-483f-8c11-f5d52f6678ca,1fef3fc5-abf2-476b-9d6e-85823c412a7b,Community Event Organizer,['Event Planning'],Health,one-time
+1ad429ff-3e88-4e8c-a9fd-f083a2194d83,8fbf7dc0-b64d-4a18-9ece-6424583ec653,Digital Marketing Volunteer Role,['Digital Marketing'],Disaster Relief,ongoing
+dd0e38d5-ed5f-4c7f-9440-ff38eb764405,a5a41068-cdf6-407b-8eb2-9a6741441117,Writing Volunteer Role,"['Writing', 'Engineering', 'Database Administration']",Elder Care,one-time
+47dee4ae-b899-46b9-ad0a-3331e52d318c,dabd5398-a46e-4da3-bb7e-566dbc76bdec,Fundraising Campaign Volunteer,"['Fundraising', 'Human Resources', 'Construction/Carpentry']",Education,ongoing
+2654fef7-d758-43ca-a7b8-eaf62acee9f2,9b3330cd-5787-4052-8151-9b9e7bbcd927,Engineering Volunteer Role,"['Engineering', 'Graphic Design', 'Digital Marketing']",Community Development,one-time
+ac47b239-6c6e-4b61-9bbc-c6272ba7b6e9,2017cc0a-cd7b-494c-b59d-8da2cc109198,Crisis Management Volunteer Role,['Crisis Management'],Homelessness,ongoing
+e3dd55f0-6dba-4de7-8fb9-0df42828794a,7bd912ed-c9ef-4615-8137-5ee95f3ba295,Communications Volunteer Role,['Communications'],Community Development,one-time
+0cf94d22-ec2c-4623-9751-83c885e6e1a2,7223773e-eb45-4732-96e2-ff9eb6731222,Fundraising Campaign Volunteer,"['Management', 'Construction/Carpentry', 'Fundraising']",Food Security,ongoing
+4c3c70e8-541b-4a7d-9156-2b61b74cca97,d25bf555-2d8c-4b41-92f3-8b8b4c361aff,Mentoring Volunteer Role,['Mentoring'],Sports & Recreation,ongoing
+b5b17901-a6ec-4a0c-9b20-33a3c45545fc,ffd52b35-14f1-438e-8bb0-0c476378895a,Communications Volunteer Role,"['Communications', 'Research', 'Counseling/Mental Health Support']",Homelessness,ongoing
+16eb7bd0-b53b-48e3-bb7e-cc26858a4db0,d62b88f8-9e37-4a11-812e-09fe0bc1eba6,Branding Volunteer Role,"['Branding', 'Social Media']",Rural Development,ongoing
+7bb64dc7-2aae-49f2-b8a6-b912c06cb94a,d0ba2bfa-e058-455e-ba25-7af58ef42831,Engineering Volunteer Role,"['Engineering', 'Business Development']",Rural Development,ongoing
+f32f3539-7104-4dde-be0c-2d9bbf1a53bf,9e4a6ebf-777c-4afe-a786-2190fbdf7abc,Fundraising Campaign Volunteer,"['Fundraising', 'Photography, Video and Sound']",Arts & Culture,one-time
+000ac73e-368a-4895-a55f-3acd1485e7cb,3ce2db4d-7c7e-4c2b-b9ac-482d676e42b4,Volunteer Web Developer for NGO,"['Web Development', 'Search Engine Marketing', 'Animal Care/Handling']",Environment,ongoing
+e01f627c-2f1b-43e1-88bf-8ec2ee807b89,e4066e4c-afb4-4051-bbb5-07edead4f81a,Accounting Volunteer Role,"['Accounting', 'Research', 'Communications']",Community Development,one-time
+ca15b4af-1bc7-4ee8-99b6-325e936459f0,a4a90d70-48e2-444b-b53d-20396f02797d,Writing Volunteer Role,['Writing'],Animals,ongoing
+8289f7c4-9573-450b-87c9-5ca07f13b98d,00cdebb4-5d27-44d7-8350-e0982c6151fe,Data Analysis Volunteer Role,"['Data Analysis', 'First Aid/Medical', 'Search Engine Marketing']",Climate,ongoing
+a0f1bd51-f7dc-49bb-917d-dd8ee0bc662c,5ea42db7-cbd6-474b-9675-1d3ed7d47ab4,Digital Marketing Volunteer Role,"['Digital Marketing', 'Data Analysis', 'Project Management']",Youth Empowerment,one-time
+d337e0a6-2d38-4974-970b-14962c1acca6,6ff1705c-dffb-45a3-82a8-42555aa267f0,Database Administration Volunteer Role,"['Database Administration', 'Branding', 'Communications']",Wildlife Conservation,one-time
+24abc2b0-15f6-4822-b516-a3f6db497d02,68d703ab-1db7-4057-9bc0-9b061078a86c,Branding Volunteer Role,['Branding'],Youth Empowerment,ongoing
+6a8e7db7-ef21-491f-b194-c2a5e86bb991,1d2da803-b29a-41d1-8f39-cc8f2a55bf3d,Organizational Design Volunteer Role,['Organizational Design'],Water & Sanitation,one-time
+5c3d8e11-2cf5-464b-b31e-5fe087986aff,3ce2db4d-7c7e-4c2b-b9ac-482d676e42b4,Leadership Volunteer Role,"['Leadership', 'General Labour', 'Accounting']",Environment,one-time
+35a0baca-bd28-4cd4-bbb0-9080327ca216,5ba3c888-e3b1-440e-89a0-81c370458340,General Labour Volunteer Role,"['General Labour', 'Search Engine Marketing']",Elder Care,ongoing
+eb411ee4-76bb-4e28-9f85-f88989385682,7bd912ed-c9ef-4615-8137-5ee95f3ba295,Leadership Volunteer Role,"['Leadership', 'Data Analysis']",Community Development,ongoing
+465a095f-8b5a-433c-b8e2-5a2d1527a9a6,98a826e5-2bec-4ab4-a9b4-fd13b1a8bf50,Cooking/Food Preparation Volunteer Role,['Cooking/Food Preparation'],Climate,one-time
+0410f066-7439-43b1-ad36-63a36a0fe24d,b5d169f9-1160-4da3-9154-6cfa9bbc594a,Elder Care Support Volunteer,"['Caregiving', 'First Aid/Medical', 'Training']",Literacy,one-time
+c8f42787-7b6b-4582-8d8b-b84ba54f7262,e6c0a64f-f056-485d-9c93-f29d90673290,Writing Volunteer Role,"['Writing', 'Project Management']",Animals,one-time
+287bb68a-ef3d-49a8-91c8-3aa55a2bc0b3,47d4f77f-310d-4881-8b52-3720415343e6,Research Volunteer Role,['Research'],Youth Empowerment,ongoing
+878263d7-8a17-42d4-971d-c9dc442e195f,0adf22ef-0008-4754-a6a9-7933c6e703e6,Accounting Volunteer Role,"['Accounting', 'Project Management', 'Information Technology']",Gender Equality,ongoing
+fd6d7e4d-c108-4cb8-8ce0-d2e63abf9d28,e9ced122-8d3f-447d-8831-81ac20d51669,Search Engine Marketing Volunteer Role,['Search Engine Marketing'],Sports & Recreation,ongoing
+ac744ac5-431a-4ffa-b9b9-b74207ab2273,d1372bae-d66c-4907-a4cf-b9420a60fe5f,Data Analysis Volunteer Role,"['Data Analysis', 'Construction/Carpentry']",Community Development,ongoing
+30cb682a-83aa-4d8e-b3f6-9942e8bdbd92,5413b960-5389-44c6-8a98-c064b8399592,First Aid/Medical Volunteer Role,"['First Aid/Medical', 'General Labour']",Literacy,ongoing
+44170bf7-2e81-4eb7-95f3-c8cd41ca47b3,728f68d2-03c2-46bd-891e-5566955608ef,Leadership Volunteer Role,['Leadership'],Food Security,ongoing
+bc0e510d-db71-4a4c-b7d6-d49eb21a93ec,5a36a65c-cc5a-4af4-9e0e-fc51aa19ba12,Research Volunteer Role,"['Research', 'Music / Arts']",Education,ongoing
+18ece74a-fb31-4517-bcb2-6bcf3ef6a97f,3b4151b1-d059-44bc-a3bd-b6fbd7d6d02c,Counseling/Mental Health Support Volunteer Role,"['Counseling/Mental Health Support', 'Data Analysis']",Arts & Culture,one-time
+ebcc84fd-63e2-4f09-b225-40942314503d,7bd912ed-c9ef-4615-8137-5ee95f3ba295,Volunteer Web Developer for NGO,"['Web Development', 'Management', 'Translation/Interpretation']",Community Development,ongoing
+276f1e18-d494-41c8-958d-c7307b2e2ddd,5413b960-5389-44c6-8a98-c064b8399592,Event Media Coverage Assistant,"['Caregiving', 'Photography, Video and Sound', 'Database Administration']",Literacy,one-time
+39a41ef4-ab57-49ec-83a4-d4736bd5fe2f,25137935-d721-4e34-8d3a-6346765be9e0,First Aid/Medical Volunteer Role,['First Aid/Medical'],Rural Development,one-time
+fedb4271-f5a8-4d24-93c4-f32a5d74d7c4,c6b64cce-2c46-4efc-a6a6-0069258130e4,Leadership Volunteer Role,"['Leadership', 'Strategy Consulting']",Sports & Recreation,ongoing
+216aed20-f174-4261-bc46-6ae9eda130a3,3401d3d0-2d53-42f1-974c-ea6762751ab4,Communications Volunteer Role,"['Communications', 'Construction/Carpentry']",Wildlife Conservation,one-time
+9489a948-4ca4-4def-80f0-1e8e910a1fd6,98a826e5-2bec-4ab4-a9b4-fd13b1a8bf50,Research Volunteer Role,['Research'],Climate,one-time
+0e9ea01c-2b5a-4576-b33b-9b60bfde4227,84539082-55c2-4034-bd3c-eb394ca3f766,Communications Volunteer Role,['Communications'],Sports & Recreation,ongoing
+5c97f4e6-365c-49ee-980c-b0befa2d26df,7a5dc229-baaf-4ed8-9152-656652b557c7,Counseling/Mental Health Support Volunteer Role,['Counseling/Mental Health Support'],Disability Support,ongoing
+fe5fa6ab-568f-417f-8c28-69699527e058,2e39e4d5-5dcc-42b3-9e19-40914a90fe98,Music / Arts Volunteer Role,"['Music / Arts', 'Construction/Carpentry']",Human Rights,ongoing
+c9b2ee55-565d-45e9-9f45-7e541e2559a7,731aa63b-de6e-4b4b-a37a-a4fc2aae82b3,Animal Care/Handling Volunteer Role,['Animal Care/Handling'],Wildlife Conservation,one-time
+d961856c-ca60-42a2-9443-91e0d69d1be8,ad9e9971-f930-4697-b75e-c2cf7e242e64,Gardening/Agriculture Volunteer Role,"['Gardening/Agriculture', 'Database Administration', 'Cooking/Food Preparation']",Elder Care,one-time
+3a5b367d-2e38-42bb-9466-aabb353f772a,ef085e07-dc92-4066-963a-23912b48cf9b,Graphic Design Volunteer Role,"['Graphic Design', 'Search Engine Marketing']",Disaster Relief,ongoing
+599ba9b8-48dc-4e6a-a57b-341d771ff089,5ed52cfd-2033-4ab4-94f4-e76873cbd1c4,Event Media Coverage Assistant,"['Counseling/Mental Health Support', 'Human Resources', 'Photography, Video and Sound']",Food Security,ongoing
+904ce4fd-598c-4fd4-99de-d5a8a2959644,41b0d64e-7a2d-4177-857c-ea0b3fbefd65,Talent Recruitment Volunteer Role,"['Talent Recruitment', 'Artificial Intelligence', 'Sports Coaching']",Education,ongoing
+e7515272-e532-4993-9c1e-dd7b6e2a4051,f4b60259-cedd-46eb-a6f6-696b7ad9d03d,General Labour Volunteer Role,"['General Labour', 'Cooking/Food Preparation', 'Writing']",Mental Health,one-time
+758aedcf-379e-4523-8071-19fe2728c280,7f331665-6cc7-4318-829e-39dc054e4134,Social Media Volunteer Role,['Social Media'],Literacy,one-time
+71c02b27-8425-4dde-afe6-1e1318712d5f,0adf22ef-0008-4754-a6a9-7933c6e703e6,Community Event Organizer,"['Event Planning', 'Marketing']",Gender Equality,ongoing
+024538fc-74b7-47fb-9932-5ceb074dbb5c,0d0c4d20-1813-40ef-baed-6fd2dbd18f0b,Writing Volunteer Role,"['Writing', 'Digital Marketing', 'Counseling/Mental Health Support']",Peace and Justice,ongoing
+5669d46e-4676-4ed2-af39-394458157d55,797d34e8-5fec-4f10-8024-91f97da7cbee,Community Education Facilitator,"['Teaching/Tutoring', 'Counseling/Mental Health Support', 'Animal Care/Handling']",Youth Empowerment,one-time
+ae333535-ca59-4fb9-b408-355c2d6cf6d5,1b2cd9da-7a8c-4d01-9897-e51da4280ea2,Strategy Consulting Volunteer Role,['Strategy Consulting'],Gender Equality,one-time
+12d83499-281b-4839-ab98-d3edef87966a,aa3e3b0f-4f80-428c-8bf8-765f0e0f72bf,Research Volunteer Role,"['Research', 'Human Resources']",Sustainability,one-time
+cbff9eae-241b-4e71-8454-c3b46aaa2081,7692910a-a6a9-436b-ae1f-550bf6afae32,Fundraising Campaign Volunteer,"['Management', 'Fundraising']",Climate,ongoing
+ee14bd45-8321-4989-84f5-847b7ff1719b,6b8fc711-fecd-41f7-9246-e6f83b49ff10,Business Development Volunteer Role,['Business Development'],Youth Empowerment,ongoing
+323eaf18-1147-4925-b298-75681083859c,3877e91d-2e1f-48cd-9449-0aa8cfd1456a,Management Volunteer Role,['Management'],Water & Sanitation,ongoing
+440e7206-f32d-4bf0-aceb-bde6d166b1e4,a47c3a91-ecbe-4f9f-919c-131a87d5178d,Human Resources Volunteer Role,['Human Resources'],Environment,ongoing
+754d62d2-85f6-4723-abcd-5cce303f58f0,af228e56-fe3f-48a9-9f15-b8679b6ad1eb,Branding Volunteer Role,['Branding'],Animals,ongoing
+9048c817-68a1-40aa-8803-6a5a1aee5512,d3af66e8-6c81-40a1-b0de-d1f274ae85cb,Community Education Facilitator,"['Strategy Consulting', 'Teaching/Tutoring', 'Artificial Intelligence']",Disability Support,one-time
+d0dc21df-ec06-497c-a7e7-b58407c48196,d7639ad4-84f3-40da-ae16-891a91d2fa49,Graphic Design Volunteer Role,"['Graphic Design', 'Search Engine Marketing', 'First Aid/Medical']",Environment,ongoing
+e2353205-6a27-43c3-a59e-66512e2a41f9,2a42ba40-de25-4135-8191-9f09bd9f4a30,Construction/Carpentry Volunteer Role,"['Construction/Carpentry', 'Counseling/Mental Health Support']",Sports & Recreation,one-time
+4e6edfa3-f8f6-48c6-a99e-52ea343c8062,467f69be-7aa8-458e-a2a3-e8e1f01eaec3,Data Analysis Volunteer Role,"['Data Analysis', 'Engineering', 'Gardening/Agriculture']",Human Rights,ongoing
+b964e8dc-b2ff-4fc4-9275-f860bed250d7,7a5dc229-baaf-4ed8-9152-656652b557c7,Elder Care Support Volunteer,"['Sports Coaching', 'Cooking/Food Preparation', 'Caregiving']",Disability Support,ongoing
+97e80c17-a12c-4958-98ef-fde694eba3af,731aa63b-de6e-4b4b-a37a-a4fc2aae82b3,Volunteer Web Developer for NGO,"['Training', 'Web Development']",Wildlife Conservation,one-time
+024c6b51-a9b3-4ddb-acfd-b72c95367337,d3af66e8-6c81-40a1-b0de-d1f274ae85cb,Music / Arts Volunteer Role,"['Music / Arts', 'Animal Care/Handling']",Disability Support,ongoing
+ff476ef6-29ec-4989-9366-5ba73ff56f6a,1d2da803-b29a-41d1-8f39-cc8f2a55bf3d,Community Education Facilitator,"['Accounting', 'Teaching/Tutoring']",Water & Sanitation,one-time
+10fe8e6d-686b-4511-9a8a-5a290fb175f5,731aa63b-de6e-4b4b-a37a-a4fc2aae82b3,First Aid/Medical Volunteer Role,"['First Aid/Medical', 'Training']",Wildlife Conservation,one-time
+3b71503e-a0bd-407d-854c-dcc6daeaa8b1,5de2e802-160f-46b9-9941-69430e454915,First Aid/Medical Volunteer Role,"['First Aid/Medical', 'Public Relations']",Water & Sanitation,one-time
+40003a18-e02e-4567-b99a-aadfec187256,1c27bb04-3afe-4dda-913e-ed0f5d47cdcd,Marketing Volunteer Role,"['Marketing', 'Gardening/Agriculture']",Water & Sanitation,one-time
+d1ffa3f4-f3e0-4ee3-aad3-2d96057c14e2,d979bd9c-7e51-481f-9723-c7802370fefb,Music / Arts Volunteer Role,"['Music / Arts', 'Database Administration', 'Animal Care/Handling']",Health,ongoing
+d9c34335-4c50-41dd-b323-0e990441455f,98a826e5-2bec-4ab4-a9b4-fd13b1a8bf50,Artificial Intelligence Volunteer Role,['Artificial Intelligence'],Climate,ongoing
+f8b72bfb-4a63-481d-b81e-c8bbb77759e5,767c91e3-e70f-42a1-a38c-e70ad8b6e042,Communications Volunteer Role,['Communications'],Homelessness,one-time
+d15e8170-8c4f-48cb-a0eb-eaab7852ac07,2eb037ec-bcee-4877-9763-3d40a79f5e55,Community Education Facilitator,"['Branding', 'Teaching/Tutoring', 'General Labour']",Rural Development,ongoing
+92f8150d-976e-4253-80a5-f8b1c6ae9064,80012911-70a3-48b9-a47d-52476cfe9524,Training Volunteer Role,"['Training', 'Digital Marketing', 'Animal Care/Handling']",Homelessness,one-time
+f5dad500-6a3e-4552-9f45-a44fed86ff98,b7000e6f-0fdd-4bdc-b1de-7ec7f7d1b047,Strategy Consulting Volunteer Role,['Strategy Consulting'],Refugee Support,ongoing
+ebae41d9-8647-4af7-869c-49b6fee774ec,b466b9b8-14d4-455b-bd0b-389899660550,Crisis Management Volunteer Role,"['Crisis Management', 'General Labour', 'Counseling/Mental Health Support']",Human Rights,ongoing
+66b72a1f-cd42-45cb-bed6-c23f262b5a30,7255bc8d-fdf0-47f0-aeb4-6c8f993345ad,Leadership Volunteer Role,"['Leadership', 'Database Administration', 'Search Engine Marketing']",Community Development,one-time
+5cdd7b85-2483-4d11-b846-21c44047cced,158c21b2-4ccf-4b0c-b6c6-4294d378acb1,Training Volunteer Role,['Training'],Gender Equality,one-time
+26b12df4-1932-4916-afcf-f6c9c37d366c,1b2cd9da-7a8c-4d01-9897-e51da4280ea2,Marketing Volunteer Role,['Marketing'],Gender Equality,ongoing
+500811c6-1e78-4289-932c-6290d015f192,5fa5aa22-f4fa-44a0-b096-c470ed708cf6,Counseling/Mental Health Support Volunteer Role,"['Counseling/Mental Health Support', 'Translation/Interpretation', 'Accounting']",Education,one-time
+cc36a3fe-bf34-4322-8062-f1bf30f19d46,1f0e6814-ce76-49f8-bdd4-a7133cabe8dd,Accounting Volunteer Role,['Accounting'],Community Development,ongoing
+d9f167e2-5e0e-48eb-9e98-1c1a643bc202,5ea42db7-cbd6-474b-9675-1d3ed7d47ab4,Animal Care/Handling Volunteer Role,"['Animal Care/Handling', 'Public Relations']",Youth Empowerment,ongoing
+3683c078-6ce3-4ee2-8199-ddd5ebec7350,f3f31008-bc68-4199-9c32-f8609f980c39,Research Volunteer Role,"['Research', 'Entrepreneurship']",Community Development,ongoing
+4b397428-3ee2-41c6-b539-3dfdb5cdc6ca,7f331665-6cc7-4318-829e-39dc054e4134,Finance Volunteer Role,['Finance'],Literacy,ongoing
+95a07fa5-6b36-4393-bf0b-aed983a6de73,5ed52cfd-2033-4ab4-94f4-e76873cbd1c4,Fundraising Campaign Volunteer,"['Fundraising', 'Training']",Food Security,ongoing
+a869f52c-96db-40e4-9dad-aea6ef803eca,c1e06cac-4df9-4d2b-8aa5-7dbe8bb8c8dd,Communications Volunteer Role,['Communications'],Disaster Relief,ongoing
+3f4d323f-0e3b-4762-a4c2-90eaf333287d,8f8a12a9-c82c-4575-a7de-e35c39a52e2d,Sales Volunteer Role,['Sales'],Wildlife Conservation,one-time
+f0b89c83-6da2-4dad-a086-e45367012b18,f5da0a91-05da-4bbc-8a33-fa51407bd19a,Branding Volunteer Role,"['Branding', 'Entrepreneurship']",Refugee Support,one-time
+207369fc-f23d-4a2c-97dc-f543583cbe15,47d4f77f-310d-4881-8b52-3720415343e6,Community Education Facilitator,"['Management', 'Teaching/Tutoring', 'Legal Assistance']",Youth Empowerment,one-time
+a0c05c56-bf4b-4bfd-9a41-1b54b2070726,9407fdfe-08bd-402b-808d-dacfa86fce56,Project Management Volunteer Role,"['Project Management', 'Public Relations']",Animals,ongoing
+45c7f808-3924-41e7-947f-46bbb2c20bdf,8fbf7dc0-b64d-4a18-9ece-6424583ec653,Translation/Interpretation Volunteer Role,"['Translation/Interpretation', 'Entrepreneurship', 'Construction/Carpentry']",Disaster Relief,one-time
+9b9863c4-8e27-4c23-9a2f-193b249277fc,ef6ee87a-c55b-46b7-9e26-e9c115915c70,Sports Coaching Volunteer Role,"['Sports Coaching', 'Public Relations']",Disability Support,one-time
+e7e89bba-eaee-4f3f-bd32-60895d83e6af,1fef3fc5-abf2-476b-9d6e-85823c412a7b,Legal Assistance Volunteer Role,['Legal Assistance'],Health,one-time
+39c4344e-dda8-4c7e-8f69-7d3822bb8d1d,b466b9b8-14d4-455b-bd0b-389899660550,Sports Coaching Volunteer Role,['Sports Coaching'],Human Rights,ongoing
+a1b2a82c-8345-4919-8e01-33efa84a6546,6a9b6c82-7348-4df8-ad34-af1b817d645d,Artificial Intelligence Volunteer Role,['Artificial Intelligence'],Education,ongoing
+3e6731bd-7f4e-4c85-902b-9c7eb2a4282b,867b7624-f59e-4374-91c7-1c065a76eb20,Writing Volunteer Role,['Writing'],Animals,one-time
+450cea9f-e168-4c11-8f28-86148eb01476,9c6f9e9c-3305-49f4-aa55-4d5c68f89ab4,Engineering Volunteer Role,['Engineering'],Elder Care,ongoing
+277634ae-ee26-4766-8d7f-40c63a492c21,5de2e802-160f-46b9-9941-69430e454915,Talent Recruitment Volunteer Role,"['Talent Recruitment', 'Music / Arts', 'Human Resources']",Water & Sanitation,one-time
+966f558c-e228-4328-8a44-c95c4ae93efb,8fbf7dc0-b64d-4a18-9ece-6424583ec653,Human Resources Volunteer Role,"['Human Resources', 'Project Management']",Disaster Relief,ongoing
+db686fb8-a49e-479f-a214-f886f8eef4e2,ded26183-7006-4a0c-b2ab-9a595f35348c,Community Event Organizer,"['Finance', 'Graphic Design', 'Event Planning']",Education,one-time
+d75917f4-1c0d-4e7b-8928-2d2954c9d753,7255bc8d-fdf0-47f0-aeb4-6c8f993345ad,Management Volunteer Role,"['Management', 'Strategy Consulting', 'Leadership']",Community Development,one-time
+dc320fc9-edbf-40f8-9c3e-40c7c5c4cec3,b461a38f-d677-4771-a606-9af7fb539ce8,Community Event Organizer,"['Event Planning', 'Graphic Design', 'Counseling/Mental Health Support']",Youth Empowerment,one-time
+be838412-0ee1-445e-8ccd-6ad275b7e9e0,ec1dcbab-a8ac-47da-acd9-7587f92ec808,Event Media Coverage Assistant,"['Photography, Video and Sound', 'Graphic Design', 'Translation/Interpretation']",Human Rights,one-time
+42e09c71-2173-4f36-9f13-9a78317b360c,ef6ee87a-c55b-46b7-9e26-e9c115915c70,Leadership Volunteer Role,['Leadership'],Disability Support,ongoing
+abdef78c-ac5b-450b-b10f-a778612f530a,a5fb19b5-7850-472f-a2b1-e1e6fc422cfe,Training Volunteer Role,"['Training', 'Research']",Arts & Culture,ongoing
+06ba0f0e-e0cc-45d3-8806-e424dfa236f4,510e7ad8-0e04-4fee-a796-288a7166c102,Data Analysis Volunteer Role,"['Data Analysis', 'Training', 'Graphic Design']",Sports & Recreation,ongoing
+03924b56-4307-4867-ac02-460907908db1,2a0a9266-2506-4366-b81d-5f1e0a1eec08,Digital Marketing Volunteer Role,"['Digital Marketing', 'Gardening/Agriculture']",Literacy,one-time
+f0c2b9b5-70dd-495e-a1d5-e15cb282d199,b7000e6f-0fdd-4bdc-b1de-7ec7f7d1b047,Talent Recruitment Volunteer Role,"['Talent Recruitment', 'Counseling/Mental Health Support', 'Marketing']",Refugee Support,ongoing
+e81dcbc0-cf0c-4a8b-b3ba-2331de0b0b5b,2a42ba40-de25-4135-8191-9f09bd9f4a30,Crisis Management Volunteer Role,"['Crisis Management', 'Accounting']",Sports & Recreation,ongoing
+f4b0b8c5-f19f-4409-bcba-b225a45d4aab,2a0a9266-2506-4366-b81d-5f1e0a1eec08,Business Development Volunteer Role,['Business Development'],Literacy,ongoing
+1a946c08-cbb4-4916-ada6-79ceabc0864d,5ed52cfd-2033-4ab4-94f4-e76873cbd1c4,Branding Volunteer Role,"['Branding', 'Search Engine Marketing', 'Translation/Interpretation']",Food Security,one-time
+68078350-99f8-4347-9475-4404a891a320,96b88269-14e8-4420-bba3-ea67b9d77a84,Community Education Facilitator,"['Photography, Video and Sound', 'Database Administration', 'Teaching/Tutoring']",Human Rights,ongoing
+1a3e00f7-383c-4f42-b70a-c2676c4aac25,1c27bb04-3afe-4dda-913e-ed0f5d47cdcd,Talent Recruitment Volunteer Role,"['Talent Recruitment', 'General Labour', 'Marketing']",Water & Sanitation,ongoing
+0cd582a4-ab53-4c7f-b66f-011f31c56fb0,7223773e-eb45-4732-96e2-ff9eb6731222,Search Engine Marketing Volunteer Role,"['Search Engine Marketing', 'Organizational Design', 'Management']",Food Security,one-time
+ff6ae8a2-ff9f-4207-876e-86a2558e8a64,8959bb30-4b85-4cea-8caf-ecc4e51569e9,Data Analysis Volunteer Role,['Data Analysis'],Peace and Justice,one-time
+e6d3629c-fbbb-4a00-aa03-456084e473b5,e3fa15d7-1b74-4ce9-98eb-4e50fdb4b8d7,Leadership Volunteer Role,['Leadership'],Peace and Justice,one-time
+2a2d3e0d-1093-42d1-a676-31c45ffef33f,86e87ab1-d7cf-406f-a4d4-f71f197027e2,Cooking/Food Preparation Volunteer Role,['Cooking/Food Preparation'],Homelessness,ongoing
+4c26be5c-0da9-450f-ab22-11323e71ed94,96b88269-14e8-4420-bba3-ea67b9d77a84,Community Education Facilitator,"['Teaching/Tutoring', 'General Labour']",Human Rights,ongoing
+7f573243-e82f-4949-9711-0db8d42994d1,a038df7d-0552-42c1-a80e-824f0551d93d,Volunteer Web Developer for NGO,"['Web Development', 'Gardening/Agriculture']",Community Development,one-time
+d3532b88-24b6-40de-a214-f1e2a3c46268,8f8a12a9-c82c-4575-a7de-e35c39a52e2d,Community Event Organizer,['Event Planning'],Wildlife Conservation,ongoing
+6e546489-f18b-49c6-bffd-5aaf9acdb3d9,7f331665-6cc7-4318-829e-39dc054e4134,Sports Coaching Volunteer Role,"['Sports Coaching', 'Finance']",Literacy,ongoing
+38b341ad-f7d1-4165-a022-c10d9e582030,c47d884b-94ba-46a8-8119-795f15535ebd,Animal Care/Handling Volunteer Role,"['Animal Care/Handling', 'Music / Arts', 'Sales']",Rural Development,one-time
+d02c14b3-6d77-4202-a98e-1564beee344f,79b7d830-f52a-4633-99ef-328a55a0bd75,Community Education Facilitator,"['Teaching/Tutoring', 'Entrepreneurship']",Poverty,one-time
+d6751b84-b8c3-4fd6-b2e8-31dd2d6cd67d,bdec8a11-8aaa-4911-bee1-4144137e38a8,Information Technology Volunteer Role,['Information Technology'],Wildlife Conservation,one-time
+971a1e20-f6a6-4bf8-ab8a-d42f978c6540,86e87ab1-d7cf-406f-a4d4-f71f197027e2,Event Media Coverage Assistant,"['Web Development', 'Training', 'Photography, Video and Sound']",Homelessness,one-time
+1a916fc0-190f-4676-be98-2cfb10068dde,690affa9-b74b-4ac0-9ff2-c08647eaebc5,Legal Assistance Volunteer Role,"['Legal Assistance', 'Branding', 'Cooking/Food Preparation']",Arts & Culture,one-time
+a548dbb7-616c-44c4-a5f3-f46c00fccb46,c47d884b-94ba-46a8-8119-795f15535ebd,Construction/Carpentry Volunteer Role,"['Construction/Carpentry', 'Animal Care/Handling', 'Management']",Rural Development,ongoing
+9a021508-c7a0-4f34-a228-e722307f9546,3d7abbf8-8097-49e7-a005-26b419a676ea,Research Volunteer Role,"['Research', 'Legal Assistance']",Mental Health,ongoing
+c55090a6-ac4c-4b30-b048-d8baddaeeae5,d92a1ca8-22fa-4a34-a817-48bee0545e9c,Data Analysis Volunteer Role,['Data Analysis'],Mental Health,ongoing
+89c2cb46-8e85-44b0-8d4b-3104deeb4225,9f329070-5891-4ee4-b533-0831206f81a9,Legal Assistance Volunteer Role,"['Legal Assistance', 'Artificial Intelligence']",Refugee Support,ongoing
+d56f63a7-498e-4cc6-9eab-da034f3e04fd,a5a41068-cdf6-407b-8eb2-9a6741441117,Construction/Carpentry Volunteer Role,"['Construction/Carpentry', 'Search Engine Marketing']",Elder Care,ongoing
+de6edd2a-0201-4db1-8670-9dd21b6a8fa2,a7ec1c3e-7f8c-44e7-962d-5f22616c6dbc,Elder Care Support Volunteer,"['Caregiving', 'Translation/Interpretation', 'Search Engine Marketing']",Peace and Justice,one-time
+96466978-6ddb-48b5-89fe-f63a2612a569,d62b88f8-9e37-4a11-812e-09fe0bc1eba6,Event Media Coverage Assistant,"['Information Technology', 'Photography, Video and Sound', 'Construction/Carpentry']",Rural Development,ongoing
+b95fc1a8-53d4-43ac-a265-bb93a2c42836,1fef3fc5-abf2-476b-9d6e-85823c412a7b,Counseling/Mental Health Support Volunteer Role,"['Counseling/Mental Health Support', 'Writing']",Health,one-time
+a4e9b480-51b3-4ff2-aa88-ac7a07790459,9b3330cd-5787-4052-8151-9b9e7bbcd927,Marketing Volunteer Role,['Marketing'],Community Development,one-time
+acf3e158-87cc-4730-83f3-189e685ea597,e4066e4c-afb4-4051-bbb5-07edead4f81a,Public Relations Volunteer Role,['Public Relations'],Community Development,one-time
+91eeeddf-5aa8-4e53-820b-8c0c71a462c5,d5a7583f-ce1d-4509-86b8-37611b8b311e,Information Technology Volunteer Role,['Information Technology'],Education,ongoing
+ecbcd71d-7ba0-447a-a54f-7ea9203ecd08,ec1dcbab-a8ac-47da-acd9-7587f92ec808,Digital Marketing Volunteer Role,"['Digital Marketing', 'Construction/Carpentry', 'Mentoring']",Human Rights,one-time
+b72b7143-0e72-45e9-9f46-f8e29b78d1a7,1be9381b-1bc0-4288-8a00-de71ae45a3c7,Crisis Management Volunteer Role,['Crisis Management'],Sustainability,ongoing
+9b9ab18f-dc01-46b5-8507-edb2028e51b4,1d2da803-b29a-41d1-8f39-cc8f2a55bf3d,Communications Volunteer Role,['Communications'],Water & Sanitation,ongoing
+bf951b37-5964-4bff-93ea-cc699a982acd,867b7624-f59e-4374-91c7-1c065a76eb20,Volunteer Web Developer for NGO,['Web Development'],Animals,ongoing
+d0008887-a513-4c21-ac73-a434e2f3949b,d5a7583f-ce1d-4509-86b8-37611b8b311e,Cooking/Food Preparation Volunteer Role,['Cooking/Food Preparation'],Education,ongoing
+228621cc-91cf-4649-8a39-3f7f4fdb7dbd,ede83a1b-ada1-4277-abb9-295fa0899737,Translation/Interpretation Volunteer Role,['Translation/Interpretation'],Arts & Culture,one-time
+fdf6dfc8-e6dd-4f0f-bcf7-474cfe41824d,9b3330cd-5787-4052-8151-9b9e7bbcd927,First Aid/Medical Volunteer Role,"['First Aid/Medical', 'Data Analysis']",Community Development,ongoing
+a97394df-8f4c-4262-801c-eda42784115b,5de2e802-160f-46b9-9941-69430e454915,Cooking/Food Preparation Volunteer Role,"['Cooking/Food Preparation', 'Management', 'Gardening/Agriculture']",Water & Sanitation,ongoing
+35fdbd46-9c69-4391-8b46-c653eee3e134,950a5e48-2fcb-4f70-9c3f-38089e3ec02b,Event Media Coverage Assistant,"['Cooking/Food Preparation', 'Photography, Video and Sound', 'Human Resources']",Refugee Support,one-time
+410ce4de-97f5-4110-8abf-690a2d9a5ac5,344d974d-9e24-4a32-b8c7-a0a6cd420a6a,Elder Care Support Volunteer,"['Graphic Design', 'Caregiving']",Human Rights,ongoing
+cbedde63-665f-41d7-a359-6b2d97928bf7,2b3f7498-ac96-4108-99b0-97d458305460,Community Event Organizer,['Event Planning'],Disability Support,one-time
+5a6aa79b-e1c2-4ee1-9bc3-a3db974a6147,02818c1d-66f9-4a6e-bb50-ff3df036aea3,Event Media Coverage Assistant,"['Photography, Video and Sound', 'Finance', 'Public Relations']",Education,one-time
+a9cb6027-5544-4731-9178-46d9e7ad665e,b461a38f-d677-4771-a606-9af7fb539ce8,Cooking/Food Preparation Volunteer Role,"['Cooking/Food Preparation', 'Talent Recruitment', 'Search Engine Marketing']",Youth Empowerment,one-time
+63d1ca47-6ee5-4eb6-a5b6-9fa7aff810fd,1d2da803-b29a-41d1-8f39-cc8f2a55bf3d,Project Management Volunteer Role,['Project Management'],Water & Sanitation,ongoing
+9871dd78-420c-4b05-b61d-90095e39b600,ea830ce1-8fd6-4ff9-923c-8d57a1d2df05,Cooking/Food Preparation Volunteer Role,"['Cooking/Food Preparation', 'Mentoring', 'Human Resources']",Gender Equality,one-time
+83ab6287-7ed5-492c-bd18-7175ebf261dc,8ae9d327-6b2a-4c5d-bf33-f9360efc68c8,Writing Volunteer Role,"['Writing', 'Talent Recruitment']",Gender Equality,one-time
+c9959697-2690-428f-8ca1-4314e70865f9,001dab0a-160c-445d-9901-e1b56179bcd7,First Aid/Medical Volunteer Role,['First Aid/Medical'],Animals,one-time
+6e63ac43-a83c-4003-90c2-f1d0be7e3b26,6b8fc711-fecd-41f7-9246-e6f83b49ff10,Communications Volunteer Role,"['Communications', 'Human Resources']",Youth Empowerment,ongoing
+50901697-a198-41f6-bf51-355bdb960e95,e6c0a64f-f056-485d-9c93-f29d90673290,Research Volunteer Role,"['Research', 'Strategy Consulting']",Animals,one-time
+203217dd-bfa5-4900-a535-6defadd7a37d,5ba3c888-e3b1-440e-89a0-81c370458340,Database Administration Volunteer Role,"['Database Administration', 'Leadership', 'Writing']",Elder Care,one-time
+d6296837-cbee-4d36-b4f9-aceaf11c9a18,a5fb19b5-7850-472f-a2b1-e1e6fc422cfe,Community Education Facilitator,"['Teaching/Tutoring', 'Branding', 'Fundraising']",Arts & Culture,ongoing
+4d3fd383-5ee7-443d-aec6-9c0379368892,5ed52cfd-2033-4ab4-94f4-e76873cbd1c4,Search Engine Marketing Volunteer Role,"['Search Engine Marketing', 'Project Management']",Food Security,one-time
+dfebe878-703f-49d7-a215-ce8b717ef5dd,b466b9b8-14d4-455b-bd0b-389899660550,Elder Care Support Volunteer,"['Animal Care/Handling', 'Caregiving', 'Music / Arts']",Human Rights,ongoing
+0f181d5a-8f40-4ff3-a124-487484f0d711,510e7ad8-0e04-4fee-a796-288a7166c102,Graphic Design Volunteer Role,"['Graphic Design', 'Gardening/Agriculture']",Sports & Recreation,one-time
+296e7fd6-a540-4702-885e-fdf3d1268476,344d974d-9e24-4a32-b8c7-a0a6cd420a6a,Artificial Intelligence Volunteer Role,"['Artificial Intelligence', 'Graphic Design']",Human Rights,ongoing
+e759ef9f-e551-4a5f-911e-a8773a974606,47f15688-ea82-45db-a1e8-369ca992a3d9,Counseling/Mental Health Support Volunteer Role,['Counseling/Mental Health Support'],Literacy,one-time
+89899bd6-287b-47c9-bf44-c646dba5ff9d,5f68efe7-c75d-4b1a-868f-99c07a2ed532,Project Management Volunteer Role,['Project Management'],Disaster Relief,ongoing
+59c36caa-921a-43ba-b0ea-46d443c5c5fc,1d2da803-b29a-41d1-8f39-cc8f2a55bf3d,Human Resources Volunteer Role,"['Human Resources', 'Organizational Design', 'Finance']",Water & Sanitation,one-time
+db12fe97-84f2-425d-bdd8-821ab39902ef,a47c3a91-ecbe-4f9f-919c-131a87d5178d,Marketing Volunteer Role,['Marketing'],Environment,one-time
+5fdad880-d196-4f8a-b16e-613ace2cbc6a,d25bf555-2d8c-4b41-92f3-8b8b4c361aff,Organizational Design Volunteer Role,"['Organizational Design', 'Public Relations', 'Counseling/Mental Health Support']",Sports & Recreation,ongoing
+c293bb01-6041-419c-89ac-639c72446aa8,ec1dcbab-a8ac-47da-acd9-7587f92ec808,Information Technology Volunteer Role,"['Information Technology', 'Training']",Human Rights,one-time
+5312a66e-45cc-4215-8506-79f6ad9ec499,995e67bd-0e24-45ed-9a92-c780d306439d,Community Education Facilitator,"['Teaching/Tutoring', 'Communications', 'Construction/Carpentry']",Environment,ongoing
+7296c409-f7cb-4772-a19b-498ee6455842,47f15688-ea82-45db-a1e8-369ca992a3d9,Talent Recruitment Volunteer Role,"['Talent Recruitment', 'Research', 'Legal Assistance']",Literacy,one-time
+8c7001d9-7805-4659-ada5-296c489a21e9,767c91e3-e70f-42a1-a38c-e70ad8b6e042,Community Education Facilitator,"['Legal Assistance', 'Teaching/Tutoring', 'Entrepreneurship']",Homelessness,ongoing
+e07cb9e2-d7a1-4fbf-a819-b1ee30f8f1e3,9c98ba72-7545-4f25-85b9-af8e2114e4b4,Marketing Volunteer Role,['Marketing'],Literacy,one-time
+66c21bb9-a5bc-427e-a748-d1c8a23b9965,467f69be-7aa8-458e-a2a3-e8e1f01eaec3,Digital Marketing Volunteer Role,"['Digital Marketing', 'Finance', 'Crisis Management']",Human Rights,one-time
+834b35ba-1b3e-4305-8bf7-5f4a87a397f3,b7000e6f-0fdd-4bdc-b1de-7ec7f7d1b047,Legal Assistance Volunteer Role,"['Legal Assistance', 'Digital Marketing']",Refugee Support,ongoing
+5b731c9e-45f7-470a-9f9d-471889b97002,bae2d091-4771-458c-a170-56498842e09f,Marketing Volunteer Role,['Marketing'],Food Security,ongoing
+cc520e79-dd2b-4e5c-8145-a9ae4cb2e591,5f68efe7-c75d-4b1a-868f-99c07a2ed532,Mentoring Volunteer Role,"['Mentoring', 'Sales']",Disaster Relief,one-time
+2f556c20-8d99-4612-bb58-f365f4f0eb96,0adf22ef-0008-4754-a6a9-7933c6e703e6,Gardening/Agriculture Volunteer Role,"['Gardening/Agriculture', 'Training']",Gender Equality,one-time
+e642f143-a97d-459e-a308-58a4cf7f36dd,1b2cd9da-7a8c-4d01-9897-e51da4280ea2,Mentoring Volunteer Role,['Mentoring'],Gender Equality,ongoing
+bf2282c0-d034-4b00-a2f2-7dc6cbfde42f,a5fb19b5-7850-472f-a2b1-e1e6fc422cfe,Business Development Volunteer Role,"['Business Development', 'Entrepreneurship', 'Branding']",Arts & Culture,ongoing
+ce1c041c-389c-4da1-840f-c7157aa4461f,68348bfb-ec72-4b5f-9454-34e228e24cf2,Writing Volunteer Role,"['Writing', 'Artificial Intelligence']",Sustainability,one-time
+4ce6196a-6466-495a-ae6f-6377d8b2fac3,731aa63b-de6e-4b4b-a37a-a4fc2aae82b3,Graphic Design Volunteer Role,"['Graphic Design', 'Sports Coaching', 'Public Relations']",Wildlife Conservation,one-time
+712c45ba-65cd-4d09-86b7-f16ff02209d5,e6c0a64f-f056-485d-9c93-f29d90673290,Finance Volunteer Role,"['Finance', 'Sports Coaching']",Animals,ongoing
+1b379b12-47e1-43f4-9994-ef27f8390435,c0f96f81-7aad-4b9e-bf4c-dec3b7ca2625,Construction/Carpentry Volunteer Role,['Construction/Carpentry'],Food Security,ongoing
+8f106c9d-0f4e-4393-b7e3-62e4009bf825,cf6800e0-c59a-4281-a3fa-bcc5dd6295c6,Social Media Volunteer Role,['Social Media'],Refugee Support,ongoing
+2625d512-a465-4354-a44f-879b223d0014,96b88269-14e8-4420-bba3-ea67b9d77a84,Human Resources Volunteer Role,['Human Resources'],Human Rights,ongoing
+1401ef20-dd7a-420d-8573-15aac48365bf,9f711f1c-79b0-4bdf-a75d-4afb370c4696,General Labour Volunteer Role,"['General Labour', 'Sports Coaching', 'Project Management']",Health,one-time
+3da0a788-c2c5-400b-8d62-0a5e93b88432,8de29f28-4717-48c2-9216-f9297fd48130,Cooking/Food Preparation Volunteer Role,['Cooking/Food Preparation'],Wildlife Conservation,one-time
+ebb5266c-dc46-4792-9666-dd629b43322a,9fa13c47-fca8-4676-8d0b-286f6995416f,Gardening/Agriculture Volunteer Role,"['Gardening/Agriculture', 'Social Media']",Mental Health,ongoing
+a71d10ff-4bd2-4940-aa6c-f64c59994a30,2a42ba40-de25-4135-8191-9f09bd9f4a30,Information Technology Volunteer Role,['Information Technology'],Sports & Recreation,one-time
+e93a6a27-a142-414b-8c6c-e73ad734f2b0,e9ced122-8d3f-447d-8831-81ac20d51669,Project Management Volunteer Role,"['Project Management', 'Database Administration', 'Strategy Consulting']",Sports & Recreation,ongoing
+477bf9e0-dc4a-412c-a7d0-07b596d807ed,5de2e802-160f-46b9-9941-69430e454915,Community Education Facilitator,"['Teaching/Tutoring', 'Strategy Consulting', 'Caregiving']",Water & Sanitation,one-time
+32b6856c-3c52-47e6-945e-48309cc2a1bf,ad58a109-8bf4-48fc-adc2-8299c3d3000d,Fundraising Campaign Volunteer,"['Artificial Intelligence', 'Search Engine Marketing', 'Fundraising']",Food Security,one-time
+4f67b70c-3c98-45ab-9cf5-eaf226c19a0b,1b2cd9da-7a8c-4d01-9897-e51da4280ea2,Talent Recruitment Volunteer Role,"['Talent Recruitment', 'Translation/Interpretation']",Gender Equality,one-time
+d925874d-9eb1-477f-9f3f-ff894cf6dacf,d9cdf8c9-067d-4bc6-af4c-f7d097c90fa2,Animal Care/Handling Volunteer Role,"['Animal Care/Handling', 'Public Relations']",Health,ongoing
+e0a82468-76ad-45eb-a287-3667bce646e4,84aad6c8-a641-4bfa-8ce1-25926c4d5815,Digital Marketing Volunteer Role,"['Digital Marketing', 'Talent Recruitment', 'Database Administration']",Education,one-time
+c746f52f-e127-417e-a471-bd020253309d,aa9458b8-b825-46c1-85c1-e97c5efbaf58,Business Development Volunteer Role,['Business Development'],Gender Equality,ongoing
+9ddf60ca-ef07-47d1-a1d7-07df6d33d3be,2017cc0a-cd7b-494c-b59d-8da2cc109198,Volunteer Web Developer for NGO,"['General Labour', 'Web Development', 'Gardening/Agriculture']",Homelessness,one-time
+77a29b61-e8ab-4f28-b390-9c279d477d7d,5f68efe7-c75d-4b1a-868f-99c07a2ed532,Business Development Volunteer Role,"['Business Development', 'Graphic Design', 'Human Resources']",Disaster Relief,ongoing
+379882fb-13a9-40d1-ac09-b857684193f6,562da79c-e719-4cba-a2fc-95fa422944d4,Gardening/Agriculture Volunteer Role,"['Gardening/Agriculture', 'First Aid/Medical', 'Sales']",Human Rights,ongoing
+18bb9268-eb99-4b55-9e08-7fee8df63871,1b2cd9da-7a8c-4d01-9897-e51da4280ea2,Leadership Volunteer Role,"['Leadership', 'First Aid/Medical']",Gender Equality,one-time
+c5f5e06a-b101-458a-841c-f5338f1c77a6,487e8728-cf0b-4bf1-8c53-00f14183af96,Volunteer Web Developer for NGO,['Web Development'],Youth Empowerment,one-time
+6f107b40-c699-400e-ab38-251cbe45052e,7223773e-eb45-4732-96e2-ff9eb6731222,Digital Marketing Volunteer Role,['Digital Marketing'],Food Security,ongoing
+b74868a3-2728-4305-b3f4-6a5eebc20c7a,873ec16f-64ad-46cf-a3f4-d286a3dc72e4,Legal Assistance Volunteer Role,"['Legal Assistance', 'Database Administration', 'Information Technology']",Disaster Relief,one-time
+a4f1961f-f593-40c7-89f3-08880541939c,c6b64cce-2c46-4efc-a6a6-0069258130e4,General Labour Volunteer Role,"['General Labour', 'Leadership']",Sports & Recreation,ongoing
+e1496878-01ac-40a5-b86d-9fd377ac0364,47d4f77f-310d-4881-8b52-3720415343e6,Elder Care Support Volunteer,['Caregiving'],Youth Empowerment,ongoing
+14dfd391-285c-4f57-8536-eaead5853e94,5ed52cfd-2033-4ab4-94f4-e76873cbd1c4,Gardening/Agriculture Volunteer Role,['Gardening/Agriculture'],Food Security,ongoing
+2bf26cd3-00b5-47bf-9ef6-c29efd52131e,2ce4bb1d-dd5c-40fc-bdd9-ab9d78113db2,Writing Volunteer Role,"['Writing', 'General Labour']",Food Security,one-time
+43c8d074-0c4d-4f2a-a7be-40bd4515ffa3,9f711f1c-79b0-4bdf-a75d-4afb370c4696,Counseling/Mental Health Support Volunteer Role,['Counseling/Mental Health Support'],Health,ongoing
+e3d079dd-265f-4ca8-8ae9-390e233239c6,59b6d2dc-546c-4ece-964a-d6fd7570cf3c,Community Education Facilitator,['Teaching/Tutoring'],Food Security,ongoing
+7b0bf0c7-75f7-4085-8920-42d7093eb873,dabd5398-a46e-4da3-bb7e-566dbc76bdec,Construction/Carpentry Volunteer Role,['Construction/Carpentry'],Education,ongoing
+73799338-2603-4076-a07a-3ebb45733032,e4066e4c-afb4-4051-bbb5-07edead4f81a,Finance Volunteer Role,"['Finance', 'Database Administration', 'Marketing']",Community Development,ongoing
+4b4bcd3b-191a-4798-a60f-4b6712e84ffc,98a826e5-2bec-4ab4-a9b4-fd13b1a8bf50,Marketing Volunteer Role,"['Marketing', 'Crisis Management']",Climate,one-time
+782f0612-2de5-483d-8efb-8b5421c5db34,2eb037ec-bcee-4877-9763-3d40a79f5e55,General Labour Volunteer Role,"['General Labour', 'Finance']",Rural Development,one-time
+36edf941-e1cb-4b45-b633-dae13037d2a7,41b0d64e-7a2d-4177-857c-ea0b3fbefd65,Counseling/Mental Health Support Volunteer Role,"['Counseling/Mental Health Support', 'Human Resources', 'Translation/Interpretation']",Education,one-time
+772a96ce-045e-42bd-8218-d63009e7ae13,c1e06cac-4df9-4d2b-8aa5-7dbe8bb8c8dd,Research Volunteer Role,"['Research', 'Training', 'Strategy Consulting']",Disaster Relief,ongoing
+f42ebe05-ad43-4728-ab19-dd65cc45e9c9,a7ec1c3e-7f8c-44e7-962d-5f22616c6dbc,Counseling/Mental Health Support Volunteer Role,"['Counseling/Mental Health Support', 'Business Development']",Peace and Justice,one-time
+607295a3-fc92-4d54-b552-674f25c32b9e,dc146958-fa9b-49b6-92fd-7fa45f936c39,Sales Volunteer Role,"['Sales', 'Database Administration', 'Crisis Management']",Health,one-time
+a64c3a95-529e-4eb2-9a4c-9a0c7c3ba28c,ef6ee87a-c55b-46b7-9e26-e9c115915c70,Community Event Organizer,"['Research', 'Event Planning']",Disability Support,one-time
+70c46bc4-fb5c-4d6f-8c71-73d4a370d16b,17699a46-920e-4545-b8e3-b2bcf0838258,Organizational Design Volunteer Role,"['Organizational Design', 'Human Resources', 'Sales']",Community Development,ongoing
+736cb11f-c374-4f67-94a0-e6e33b57f996,02818c1d-66f9-4a6e-bb50-ff3df036aea3,Community Education Facilitator,"['Human Resources', 'Teaching/Tutoring']",Education,ongoing
+e0671cbb-0434-4a30-bf18-9e80a05e9391,7f9a84cd-44e0-4cf6-84ef-49a0ef808f90,Event Media Coverage Assistant,"['General Labour', 'Artificial Intelligence', 'Photography, Video and Sound']",Community Development,ongoing
+a8a790e8-6bf0-4c44-97b5-9ea860158e66,8959bb30-4b85-4cea-8caf-ecc4e51569e9,Social Media Volunteer Role,['Social Media'],Peace and Justice,one-time
+b868d2a9-f71e-46c8-a4ad-c306983f81e3,487e8728-cf0b-4bf1-8c53-00f14183af96,Data Analysis Volunteer Role,['Data Analysis'],Youth Empowerment,one-time
+ae8b7e81-2d47-4224-bd9a-13486c532e4d,f4b60259-cedd-46eb-a6f6-696b7ad9d03d,Public Relations Volunteer Role,"['Public Relations', 'Translation/Interpretation']",Mental Health,ongoing
+0ddfb698-7e39-44c7-bec4-f84a3f01ff79,a4a90d70-48e2-444b-b53d-20396f02797d,Data Analysis Volunteer Role,"['Data Analysis', 'Organizational Design', 'Strategy Consulting']",Animals,one-time
+1f57b4d3-5a0a-4bba-be89-90ee49a070ba,fc6937c9-ae65-4fab-bcd6-e1dc84429b4a,Communications Volunteer Role,"['Communications', 'Accounting', 'Crisis Management']",Elder Care,ongoing
+05cc17ca-6d4c-4201-a246-389c445a0b70,6ff1705c-dffb-45a3-82a8-42555aa267f0,Accounting Volunteer Role,"['Accounting', 'Gardening/Agriculture', 'Leadership']",Wildlife Conservation,one-time
+9e5eadaa-5442-44e1-9c5a-ea70d6a97992,5ea42db7-cbd6-474b-9675-1d3ed7d47ab4,Legal Assistance Volunteer Role,"['Legal Assistance', 'First Aid/Medical', 'Crisis Management']",Youth Empowerment,ongoing
+fe3fdef3-94d7-400c-99ad-e5eeb3c56aa5,d3af66e8-6c81-40a1-b0de-d1f274ae85cb,Gardening/Agriculture Volunteer Role,['Gardening/Agriculture'],Disability Support,one-time
+71c8f2af-219d-4680-b0ef-dec1f8947f72,8588d8f0-ca68-401e-b812-4142e808fa08,Digital Marketing Volunteer Role,"['Digital Marketing', 'General Labour', 'Sports Coaching']",Youth Empowerment,one-time
+cb532729-9879-475a-9187-62b9f60da378,a038df7d-0552-42c1-a80e-824f0551d93d,Talent Recruitment Volunteer Role,['Talent Recruitment'],Community Development,one-time
+ddcab0f7-86a8-463a-8063-b9df44bfaf02,ad58a109-8bf4-48fc-adc2-8299c3d3000d,Entrepreneurship Volunteer Role,"['Entrepreneurship', 'Talent Recruitment']",Food Security,one-time
+2261ee4a-9efd-458d-8065-3227a46896aa,fc1db530-dc38-43ca-b6dd-9c606814ffb4,Gardening/Agriculture Volunteer Role,"['Gardening/Agriculture', 'Public Relations', 'Social Media']",Community Development,one-time
+0c9b25ef-9d6e-4e76-86cf-11fedc7267a6,a038df7d-0552-42c1-a80e-824f0551d93d,Animal Care/Handling Volunteer Role,['Animal Care/Handling'],Community Development,one-time
+2f3ff83f-8ca2-4a24-8f94-e4374f8a08b0,487e8728-cf0b-4bf1-8c53-00f14183af96,Marketing Volunteer Role,"['Marketing', 'General Labour', 'Legal Assistance']",Youth Empowerment,one-time
+34b2216f-9cf9-419a-a187-b994715bc00b,dc146958-fa9b-49b6-92fd-7fa45f936c39,Engineering Volunteer Role,"['Engineering', 'Music / Arts', 'Entrepreneurship']",Health,one-time
+8d087940-7733-43ff-8708-e8f8ce34881e,1c27bb04-3afe-4dda-913e-ed0f5d47cdcd,Search Engine Marketing Volunteer Role,"['Search Engine Marketing', 'Music / Arts']",Water & Sanitation,ongoing
+7fa6fe5c-2f69-4521-881a-aeb5055f767a,b7000e6f-0fdd-4bdc-b1de-7ec7f7d1b047,Fundraising Campaign Volunteer,"['Construction/Carpentry', 'Fundraising']",Refugee Support,ongoing
+f5b6a131-cc85-4b8c-b707-9edbd538d91a,fb5da50e-235c-40a8-88b1-65a2d60fcf64,Organizational Design Volunteer Role,['Organizational Design'],Homelessness,ongoing
+8af03136-34de-47f0-80a8-c1c6f4e1be92,c7baa6a4-1425-427e-b10f-7d40369e8567,Community Education Facilitator,"['Animal Care/Handling', 'Teaching/Tutoring', 'Information Technology']",Animals,one-time
+1b74ec96-6332-4024-baa2-37c0b1607182,d1372bae-d66c-4907-a4cf-b9420a60fe5f,Management Volunteer Role,['Management'],Community Development,one-time
+321eab26-b013-4af9-b9da-cc25e975e4dd,5ba3c888-e3b1-440e-89a0-81c370458340,Research Volunteer Role,"['Research', 'Gardening/Agriculture', 'Sales']",Elder Care,ongoing
+c13b033c-2fe4-4335-9f64-8a9d1defc972,9fa13c47-fca8-4676-8d0b-286f6995416f,Community Education Facilitator,"['Search Engine Marketing', 'Communications', 'Teaching/Tutoring']",Mental Health,ongoing
+1b602a63-0170-4316-984d-85c832d8ea3c,aa9458b8-b825-46c1-85c1-e97c5efbaf58,Community Education Facilitator,"['Cooking/Food Preparation', 'Leadership', 'Teaching/Tutoring']",Gender Equality,ongoing
+fc29b41e-4708-46df-b110-fcff25610627,21706a11-5ef1-437f-9533-9457f770cb9c,General Labour Volunteer Role,['General Labour'],Education,one-time
+a306fb0f-fb90-4234-bc5a-a8467c2b46a3,d941c74f-03ee-4d91-9b03-09ca89f61e3d,Database Administration Volunteer Role,"['Database Administration', 'Accounting']",Wildlife Conservation,one-time
+c30bf95f-f5de-4fed-a3ed-8f0c0754c1e7,ec26a19c-978f-4cbe-afed-a4f676b87244,Sports Coaching Volunteer Role,"['Sports Coaching', 'Organizational Design']",Gender Equality,one-time
+ffd4329b-b2da-4744-a61c-3b90c67eb24c,79b7d830-f52a-4633-99ef-328a55a0bd75,Animal Care/Handling Volunteer Role,"['Animal Care/Handling', 'Entrepreneurship']",Poverty,ongoing
+6f5dd39e-6677-487d-be80-46a02abefeef,ad9e9971-f930-4697-b75e-c2cf7e242e64,Sports Coaching Volunteer Role,"['Sports Coaching', 'Information Technology', 'Accounting']",Elder Care,one-time
+713a9872-fb09-4e18-b88d-8a8819add369,5de2e802-160f-46b9-9941-69430e454915,Fundraising Campaign Volunteer,"['Communications', 'Fundraising']",Water & Sanitation,ongoing
+3dce2975-b405-4296-b17f-71994ba05ec7,d5a7583f-ce1d-4509-86b8-37611b8b311e,Construction/Carpentry Volunteer Role,"['Construction/Carpentry', 'Search Engine Marketing', 'Accounting']",Education,one-time
+c02ac60f-fb93-4435-9eb4-f6903fd026e4,10de366d-6720-4187-b374-0fd14f3e65a5,Social Media Volunteer Role,"['Social Media', 'Writing']",Rural Development,one-time
+443e9526-dd0e-4ec4-97de-bb43ef1e7d54,bf4e936e-78a4-423d-ab39-d1f8f5275481,Social Media Volunteer Role,['Social Media'],Gender Equality,ongoing
+9a5d2596-72d1-40b3-a038-a69e73dd826d,3d7abbf8-8097-49e7-a005-26b419a676ea,First Aid/Medical Volunteer Role,"['First Aid/Medical', 'Entrepreneurship']",Mental Health,one-time
+f3fd485e-f4b0-4881-a228-a5744ada1587,5ba3c888-e3b1-440e-89a0-81c370458340,Sports Coaching Volunteer Role,['Sports Coaching'],Elder Care,ongoing
+40e10274-8d88-444f-8a33-f6f24f45f3a0,ffd52b35-14f1-438e-8bb0-0c476378895a,Crisis Management Volunteer Role,"['Crisis Management', 'Animal Care/Handling']",Homelessness,one-time
+ffe83f02-63bc-4bc4-a8ad-426ac00335cf,9f711f1c-79b0-4bdf-a75d-4afb370c4696,Cooking/Food Preparation Volunteer Role,"['Cooking/Food Preparation', 'Translation/Interpretation']",Health,ongoing
+662658e0-fc02-4891-9d94-4fc912e80fb1,c47d884b-94ba-46a8-8119-795f15535ebd,Business Development Volunteer Role,"['Business Development', 'Information Technology', 'Cooking/Food Preparation']",Rural Development,ongoing
+8d1d7a2f-f87e-445b-b30b-116e3acb590a,a5a41068-cdf6-407b-8eb2-9a6741441117,Talent Recruitment Volunteer Role,['Talent Recruitment'],Elder Care,ongoing
+96a52772-a0b6-4201-a882-5863a10d5d6d,fa39318c-f880-4367-ad8f-f4b075a59f94,Event Media Coverage Assistant,"['Photography, Video and Sound', 'Sports Coaching']",Health,one-time
+7b96709b-2eba-464a-9caf-9440a6e4822c,2f1fcbc1-f7d9-4645-bfa4-104df224f5f7,Event Media Coverage Assistant,"['Photography, Video and Sound', 'Data Analysis', 'Gardening/Agriculture']",Sustainability,one-time
+be7efe8f-1b9a-43e0-8a5b-b3a876b82f71,3d83b06c-696e-422c-a49d-9c6af496883f,Sales Volunteer Role,"['Sales', 'Search Engine Marketing']",Environment,one-time
+e7866749-8005-4924-a6b5-415da8dc221f,1427b02a-8d99-44da-9a15-1300efe5d30b,Human Resources Volunteer Role,"['Human Resources', 'Leadership']",Homelessness,one-time
+4f5b697b-354f-42d8-93d1-934e218d4bf0,f3f31008-bc68-4199-9c32-f8609f980c39,Public Relations Volunteer Role,"['Public Relations', 'Information Technology']",Community Development,ongoing
+31f14416-3759-4139-9a1d-11882f749bac,bf4e936e-78a4-423d-ab39-d1f8f5275481,Music / Arts Volunteer Role,['Music / Arts'],Gender Equality,one-time
+d66073ed-a6a5-4f16-bed0-be094748488c,ef085e07-dc92-4066-963a-23912b48cf9b,Human Resources Volunteer Role,['Human Resources'],Disaster Relief,ongoing
+643772bc-514d-4160-9c0b-0e42ddea6be7,9f329070-5891-4ee4-b533-0831206f81a9,First Aid/Medical Volunteer Role,['First Aid/Medical'],Refugee Support,one-time
+39522131-9977-43a4-8520-3783f5fba876,510e7ad8-0e04-4fee-a796-288a7166c102,First Aid/Medical Volunteer Role,"['First Aid/Medical', 'Translation/Interpretation']",Sports & Recreation,ongoing
+7e3e2a2e-927a-43d4-9453-88f97e9b300b,5ed52cfd-2033-4ab4-94f4-e76873cbd1c4,Talent Recruitment Volunteer Role,"['Talent Recruitment', 'Management']",Food Security,one-time
+508c6531-9b7d-434a-8476-6f41bcc5f336,995e67bd-0e24-45ed-9a92-c780d306439d,Event Media Coverage Assistant,"['Entrepreneurship', 'Crisis Management', 'Photography, Video and Sound']",Environment,one-time
+ae0dc112-dcf8-47ec-b4dc-30e0efde1802,d979bd9c-7e51-481f-9723-c7802370fefb,Entrepreneurship Volunteer Role,"['Entrepreneurship', 'Project Management']",Health,one-time
+11210e3c-bab1-44f3-ba1c-6c926e7b43ab,68348bfb-ec72-4b5f-9454-34e228e24cf2,Entrepreneurship Volunteer Role,"['Entrepreneurship', 'Management']",Sustainability,ongoing
+6211b2e2-dd14-4a2c-abaa-54deedadece4,ec1dcbab-a8ac-47da-acd9-7587f92ec808,Public Relations Volunteer Role,"['Public Relations', 'Sports Coaching', 'Information Technology']",Human Rights,ongoing
+6878049f-2403-4356-a17e-1afcb2554b0a,e3fa15d7-1b74-4ce9-98eb-4e50fdb4b8d7,Marketing Volunteer Role,['Marketing'],Peace and Justice,ongoing
+32402e59-f1be-4fe2-b424-6f59905e98e8,46474f94-014f-472d-ac73-93be50fadc86,Counseling/Mental Health Support Volunteer Role,"['Counseling/Mental Health Support', 'Legal Assistance']",Arts & Culture,one-time
+6915b2c8-6eee-43ad-ba00-302d6cd91cb6,1427b02a-8d99-44da-9a15-1300efe5d30b,Artificial Intelligence Volunteer Role,['Artificial Intelligence'],Homelessness,ongoing
+f4d34d08-0af9-4e27-bbc5-eb92e836ad78,9e4a6ebf-777c-4afe-a786-2190fbdf7abc,General Labour Volunteer Role,['General Labour'],Arts & Culture,one-time
+4ac707c1-c5ac-4d96-a247-e272fea73258,995e67bd-0e24-45ed-9a92-c780d306439d,Graphic Design Volunteer Role,"['Graphic Design', 'Construction/Carpentry', 'Search Engine Marketing']",Environment,ongoing
+010c06fc-3622-4e17-b213-fb33f91f9241,8930a536-9fe3-47cd-be68-65d7fd16c22e,Marketing Volunteer Role,"['Marketing', 'Cooking/Food Preparation', 'Branding']",Peace and Justice,one-time
+e5328483-f047-46fd-8d21-2d78e9dadc0a,751c3700-be4a-4fc9-8619-b52f740bfce1,General Labour Volunteer Role,"['General Labour', 'Social Media']",Rural Development,ongoing
+9be47892-02f4-4c73-9934-baa4af946ad7,a038df7d-0552-42c1-a80e-824f0551d93d,Business Development Volunteer Role,['Business Development'],Community Development,ongoing
+0b8595c3-cfe0-4d5f-a8be-79e3002218a5,3d7abbf8-8097-49e7-a005-26b419a676ea,Management Volunteer Role,['Management'],Mental Health,ongoing
+b07fda77-6a3c-4106-936d-b228d8f59c8b,b5d169f9-1160-4da3-9154-6cfa9bbc594a,Elder Care Support Volunteer,['Caregiving'],Literacy,ongoing
+6491a1eb-e13c-4c60-b039-e82a5b981637,c6b64cce-2c46-4efc-a6a6-0069258130e4,Gardening/Agriculture Volunteer Role,"['Gardening/Agriculture', 'Engineering', 'Sports Coaching']",Sports & Recreation,ongoing
+e0fd8437-8955-4abe-8318-e2e866d436e3,79b7d830-f52a-4633-99ef-328a55a0bd75,Public Relations Volunteer Role,"['Public Relations', 'Social Media']",Poverty,one-time
+c195a94d-1617-49e3-8a1e-8a39130b242b,b7a6cc25-a9c7-4691-a809-b2c2e5ed455c,Training Volunteer Role,"['Training', 'Human Resources', 'Crisis Management']",Rural Development,one-time
+ed2325b5-2ad1-467f-adec-2302459e32dd,1f0e6814-ce76-49f8-bdd4-a7133cabe8dd,Crisis Management Volunteer Role,"['Crisis Management', 'Management', 'Public Relations']",Community Development,ongoing
+2cbdd3e2-3f48-4556-b13a-8430c64ec345,fb5da50e-235c-40a8-88b1-65a2d60fcf64,Volunteer Web Developer for NGO,['Web Development'],Homelessness,one-time
+5adc9294-d457-44a4-af39-90df5258586e,79b7d830-f52a-4633-99ef-328a55a0bd75,Music / Arts Volunteer Role,"['Music / Arts', 'Writing']",Poverty,one-time
+9e67f2fb-2834-4831-b4a2-1c0aea99f269,7255bc8d-fdf0-47f0-aeb4-6c8f993345ad,Social Media Volunteer Role,"['Social Media', 'Search Engine Marketing', 'Crisis Management']",Community Development,ongoing
+0e258b0f-0779-454b-b8d9-69b1c6693baa,fa39318c-f880-4367-ad8f-f4b075a59f94,First Aid/Medical Volunteer Role,['First Aid/Medical'],Health,one-time
+a4c8f639-0d10-489e-a39b-388fd04a167e,ad9e9971-f930-4697-b75e-c2cf7e242e64,Crisis Management Volunteer Role,"['Crisis Management', 'Artificial Intelligence']",Elder Care,ongoing
+831003f3-11bf-40ad-851d-21e181f9b757,1c27bb04-3afe-4dda-913e-ed0f5d47cdcd,Gardening/Agriculture Volunteer Role,"['Gardening/Agriculture', 'Cooking/Food Preparation']",Water & Sanitation,one-time
+d3f6fb1e-5cfd-4aa6-8b38-3ae8102cf873,b98f459c-0284-4090-b1df-ff0e363fb534,Writing Volunteer Role,['Writing'],Mental Health,one-time
+921f930f-eb25-4341-a666-50be4f0bbe15,6a9b6c82-7348-4df8-ad34-af1b817d645d,Fundraising Campaign Volunteer,"['Event Planning', 'Fundraising', 'Public Relations']",Education,ongoing
+9f3ec53e-257f-4cde-8c04-192e501559a2,3b4151b1-d059-44bc-a3bd-b6fbd7d6d02c,Animal Care/Handling Volunteer Role,"['Animal Care/Handling', 'Branding', 'General Labour']",Arts & Culture,one-time
+08b4f589-cca3-4439-9a45-98d5d21b2c75,6b8fc711-fecd-41f7-9246-e6f83b49ff10,First Aid/Medical Volunteer Role,['First Aid/Medical'],Youth Empowerment,ongoing
+40cba8c4-968a-4800-af21-bb7fbbdc3343,7a609724-e208-48a1-baf2-8aef9116e625,Information Technology Volunteer Role,"['Information Technology', 'Research']",Refugee Support,ongoing
+5af784ab-e1b3-4e9c-9c42-41d4f8b2228d,23dd3311-77aa-4b23-9701-13aea2e13295,Social Media Volunteer Role,"['Social Media', 'Training', 'Research']",Human Rights,one-time
+95241e0c-e407-49b2-88c5-a87bf033061f,bf4e936e-78a4-423d-ab39-d1f8f5275481,Fundraising Campaign Volunteer,"['Legal Assistance', 'Fundraising', 'Sales']",Gender Equality,ongoing
+2d7cbdb9-5ef4-46b7-9baf-37d98ae37eb6,9e4a6ebf-777c-4afe-a786-2190fbdf7abc,Gardening/Agriculture Volunteer Role,"['Gardening/Agriculture', 'Crisis Management', 'Search Engine Marketing']",Arts & Culture,one-time
+85ad2dd4-eea8-4c38-8ac2-b17dedaf47a5,d3af66e8-6c81-40a1-b0de-d1f274ae85cb,Public Relations Volunteer Role,['Public Relations'],Disability Support,ongoing
+37e61c40-5e7a-4586-9579-e3400d38a0f3,b7000e6f-0fdd-4bdc-b1de-7ec7f7d1b047,Management Volunteer Role,"['Management', 'Project Management', 'Gardening/Agriculture']",Refugee Support,ongoing
+f5cbf565-3ad8-4f76-af89-354cc2bc4f7a,6a9b6c82-7348-4df8-ad34-af1b817d645d,Community Event Organizer,"['Event Planning', 'Legal Assistance']",Education,one-time
+e6e827ac-7196-455d-8371-c60e58ee5c3f,1f0e6814-ce76-49f8-bdd4-a7133cabe8dd,Strategy Consulting Volunteer Role,['Strategy Consulting'],Community Development,one-time
+b65c65fd-3b97-48ad-bcf5-c0dd0f556aa1,58c9bfca-2a3c-4f7b-b048-47753935682e,Legal Assistance Volunteer Role,['Legal Assistance'],Mental Health,one-time
+d57cd399-c056-416e-a1b1-a698b6703cf8,dcd2c301-9552-476e-ba05-ad033484975e,Event Media Coverage Assistant,"['Marketing', 'Photography, Video and Sound', 'General Labour']",Literacy,ongoing
+20514bf8-0374-4e9f-83f2-848c492f1b2b,000b6770-24d1-454e-b184-10a66d7245a1,Project Management Volunteer Role,['Project Management'],Animals,ongoing
+f0c3354a-b5c2-4477-8f18-ba4cc5a52163,d5a7583f-ce1d-4509-86b8-37611b8b311e,Elder Care Support Volunteer,"['Project Management', 'Public Relations', 'Caregiving']",Education,ongoing
+dbada08b-c433-4e39-b726-7af4cf76ff30,9fc05435-eea5-489b-8d96-26fa8aa5bb22,Accounting Volunteer Role,"['Accounting', 'General Labour', 'Mentoring']",Mental Health,ongoing
+600b030f-5726-4ea3-8864-448b7b5d8125,5fa5aa22-f4fa-44a0-b096-c470ed708cf6,Finance Volunteer Role,"['Finance', 'Music / Arts']",Education,one-time
+880a0094-76f1-4548-a3b6-0686ec706120,fc6937c9-ae65-4fab-bcd6-e1dc84429b4a,Construction/Carpentry Volunteer Role,"['Construction/Carpentry', 'Graphic Design', 'Organizational Design']",Elder Care,ongoing
+28a6382e-8a78-41ec-a768-f1d27b81236b,fa39318c-f880-4367-ad8f-f4b075a59f94,Elder Care Support Volunteer,['Caregiving'],Health,ongoing
+a203ada5-4aa5-4a8f-b7da-b3aea16e12ed,f0d27aea-3071-48a3-a297-e2d401e63c6d,Event Media Coverage Assistant,"['Sales', 'Photography, Video and Sound']",Water & Sanitation,ongoing
+55ae1993-672f-4127-b04f-b0ba3a9c5099,7be5ba8f-29dd-47cb-8d52-0b0dc617a05b,Training Volunteer Role,"['Training', 'Information Technology']",Mental Health,one-time
+0a302323-29db-4c8d-a905-2251838b3e0d,9407fdfe-08bd-402b-808d-dacfa86fce56,Database Administration Volunteer Role,['Database Administration'],Animals,ongoing
+1739e181-cdf7-431b-9610-1a8c39156484,1fef3fc5-abf2-476b-9d6e-85823c412a7b,Talent Recruitment Volunteer Role,"['Talent Recruitment', 'Marketing']",Health,one-time
+c30763e8-355d-4c41-98fe-538ded0bcec6,562da79c-e719-4cba-a2fc-95fa422944d4,Fundraising Campaign Volunteer,['Fundraising'],Human Rights,one-time
+e2eac841-fb39-4ce9-8117-73a71dac3fd6,8930a536-9fe3-47cd-be68-65d7fd16c22e,Elder Care Support Volunteer,"['Leadership', 'Legal Assistance', 'Caregiving']",Peace and Justice,one-time
+75606b34-f76e-446e-9e63-c8851478bfe3,bc32a6c8-9dd7-40a2-9cf7-c90bbe8c5b10,Community Event Organizer,['Event Planning'],Education,ongoing
+021f19bd-a7b8-49b0-b1f9-7c86e2566256,dc146958-fa9b-49b6-92fd-7fa45f936c39,Elder Care Support Volunteer,"['Gardening/Agriculture', 'Caregiving', 'General Labour']",Health,one-time
+f86012f4-1d90-43b4-a1d4-8c44b23dfa63,dc146958-fa9b-49b6-92fd-7fa45f936c39,Elder Care Support Volunteer,"['Caregiving', 'Construction/Carpentry', 'Counseling/Mental Health Support']",Health,ongoing
+d8e286de-4b75-4484-aec3-18969e5efcc3,a5a41068-cdf6-407b-8eb2-9a6741441117,Data Analysis Volunteer Role,['Data Analysis'],Elder Care,ongoing
+33d75bb2-1569-4559-a1e0-e71067f3bcb5,0d0c4d20-1813-40ef-baed-6fd2dbd18f0b,Cooking/Food Preparation Volunteer Role,['Cooking/Food Preparation'],Peace and Justice,ongoing
+cea16208-2081-41fd-85e3-9580984555f1,2a0a9266-2506-4366-b81d-5f1e0a1eec08,Sales Volunteer Role,['Sales'],Literacy,ongoing
+ffc3045b-e8c0-4091-a489-f42e744ae120,a7ec1c3e-7f8c-44e7-962d-5f22616c6dbc,Cooking/Food Preparation Volunteer Role,"['Cooking/Food Preparation', 'Music / Arts', 'Entrepreneurship']",Peace and Justice,one-time
+159448d9-89f1-4d00-91a6-65ce29a16cbd,ede83a1b-ada1-4277-abb9-295fa0899737,Sales Volunteer Role,"['Sales', 'Music / Arts']",Arts & Culture,one-time
+0f2523d6-00e1-4af3-ae79-97b5f56f35ab,e9ced122-8d3f-447d-8831-81ac20d51669,Research Volunteer Role,"['Research', 'Human Resources']",Sports & Recreation,one-time
+a664c3cf-acdc-43ae-b2f4-de6b0c54bfd3,7f9a84cd-44e0-4cf6-84ef-49a0ef808f90,Community Education Facilitator,"['Teaching/Tutoring', 'Digital Marketing', 'Crisis Management']",Community Development,one-time
+a5e3d2f1-85f4-4e6d-b083-8b016b44dbcb,9f711f1c-79b0-4bdf-a75d-4afb370c4696,Human Resources Volunteer Role,"['Human Resources', 'Branding', 'First Aid/Medical']",Health,one-time
+0c39dfa8-8b64-4bfb-a8d0-10971a76eff2,10de366d-6720-4187-b374-0fd14f3e65a5,Training Volunteer Role,"['Training', 'Engineering', 'Public Relations']",Rural Development,one-time
+7c9c65e3-efb3-4e50-a9f5-448d34e7bed4,d25bf555-2d8c-4b41-92f3-8b8b4c361aff,Accounting Volunteer Role,"['Accounting', 'First Aid/Medical', 'Crisis Management']",Sports & Recreation,ongoing
+df8a0f3e-18f4-4f0d-a809-773046ca8e4d,2f1fcbc1-f7d9-4645-bfa4-104df224f5f7,Social Media Volunteer Role,"['Social Media', 'Animal Care/Handling', 'Graphic Design']",Sustainability,ongoing
+2bacdd6c-252b-4bdc-ac8a-aee864314cc1,b7ce3064-e5f8-4d3f-9e77-2c749917f950,Entrepreneurship Volunteer Role,['Entrepreneurship'],Arts & Culture,ongoing
+c4b1dca8-92f6-4e65-bdc4-5e192b03ce02,7f9a84cd-44e0-4cf6-84ef-49a0ef808f90,Communications Volunteer Role,"['Communications', 'Finance', 'Sports Coaching']",Community Development,ongoing
+3020fc25-3647-4a99-b5b4-bbec87205e70,e9ced122-8d3f-447d-8831-81ac20d51669,Cooking/Food Preparation Volunteer Role,['Cooking/Food Preparation'],Sports & Recreation,one-time
+2294a73a-b917-4a7f-ac34-7cdcc1744c72,96b88269-14e8-4420-bba3-ea67b9d77a84,General Labour Volunteer Role,"['General Labour', 'Business Development']",Human Rights,ongoing
+041fc4ba-7dc1-4e38-bea7-5e20106c5d5b,3401d3d0-2d53-42f1-974c-ea6762751ab4,Strategy Consulting Volunteer Role,['Strategy Consulting'],Wildlife Conservation,one-time
+be9188d3-ca79-4c4d-930b-dc3d9e9a0e9f,e52bd91d-d0c5-48dc-b2ee-27405697125e,Strategy Consulting Volunteer Role,"['Strategy Consulting', 'General Labour']",Literacy,ongoing
+6798c8cd-a5e0-46de-bcfd-9e5e52202fea,069a51fe-c242-4419-aa62-9b6e80be1f1d,Accounting Volunteer Role,"['Accounting', 'Organizational Design']",Human Rights,one-time
+d9479f6e-5965-45c7-932c-3027909be2b6,3887fd24-adbd-4f70-82bb-a47d9dadde6b,Talent Recruitment Volunteer Role,"['Talent Recruitment', 'Legal Assistance', 'Counseling/Mental Health Support']",Water & Sanitation,ongoing
+82ebab6d-1231-4873-bc13-364fa2aea997,bf4e936e-78a4-423d-ab39-d1f8f5275481,Research Volunteer Role,"['Research', 'Branding']",Gender Equality,ongoing
+31bd41d4-3efb-44fc-baa1-12fedee4fe32,c1e06cac-4df9-4d2b-8aa5-7dbe8bb8c8dd,Entrepreneurship Volunteer Role,"['Entrepreneurship', 'Social Media', 'Human Resources']",Disaster Relief,one-time
+dfa979ee-0dea-410c-9c52-214ea58a51f7,db5bdc40-43e7-4bc8-bf1c-8aaac6bd4d1c,Leadership Volunteer Role,['Leadership'],Community Development,ongoing
+327d2353-8530-4b6d-8327-b84f03a581d2,344d974d-9e24-4a32-b8c7-a0a6cd420a6a,Branding Volunteer Role,"['Branding', 'Legal Assistance']",Human Rights,ongoing
+d238cbdc-208f-4013-ad14-48148c25fa46,9b3330cd-5787-4052-8151-9b9e7bbcd927,Artificial Intelligence Volunteer Role,"['Artificial Intelligence', 'Information Technology', 'Cooking/Food Preparation']",Community Development,ongoing
+2dadf5de-d4b7-47fc-9a8e-c29c712fc341,b5d169f9-1160-4da3-9154-6cfa9bbc594a,Communications Volunteer Role,"['Communications', 'Organizational Design', 'Finance']",Literacy,one-time
+4331098d-0c2d-4ec2-9623-94a4694aa009,41b0d64e-7a2d-4177-857c-ea0b3fbefd65,First Aid/Medical Volunteer Role,"['First Aid/Medical', 'Public Relations']",Education,ongoing
+bb1a8c19-5374-4a69-9d78-5b82ea1ecd9f,797d34e8-5fec-4f10-8024-91f97da7cbee,Event Media Coverage Assistant,"['Web Development', 'Photography, Video and Sound', 'Project Management']",Youth Empowerment,ongoing
+d7966eb5-730a-4f65-84c2-03bd26275362,9407fdfe-08bd-402b-808d-dacfa86fce56,Community Education Facilitator,"['Talent Recruitment', 'Teaching/Tutoring']",Animals,ongoing
+bc833329-5107-4edf-897b-32b3c0476b3a,8f8a12a9-c82c-4575-a7de-e35c39a52e2d,Event Media Coverage Assistant,"['Counseling/Mental Health Support', 'Photography, Video and Sound']",Wildlife Conservation,ongoing
+6842b1b8-7e15-48b6-bd59-4e10245efb9d,d5354639-cc74-427b-8c08-80a9b27384eb,Entrepreneurship Volunteer Role,"['Entrepreneurship', 'Management', 'Training']",Sports & Recreation,ongoing
+46e46d18-f092-4062-96aa-1e24c2cf6c8b,8ae9d327-6b2a-4c5d-bf33-f9360efc68c8,Community Event Organizer,"['Event Planning', 'Digital Marketing', 'Social Media']",Gender Equality,ongoing
+1c61e2d6-2de7-4446-902a-22ba263142e8,d227b308-037a-4ea1-8141-c07d665a9921,Communications Volunteer Role,['Communications'],Human Rights,ongoing
+44fdb65d-2a77-4e06-bb38-6fa6c3dd9ef8,41b0d64e-7a2d-4177-857c-ea0b3fbefd65,Branding Volunteer Role,"['Branding', 'Translation/Interpretation', 'Project Management']",Education,one-time
+46f32627-3af3-4f98-8a81-6fa654a9a79e,9f711f1c-79b0-4bdf-a75d-4afb370c4696,Project Management Volunteer Role,"['Project Management', 'Research']",Health,one-time
+b5e8f3b5-1c6c-4c48-95f4-a236fb279f54,0adf22ef-0008-4754-a6a9-7933c6e703e6,Fundraising Campaign Volunteer,"['Accounting', 'Project Management', 'Fundraising']",Gender Equality,one-time
+14636597-caaf-4129-b6c5-f5f798fbc112,a7ec1c3e-7f8c-44e7-962d-5f22616c6dbc,Community Education Facilitator,['Teaching/Tutoring'],Peace and Justice,one-time
+b6131737-b1d5-4fd3-a49a-37806a350abd,10de366d-6720-4187-b374-0fd14f3e65a5,Volunteer Web Developer for NGO,"['Graphic Design', 'Web Development']",Rural Development,ongoing
+0b6b85ac-742a-4ad0-a610-549f10d8b529,ef6ee87a-c55b-46b7-9e26-e9c115915c70,Entrepreneurship Volunteer Role,['Entrepreneurship'],Disability Support,one-time
+11b8a010-1afd-4566-8712-d70d3c3c8288,a47c3a91-ecbe-4f9f-919c-131a87d5178d,Finance Volunteer Role,['Finance'],Environment,one-time
+e93af0eb-f321-460e-8963-a61c251b2e2c,dfab0d57-275e-4079-9789-6637f4810493,Organizational Design Volunteer Role,"['Organizational Design', 'Sales', 'Human Resources']",Human Rights,one-time
+034785ce-e815-42c9-a5fc-b2458a09b314,767c91e3-e70f-42a1-a38c-e70ad8b6e042,Community Event Organizer,"['Event Planning', 'Cooking/Food Preparation', 'Data Analysis']",Homelessness,one-time
+71ece38a-4a09-41f2-958b-1488feea008d,467f69be-7aa8-458e-a2a3-e8e1f01eaec3,Communications Volunteer Role,['Communications'],Human Rights,ongoing
+1adce9da-ac6f-462c-8f74-79de06304ad2,e76e0a62-d47d-4627-ab3f-a439d4909020,Fundraising Campaign Volunteer,"['Fundraising', 'Sports Coaching', 'Crisis Management']",Disaster Relief,ongoing
+e039a627-c69d-4ae1-b970-4b546831cd10,1c27bb04-3afe-4dda-913e-ed0f5d47cdcd,Research Volunteer Role,"['Research', 'Legal Assistance']",Water & Sanitation,ongoing
+5e40512d-438a-4057-9f24-d455eeca5ab4,d1badfa1-6b53-4bbc-98e2-b2bdb4b32b71,Fundraising Campaign Volunteer,['Fundraising'],Rural Development,ongoing
+01e07517-765e-44c8-ba27-b093a6823029,5ed52cfd-2033-4ab4-94f4-e76873cbd1c4,Event Media Coverage Assistant,"['Photography, Video and Sound']",Food Security,ongoing
+ef076924-c5c4-4b21-9144-0822cc91f381,68348bfb-ec72-4b5f-9454-34e228e24cf2,Communications Volunteer Role,['Communications'],Sustainability,ongoing
+6c07e21a-0ddd-4ae3-8b85-8912d385c05c,c6b64cce-2c46-4efc-a6a6-0069258130e4,Fundraising Campaign Volunteer,"['Fundraising', 'Leadership']",Sports & Recreation,one-time
+ff7850aa-8292-459b-81a5-effab1523e74,d1372bae-d66c-4907-a4cf-b9420a60fe5f,Community Event Organizer,"['Data Analysis', 'Event Planning']",Community Development,ongoing
+d16d643a-377e-4e17-8e30-90d007b5430b,bae2d091-4771-458c-a170-56498842e09f,Training Volunteer Role,['Training'],Food Security,ongoing
+4453f024-7e5f-4ee1-b908-373ab461bcad,5ea42db7-cbd6-474b-9675-1d3ed7d47ab4,Community Event Organizer,"['Event Planning', 'Management', 'Counseling/Mental Health Support']",Youth Empowerment,ongoing
+da9bedb0-1d48-4f57-b7bd-5c15fb7e30b6,d92a1ca8-22fa-4a34-a817-48bee0545e9c,Fundraising Campaign Volunteer,['Fundraising'],Mental Health,one-time
+e4ef9ce3-20da-4209-94e0-7247e9556a64,2f1fcbc1-f7d9-4645-bfa4-104df224f5f7,Communications Volunteer Role,"['Communications', 'Counseling/Mental Health Support', 'Business Development']",Sustainability,ongoing
+7e8ca8e4-0ce3-4858-ab83-19908492ea0b,158c21b2-4ccf-4b0c-b6c6-4294d378acb1,Sports Coaching Volunteer Role,"['Sports Coaching', 'Accounting', 'Entrepreneurship']",Gender Equality,ongoing
+cb656b48-27cc-4d7b-9072-afb6da5ce0ed,d227b308-037a-4ea1-8141-c07d665a9921,Research Volunteer Role,['Research'],Human Rights,ongoing
+bc32b8da-5119-4c90-9e9d-647f88bca526,89287c29-9f5f-48c5-93a3-d2489dae906e,Accounting Volunteer Role,"['Accounting', 'Mentoring', 'Sales']",Disaster Relief,ongoing
+876cc196-71e0-42ea-8352-36fed78f9549,fdd18da4-da3a-4bd3-bc00-add79d909d79,Writing Volunteer Role,"['Writing', 'Translation/Interpretation']",Elder Care,one-time
+a9ab6069-5ba2-42bf-a535-c82f4cb461a9,2a42ba40-de25-4135-8191-9f09bd9f4a30,Accounting Volunteer Role,['Accounting'],Sports & Recreation,ongoing
+77abccfa-7394-4f74-98ee-7d6d192bf86f,5de2e802-160f-46b9-9941-69430e454915,Organizational Design Volunteer Role,"['Organizational Design', 'Cooking/Food Preparation']",Water & Sanitation,ongoing
+06dba53f-a4c4-4c5b-90a5-573f5c2a4e93,68348bfb-ec72-4b5f-9454-34e228e24cf2,Public Relations Volunteer Role,"['Public Relations', 'Writing', 'Finance']",Sustainability,one-time
+0903ad39-eda5-42b7-a13b-bd9c5bfa98ea,728f68d2-03c2-46bd-891e-5566955608ef,Social Media Volunteer Role,"['Social Media', 'Human Resources', 'Crisis Management']",Food Security,ongoing
+5e167bf2-84a0-4f58-a113-55e5195fcdc5,3e802c6b-3000-4e4a-bb24-470b2deb021e,Data Analysis Volunteer Role,['Data Analysis'],Sports & Recreation,one-time
+742ddbfb-9aa7-4aff-af6a-71b4a4d71c1e,f5da0a91-05da-4bbc-8a33-fa51407bd19a,Database Administration Volunteer Role,"['Database Administration', 'Public Relations', 'Research']",Refugee Support,ongoing
+ab7ec73e-3b50-4175-9a4d-72f6ee357192,bae2d091-4771-458c-a170-56498842e09f,Research Volunteer Role,"['Research', 'Graphic Design', 'Leadership']",Food Security,one-time
+21eb0340-686c-4964-893a-85baffbe8289,7a5dc229-baaf-4ed8-9152-656652b557c7,Database Administration Volunteer Role,"['Database Administration', 'Strategy Consulting']",Disability Support,one-time
+79c14f89-84cc-422e-bf7a-97052ebabf44,690affa9-b74b-4ac0-9ff2-c08647eaebc5,Translation/Interpretation Volunteer Role,['Translation/Interpretation'],Arts & Culture,one-time
+bfd803dd-5062-488d-a072-159a61a4bbc9,afd0c9fc-0121-4ffe-85b3-a276204681e8,Fundraising Campaign Volunteer,"['Fundraising', 'Training']",Disability Support,ongoing
+4d0ffdaa-a812-4c21-95e4-cd57c2e23074,6ff1705c-dffb-45a3-82a8-42555aa267f0,Counseling/Mental Health Support Volunteer Role,"['Counseling/Mental Health Support', 'Business Development', 'Entrepreneurship']",Wildlife Conservation,ongoing
+61940469-40e5-480e-977f-42fcbfe71098,299d3b3f-9dff-4a6d-b514-b24e0e30b44c,Translation/Interpretation Volunteer Role,"['Translation/Interpretation', 'Entrepreneurship']",Arts & Culture,ongoing
+1ac9b276-d8b3-4b81-9710-2e6dce81c676,2b3f7498-ac96-4108-99b0-97d458305460,Community Event Organizer,['Event Planning'],Disability Support,ongoing
+20e2bf9c-fd74-41ed-9acc-1aba7fd568f8,3ce2db4d-7c7e-4c2b-b9ac-482d676e42b4,Volunteer Web Developer for NGO,"['Talent Recruitment', 'Engineering', 'Web Development']",Environment,one-time
+717e9be2-f249-43dd-b11f-1c271f49f067,950a5e48-2fcb-4f70-9c3f-38089e3ec02b,Community Event Organizer,"['Talent Recruitment', 'Leadership', 'Event Planning']",Refugee Support,one-time
+b27d88c9-b88a-4808-9756-5c6bb91c081d,fb5da50e-235c-40a8-88b1-65a2d60fcf64,Entrepreneurship Volunteer Role,"['Entrepreneurship', 'Branding', 'Research']",Homelessness,one-time
+acaf5c45-0dd0-4cc6-91ff-ffa545f7b765,8f8a12a9-c82c-4575-a7de-e35c39a52e2d,Sports Coaching Volunteer Role,['Sports Coaching'],Wildlife Conservation,one-time
+440a759e-2dde-4678-a06f-8d50892ab9b5,f2cf8da7-6971-4223-9fb6-cb6e3a504631,Crisis Management Volunteer Role,['Crisis Management'],Health,one-time
+cd9f64ea-f8ce-405c-bd20-8222e9bf0539,3887fd24-adbd-4f70-82bb-a47d9dadde6b,Management Volunteer Role,['Management'],Water & Sanitation,one-time
+c0142d74-991a-4b6f-a943-892c628aeb9a,6ff1705c-dffb-45a3-82a8-42555aa267f0,Fundraising Campaign Volunteer,"['General Labour', 'Web Development', 'Fundraising']",Wildlife Conservation,one-time
+62a2f97e-b003-4468-9546-98ee9e36ceda,9fa13c47-fca8-4676-8d0b-286f6995416f,Project Management Volunteer Role,"['Project Management', 'Writing']",Mental Health,ongoing
+1efabad5-7cfb-4776-a804-a3983b1a3577,2b3f7498-ac96-4108-99b0-97d458305460,Cooking/Food Preparation Volunteer Role,"['Cooking/Food Preparation', 'Training', 'Strategy Consulting']",Disability Support,ongoing
+1d153cdd-0f1a-412f-8b08-2eb5d81880b4,34d382ef-e72b-4458-a83a-221b6877cc39,Engineering Volunteer Role,['Engineering'],Youth Empowerment,one-time
+62d502c8-164a-4806-a875-1406dd2fa4d4,68348bfb-ec72-4b5f-9454-34e228e24cf2,Organizational Design Volunteer Role,['Organizational Design'],Sustainability,ongoing
+c4a2cc2b-a56b-4737-91db-9fd170097235,8930a536-9fe3-47cd-be68-65d7fd16c22e,Artificial Intelligence Volunteer Role,"['Artificial Intelligence', 'Research']",Peace and Justice,ongoing
+7bd341d9-8556-46cf-a52d-d73b8a6ec7f7,118339b1-2086-4e5e-a001-e9b0804f9221,Counseling/Mental Health Support Volunteer Role,['Counseling/Mental Health Support'],Poverty,one-time
+26d7dbdb-ed67-4e4e-8edd-626290dfd593,e9ced122-8d3f-447d-8831-81ac20d51669,Strategy Consulting Volunteer Role,['Strategy Consulting'],Sports & Recreation,one-time
+6f760eb1-58bb-4eb3-b79c-cf1ab1686531,7a5dc229-baaf-4ed8-9152-656652b557c7,Event Media Coverage Assistant,"['Photography, Video and Sound', 'Artificial Intelligence', 'Business Development']",Disability Support,ongoing
+7ec2a729-8789-45ae-be72-93ace8205ae0,7f331665-6cc7-4318-829e-39dc054e4134,Accounting Volunteer Role,['Accounting'],Literacy,one-time
+9ed95e60-4fad-4efa-8c84-1e52811e4622,9fc05435-eea5-489b-8d96-26fa8aa5bb22,Community Event Organizer,"['Event Planning', 'Engineering', 'Marketing']",Mental Health,ongoing
+119268d4-e9e7-416e-965b-11946f15e865,b4a77d45-21f5-4043-89d4-8b839ab5a7f0,Research Volunteer Role,"['Research', 'Strategy Consulting']",Disability Support,one-time
+90937a3a-cb6f-486e-b08d-1c201ccac5d9,8930a536-9fe3-47cd-be68-65d7fd16c22e,Community Education Facilitator,"['Digital Marketing', 'Teaching/Tutoring', 'Counseling/Mental Health Support']",Peace and Justice,ongoing
+04587c5a-64e5-4a2b-aae2-d62ed7498827,b5708e40-f039-47a0-b910-679ef9fef118,General Labour Volunteer Role,['General Labour'],Youth Empowerment,one-time
+2047b5ee-cd69-468e-a4a9-28c1c09f0158,db5bdc40-43e7-4bc8-bf1c-8aaac6bd4d1c,Sales Volunteer Role,['Sales'],Community Development,ongoing
+7dd965ef-85b8-4cdc-8a66-8b4dfb1af088,d1372bae-d66c-4907-a4cf-b9420a60fe5f,Sports Coaching Volunteer Role,['Sports Coaching'],Community Development,ongoing
+61e3b33b-c744-47d0-8c96-6d415da0458d,ad9e9971-f930-4697-b75e-c2cf7e242e64,Accounting Volunteer Role,"['Accounting', 'Construction/Carpentry']",Elder Care,one-time
+e638650c-ca03-4392-9798-b85e2d7e6858,690affa9-b74b-4ac0-9ff2-c08647eaebc5,Community Education Facilitator,['Teaching/Tutoring'],Arts & Culture,one-time
+3253765c-397c-4d3b-b242-a0ff2da7e819,a47c3a91-ecbe-4f9f-919c-131a87d5178d,Training Volunteer Role,"['Training', 'Mentoring']",Environment,one-time
+f365fb14-cde7-432e-b57d-1d84d871debe,41b0d64e-7a2d-4177-857c-ea0b3fbefd65,Legal Assistance Volunteer Role,"['Legal Assistance', 'Information Technology', 'Digital Marketing']",Education,one-time
+75f611d4-f2cc-422f-98a3-2e5ec6d1be93,690affa9-b74b-4ac0-9ff2-c08647eaebc5,Talent Recruitment Volunteer Role,['Talent Recruitment'],Arts & Culture,ongoing
+64ade7bf-3f8b-4684-9af3-f80e4b532afd,6ff1705c-dffb-45a3-82a8-42555aa267f0,Artificial Intelligence Volunteer Role,['Artificial Intelligence'],Wildlife Conservation,one-time
+c70f4560-f0c9-425c-85e0-6cb691c6f061,b5d169f9-1160-4da3-9154-6cfa9bbc594a,Music / Arts Volunteer Role,"['Music / Arts', 'Marketing', 'Information Technology']",Literacy,ongoing
+60cfe51e-8655-4834-b7bb-f501823b59bb,ef6ee87a-c55b-46b7-9e26-e9c115915c70,General Labour Volunteer Role,"['General Labour', 'Crisis Management']",Disability Support,one-time
+8c35d0da-a693-47c5-aa0c-eb8652a4044a,d92a1ca8-22fa-4a34-a817-48bee0545e9c,Finance Volunteer Role,"['Finance', 'Training', 'Data Analysis']",Mental Health,one-time
+56bfd495-eb2f-4019-92a0-b967af853907,fa39318c-f880-4367-ad8f-f4b075a59f94,Mentoring Volunteer Role,"['Mentoring', 'Organizational Design']",Health,one-time
+6d6905c4-d11a-40b7-b7f9-9a8f382b0051,5413b960-5389-44c6-8a98-c064b8399592,Counseling/Mental Health Support Volunteer Role,"['Counseling/Mental Health Support', 'Engineering', 'Search Engine Marketing']",Literacy,ongoing
+c0adcf4f-6db2-4dfa-a651-6fc1c6b35fa9,000b6770-24d1-454e-b184-10a66d7245a1,Volunteer Web Developer for NGO,"['Project Management', 'Search Engine Marketing', 'Web Development']",Animals,one-time
+7e729b1f-0704-4cbc-8f9d-11d10d324292,6a9b6c82-7348-4df8-ad34-af1b817d645d,Management Volunteer Role,['Management'],Education,one-time
+cbc88e78-9694-42aa-b09e-34291afa753b,dabd5398-a46e-4da3-bb7e-566dbc76bdec,Event Media Coverage Assistant,"['Database Administration', 'Photography, Video and Sound']",Education,one-time
+b1854bdb-c891-478e-afed-7e134622cab6,751c3700-be4a-4fc9-8619-b52f740bfce1,Engineering Volunteer Role,"['Engineering', 'Leadership']",Rural Development,one-time
+d794fa49-1fb9-4730-9d95-11137a8a2015,23dd3311-77aa-4b23-9701-13aea2e13295,Information Technology Volunteer Role,['Information Technology'],Human Rights,ongoing
+15f32fa7-05bb-4509-9e77-a9b77b39c163,c6b64cce-2c46-4efc-a6a6-0069258130e4,Music / Arts Volunteer Role,"['Music / Arts', 'Strategy Consulting']",Sports & Recreation,ongoing
+c08ae11d-9ff3-4474-a32d-3afe08697542,2ce4bb1d-dd5c-40fc-bdd9-ab9d78113db2,Sports Coaching Volunteer Role,['Sports Coaching'],Food Security,ongoing
+689dee95-58a1-4350-9f3e-2adcd7943673,1427b02a-8d99-44da-9a15-1300efe5d30b,Social Media Volunteer Role,['Social Media'],Homelessness,one-time
+69f3447c-53dc-4fea-9867-c6ac75c813f6,d7639ad4-84f3-40da-ae16-891a91d2fa49,Cooking/Food Preparation Volunteer Role,"['Cooking/Food Preparation', 'Finance', 'Digital Marketing']",Environment,one-time
+ae68f9c1-88d8-4bf2-b3fa-f0a1797ab7cc,b466b9b8-14d4-455b-bd0b-389899660550,Crisis Management Volunteer Role,"['Crisis Management', 'Animal Care/Handling']",Human Rights,one-time
+d65954e8-d1b6-45d6-9421-b7b6a62e44e2,ded26183-7006-4a0c-b2ab-9a595f35348c,Volunteer Web Developer for NGO,"['Web Development', 'Marketing']",Education,one-time
+04e5653f-4ae3-4121-a345-e8da3e0f6a30,91b233ca-f0cf-4a60-a9b5-a0b791fc1e2c,Artificial Intelligence Volunteer Role,"['Artificial Intelligence', 'Cooking/Food Preparation', 'Construction/Carpentry']",Water & Sanitation,one-time
+ebc1f936-f98e-4ff3-8724-947e1ec13da4,9fc05435-eea5-489b-8d96-26fa8aa5bb22,Community Education Facilitator,"['Teaching/Tutoring', 'Leadership']",Mental Health,one-time
+dd1d0841-8878-40d9-9f8a-05f0e75b8d63,3887fd24-adbd-4f70-82bb-a47d9dadde6b,Crisis Management Volunteer Role,"['Crisis Management', 'Digital Marketing']",Water & Sanitation,one-time
+687bb740-1c55-4401-ab10-3df6378f8422,7f9a84cd-44e0-4cf6-84ef-49a0ef808f90,Branding Volunteer Role,"['Branding', 'Search Engine Marketing']",Community Development,ongoing
+af7b5a50-86bb-493f-ae36-dc1b5537f905,e9ced122-8d3f-447d-8831-81ac20d51669,Engineering Volunteer Role,['Engineering'],Sports & Recreation,one-time
+ec9a49f3-cd9d-4713-a453-151397e38cad,2f1fcbc1-f7d9-4645-bfa4-104df224f5f7,Animal Care/Handling Volunteer Role,['Animal Care/Handling'],Sustainability,one-time
+90cc244b-304a-42c7-9e34-f4d312caac6c,59b6d2dc-546c-4ece-964a-d6fd7570cf3c,Translation/Interpretation Volunteer Role,"['Translation/Interpretation', 'Mentoring']",Food Security,one-time
+f396f9da-6c73-4f39-985e-ea28dddf806d,2eb037ec-bcee-4877-9763-3d40a79f5e55,Writing Volunteer Role,"['Writing', 'First Aid/Medical', 'Research']",Rural Development,one-time
+fd175d1f-c785-4eeb-820c-5a46c529cb21,dcd2c301-9552-476e-ba05-ad033484975e,Branding Volunteer Role,"['Branding', 'Human Resources']",Literacy,one-time
+608d1c47-12f8-4d3b-8efb-4c8886155f24,b4a77d45-21f5-4043-89d4-8b839ab5a7f0,Animal Care/Handling Volunteer Role,"['Animal Care/Handling', 'Information Technology', 'Strategy Consulting']",Disability Support,ongoing
+ac43599b-31a8-44c3-904a-ee0f85fd1621,701200b3-0f1f-4a41-9067-5ee775febfc4,Community Event Organizer,['Event Planning'],Poverty,one-time
+48c1dc95-40c4-47da-86ad-a7b83701805a,edffe607-0bfe-4ec9-8bc3-0937c0f1f70d,Legal Assistance Volunteer Role,"['Legal Assistance', 'Public Relations']",Food Security,one-time
+707e9299-a129-46cc-a56a-846392fdb41a,4d55e1a6-a92d-4aa1-9112-0f5c728da275,Cooking/Food Preparation Volunteer Role,"['Cooking/Food Preparation', 'Engineering']",Mental Health,one-time
+98d553ac-6c56-4cda-bd34-7f13765a9a17,dc146958-fa9b-49b6-92fd-7fa45f936c39,Strategy Consulting Volunteer Role,"['Strategy Consulting', 'Sales']",Health,ongoing
+154b115f-e786-4680-af65-e343a2904b6b,1b2cd9da-7a8c-4d01-9897-e51da4280ea2,Sports Coaching Volunteer Role,"['Sports Coaching', 'Crisis Management']",Gender Equality,one-time
+dff68d07-e08b-4c6f-8fdb-941e10528b0d,f0d27aea-3071-48a3-a297-e2d401e63c6d,Event Media Coverage Assistant,"['Photography, Video and Sound']",Water & Sanitation,ongoing
+6eca0f41-4bf6-4b28-9ffc-cb3cf7436d16,d5354639-cc74-427b-8c08-80a9b27384eb,Marketing Volunteer Role,['Marketing'],Sports & Recreation,ongoing
+1c316dd5-2ebc-49dc-87d1-8b55bd725ed3,3d83b06c-696e-422c-a49d-9c6af496883f,Research Volunteer Role,"['Research', 'General Labour']",Environment,one-time
+8a408b35-48be-48c3-813b-29a03d39cb52,10de366d-6720-4187-b374-0fd14f3e65a5,General Labour Volunteer Role,['General Labour'],Rural Development,ongoing
+ceae8f75-31d5-4f70-a2b2-7ac7f3fb948a,dabd5398-a46e-4da3-bb7e-566dbc76bdec,Mentoring Volunteer Role,['Mentoring'],Education,ongoing
+7ed0ffea-bdf5-4464-bf96-d7782612c768,b5d169f9-1160-4da3-9154-6cfa9bbc594a,Event Media Coverage Assistant,"['Photography, Video and Sound']",Literacy,ongoing
+e7ff3b27-8620-4c25-94ac-47ada1ee27f9,e76e0a62-d47d-4627-ab3f-a439d4909020,Entrepreneurship Volunteer Role,"['Entrepreneurship', 'Music / Arts', 'Data Analysis']",Disaster Relief,one-time
+91adae1a-d468-450a-abbf-5e419a9d3205,a5fb19b5-7850-472f-a2b1-e1e6fc422cfe,Information Technology Volunteer Role,"['Information Technology', 'Strategy Consulting', 'Social Media']",Arts & Culture,one-time
+66e30651-aa13-4169-9aa5-22f4285e6156,2a42ba40-de25-4135-8191-9f09bd9f4a30,Community Event Organizer,['Event Planning'],Sports & Recreation,ongoing
+7d59ac33-7e91-4d0f-8ca0-4e72fb4440f7,dabd5398-a46e-4da3-bb7e-566dbc76bdec,Volunteer Web Developer for NGO,"['Research', 'Information Technology', 'Web Development']",Education,ongoing
+352879c4-4356-4974-8b98-f1533d614da3,a5a41068-cdf6-407b-8eb2-9a6741441117,Mentoring Volunteer Role,"['Mentoring', 'Project Management']",Elder Care,ongoing
+4fa4b113-8f0b-4000-a486-be959ef1b4b0,069a51fe-c242-4419-aa62-9b6e80be1f1d,Fundraising Campaign Volunteer,['Fundraising'],Human Rights,ongoing
+f3194138-4444-4d0f-830e-db6bf5f6a40c,731aa63b-de6e-4b4b-a37a-a4fc2aae82b3,Leadership Volunteer Role,"['Leadership', 'Mentoring']",Wildlife Conservation,one-time
+a61b90ed-2310-4a2b-b1c1-cf3d227f47c5,fb5da50e-235c-40a8-88b1-65a2d60fcf64,Training Volunteer Role,"['Training', 'Project Management', 'Marketing']",Homelessness,ongoing
+6f75cbf7-d021-4b21-bd58-abe8730d9e0e,a47c3a91-ecbe-4f9f-919c-131a87d5178d,Project Management Volunteer Role,"['Project Management', 'Research']",Environment,one-time
+bb4c7d67-6215-439a-90f0-8a21c9dd5f5b,510e7ad8-0e04-4fee-a796-288a7166c102,Human Resources Volunteer Role,"['Human Resources', 'Writing']",Sports & Recreation,one-time
+1969b929-e70a-4187-aac2-712b05929837,a4a90d70-48e2-444b-b53d-20396f02797d,Management Volunteer Role,['Management'],Animals,one-time
+fd4d774c-5165-41bf-8856-3c48faa134cd,069a51fe-c242-4419-aa62-9b6e80be1f1d,Research Volunteer Role,['Research'],Human Rights,one-time
+d4b9b35a-4521-4d9b-8715-d331629f812f,6ff1705c-dffb-45a3-82a8-42555aa267f0,Information Technology Volunteer Role,['Information Technology'],Wildlife Conservation,one-time
+940c1be9-6e37-498f-ac1a-d84b92c663dd,701200b3-0f1f-4a41-9067-5ee775febfc4,Project Management Volunteer Role,"['Project Management', 'Training']",Poverty,one-time
+64cccf2b-8f40-47d5-a1cd-eaeced17568d,9407fdfe-08bd-402b-808d-dacfa86fce56,Animal Care/Handling Volunteer Role,"['Animal Care/Handling', 'Counseling/Mental Health Support']",Animals,one-time
+25b0bf1b-6b3a-419a-9847-ff1f7d76a145,b7ce3064-e5f8-4d3f-9e77-2c749917f950,Fundraising Campaign Volunteer,['Fundraising'],Arts & Culture,one-time
+529116b7-dfe1-4abd-abb7-e85798684f28,5f68efe7-c75d-4b1a-868f-99c07a2ed532,Community Event Organizer,"['Event Planning', 'Social Media', 'Animal Care/Handling']",Disaster Relief,ongoing
+45864f10-6e32-4408-b354-ea888b8116bf,ad58a109-8bf4-48fc-adc2-8299c3d3000d,Search Engine Marketing Volunteer Role,"['Search Engine Marketing', 'Leadership', 'Engineering']",Food Security,ongoing
+049f9d35-c080-4d72-9071-3e090a8b642b,47d4f77f-310d-4881-8b52-3720415343e6,Cooking/Food Preparation Volunteer Role,"['Cooking/Food Preparation', 'Strategy Consulting']",Youth Empowerment,ongoing
+52ee6b70-6852-4927-a827-eacf6e47de99,9c98ba72-7545-4f25-85b9-af8e2114e4b4,Volunteer Web Developer for NGO,"['Web Development', 'First Aid/Medical']",Literacy,ongoing
+5f4851d9-7ca8-4e67-a89f-7659cf92c1ed,a4a90d70-48e2-444b-b53d-20396f02797d,Talent Recruitment Volunteer Role,['Talent Recruitment'],Animals,ongoing
+ef1aa07e-7c34-4a70-88e6-5f8ed236126c,80012911-70a3-48b9-a47d-52476cfe9524,Artificial Intelligence Volunteer Role,"['Artificial Intelligence', 'General Labour']",Homelessness,one-time
+4b74e92a-fedc-430a-bf41-d6ed213539a3,b7a6cc25-a9c7-4691-a809-b2c2e5ed455c,Marketing Volunteer Role,"['Marketing', 'Data Analysis', 'Sales']",Rural Development,one-time
+e5b8932f-bfe9-4fc8-b192-fdff9ade5b08,487e8728-cf0b-4bf1-8c53-00f14183af96,Organizational Design Volunteer Role,['Organizational Design'],Youth Empowerment,one-time
+4029ea81-197b-4cef-8d71-1fb1936a8d33,b461a38f-d677-4771-a606-9af7fb539ce8,Strategy Consulting Volunteer Role,"['Strategy Consulting', 'Counseling/Mental Health Support', 'Communications']",Youth Empowerment,ongoing
+7f08055d-23ce-4b6e-8f2e-a21ade5ec559,1b2cd9da-7a8c-4d01-9897-e51da4280ea2,Construction/Carpentry Volunteer Role,['Construction/Carpentry'],Gender Equality,one-time
+06619fe0-83fd-4ac5-9ad5-2ea2d8927678,fc1db530-dc38-43ca-b6dd-9c606814ffb4,Graphic Design Volunteer Role,"['Graphic Design', 'Talent Recruitment']",Community Development,ongoing
+e6b75c32-21f4-459b-80c9-80c2064caa52,ea830ce1-8fd6-4ff9-923c-8d57a1d2df05,Artificial Intelligence Volunteer Role,"['Artificial Intelligence', 'Training', 'Public Relations']",Gender Equality,one-time
+a658844d-7937-4c8f-96b7-9f102991ca53,ec26a19c-978f-4cbe-afed-a4f676b87244,Leadership Volunteer Role,"['Leadership', 'Talent Recruitment']",Gender Equality,ongoing
+cdf76b41-a559-4b8a-b8ac-28ab6c460719,b461a38f-d677-4771-a606-9af7fb539ce8,Accounting Volunteer Role,['Accounting'],Youth Empowerment,ongoing
+2bc31442-203e-4417-ad3d-ceb10464f80a,3e802c6b-3000-4e4a-bb24-470b2deb021e,Marketing Volunteer Role,"['Marketing', 'First Aid/Medical', 'Cooking/Food Preparation']",Sports & Recreation,one-time
+ddcb5bc3-6909-45e6-a7fe-6cd7f0be9709,d62b88f8-9e37-4a11-812e-09fe0bc1eba6,Counseling/Mental Health Support Volunteer Role,"['Counseling/Mental Health Support', 'Social Media', 'Research']",Rural Development,one-time
+b4e7a8c9-52bc-40e6-b751-94db7c70b649,2a0a9266-2506-4366-b81d-5f1e0a1eec08,Entrepreneurship Volunteer Role,"['Entrepreneurship', 'Strategy Consulting']",Literacy,one-time
+ff99589b-9e56-4c96-83aa-c09d125f61e6,f2cf8da7-6971-4223-9fb6-cb6e3a504631,Writing Volunteer Role,['Writing'],Health,one-time
+7be218c9-6976-4d89-92cb-d16b1530b08f,ea830ce1-8fd6-4ff9-923c-8d57a1d2df05,Human Resources Volunteer Role,"['Human Resources', 'Search Engine Marketing']",Gender Equality,one-time
+a2079a7b-143e-4869-afcb-46532a2d26c8,2017cc0a-cd7b-494c-b59d-8da2cc109198,Community Education Facilitator,"['Database Administration', 'Engineering', 'Teaching/Tutoring']",Homelessness,one-time
+7db7a784-64c9-489d-ba3d-6b055424bad3,1c27bb04-3afe-4dda-913e-ed0f5d47cdcd,Database Administration Volunteer Role,"['Database Administration', 'Business Development']",Water & Sanitation,one-time
+2b76cd57-ca85-40e8-91c7-21971b4b4ca7,ffd52b35-14f1-438e-8bb0-0c476378895a,Project Management Volunteer Role,"['Project Management', 'Legal Assistance']",Homelessness,one-time
+76856145-5464-420a-8896-a128946bc544,0e1a1091-1fc5-4c25-adf8-dae00157ff26,Database Administration Volunteer Role,"['Database Administration', 'Leadership']",Disaster Relief,ongoing
+eb217fc1-ce62-4676-9a30-da5125f47e09,0d0c4d20-1813-40ef-baed-6fd2dbd18f0b,Mentoring Volunteer Role,"['Mentoring', 'Finance', 'Legal Assistance']",Peace and Justice,ongoing
+3a6d05d0-49d8-4549-8211-dca103bb53be,98a826e5-2bec-4ab4-a9b4-fd13b1a8bf50,Sales Volunteer Role,['Sales'],Climate,ongoing
+512a50fb-9db0-48fa-a04d-cb7b29af2688,42f7a824-179b-447f-b8df-8de0bb8c510f,Music / Arts Volunteer Role,"['Music / Arts', 'Accounting']",Disability Support,ongoing
+23932974-3b34-4291-bca2-006cc7b5cf0f,731aa63b-de6e-4b4b-a37a-a4fc2aae82b3,Public Relations Volunteer Role,"['Public Relations', 'Counseling/Mental Health Support']",Wildlife Conservation,one-time
+6b0204b3-42ec-41a5-8843-1e31af831357,5ea42db7-cbd6-474b-9675-1d3ed7d47ab4,Counseling/Mental Health Support Volunteer Role,"['Counseling/Mental Health Support', 'Animal Care/Handling', 'Marketing']",Youth Empowerment,one-time
+1122bf4c-7222-4a6e-be09-145eccee9079,7f9a84cd-44e0-4cf6-84ef-49a0ef808f90,Translation/Interpretation Volunteer Role,"['Translation/Interpretation', 'Animal Care/Handling']",Community Development,one-time
+430ad2e4-d5c0-4be5-97ad-bb7c8b11f83f,fcd60ea5-5153-4079-a6b6-ba82343410d6,Human Resources Volunteer Role,"['Human Resources', 'Talent Recruitment', 'Information Technology']",Arts & Culture,ongoing
+be9f9358-d695-476e-ac45-6514c1625b4a,9407fdfe-08bd-402b-808d-dacfa86fce56,Fundraising Campaign Volunteer,"['Social Media', 'Fundraising', 'Engineering']",Animals,ongoing
+0eb1af03-84bc-441f-ae18-9743029a53c7,9fc05435-eea5-489b-8d96-26fa8aa5bb22,Animal Care/Handling Volunteer Role,['Animal Care/Handling'],Mental Health,ongoing
+f077cc4e-d56a-44fb-b353-d4761bce84b7,8de29f28-4717-48c2-9216-f9297fd48130,Construction/Carpentry Volunteer Role,['Construction/Carpentry'],Wildlife Conservation,ongoing
+13bc494e-a2d4-4a42-9ee3-4023507e5f75,d941c74f-03ee-4d91-9b03-09ca89f61e3d,Strategy Consulting Volunteer Role,"['Strategy Consulting', 'Database Administration', 'Data Analysis']",Wildlife Conservation,ongoing
+bbcb9025-f00e-4dce-9842-b01f8643b671,b7ce3064-e5f8-4d3f-9e77-2c749917f950,Leadership Volunteer Role,"['Leadership', 'Entrepreneurship', 'Public Relations']",Arts & Culture,ongoing
+048786cc-bab7-4416-9090-d590a1676365,21706a11-5ef1-437f-9533-9457f770cb9c,Volunteer Web Developer for NGO,"['Crisis Management', 'Web Development', 'Business Development']",Education,one-time
+618bcd0a-57ac-475b-84a2-a4f448675e0d,1d2da803-b29a-41d1-8f39-cc8f2a55bf3d,Public Relations Volunteer Role,"['Public Relations', 'Sports Coaching']",Water & Sanitation,ongoing
+9e78bbe5-bd12-4129-8143-a292d96b8b9a,ff41b25d-b7a8-4040-ac06-ec2c643f41d4,Legal Assistance Volunteer Role,"['Legal Assistance', 'Marketing', 'Animal Care/Handling']",Disability Support,one-time
+c08c4d33-7c8c-4abb-9281-cb27004b22d6,afd0c9fc-0121-4ffe-85b3-a276204681e8,Community Event Organizer,"['Event Planning', 'Branding', 'Business Development']",Disability Support,one-time
+6b59dafb-a88c-40a4-982f-86f2816a5dc5,d9cdf8c9-067d-4bc6-af4c-f7d097c90fa2,Fundraising Campaign Volunteer,"['Leadership', 'Fundraising']",Health,ongoing
+4dde977e-7672-40a5-bc60-2bcb419423d9,e9ced122-8d3f-447d-8831-81ac20d51669,Elder Care Support Volunteer,"['Cooking/Food Preparation', 'Caregiving']",Sports & Recreation,ongoing
+503ff165-70d0-4eb3-bd08-78410de0c8f6,f0d27aea-3071-48a3-a297-e2d401e63c6d,First Aid/Medical Volunteer Role,"['First Aid/Medical', 'Research', 'Organizational Design']",Water & Sanitation,ongoing
+66f8cb80-61ad-43db-91dc-44de5b355d8c,0e1a1091-1fc5-4c25-adf8-dae00157ff26,Cooking/Food Preparation Volunteer Role,"['Cooking/Food Preparation', 'Business Development', 'Communications']",Disaster Relief,one-time
+f4329b47-203f-4114-a60d-3e2735017c5f,e9ced122-8d3f-447d-8831-81ac20d51669,Talent Recruitment Volunteer Role,['Talent Recruitment'],Sports & Recreation,ongoing
+950821f1-2105-42f1-9432-70373fee31be,41b0d64e-7a2d-4177-857c-ea0b3fbefd65,Strategy Consulting Volunteer Role,"['Strategy Consulting', 'Graphic Design', 'Artificial Intelligence']",Education,one-time
+606b9aa0-17b7-4588-9b78-ffe2a411b10f,1427b02a-8d99-44da-9a15-1300efe5d30b,Animal Care/Handling Volunteer Role,"['Animal Care/Handling', 'Sports Coaching']",Homelessness,ongoing
+ceb99802-d304-4238-a672-e3800092dd60,a038df7d-0552-42c1-a80e-824f0551d93d,Community Education Facilitator,"['Marketing', 'Teaching/Tutoring']",Community Development,one-time
+e20ab2aa-68eb-45e5-bfa5-4593b6f3b687,0e1a1091-1fc5-4c25-adf8-dae00157ff26,Sports Coaching Volunteer Role,['Sports Coaching'],Disaster Relief,one-time
+f529e468-acf1-4296-a776-1e1b407d5d3b,d9cdf8c9-067d-4bc6-af4c-f7d097c90fa2,Gardening/Agriculture Volunteer Role,['Gardening/Agriculture'],Health,one-time
+7824475f-78a1-4033-ac9c-a459640b4418,ebf224d3-8d5b-4997-852e-830b81b24c88,Search Engine Marketing Volunteer Role,"['Search Engine Marketing', 'Project Management']",Environment,ongoing
+7fed2b3f-3048-4bb4-bea4-dbc64971dad9,1427b02a-8d99-44da-9a15-1300efe5d30b,Research Volunteer Role,"['Research', 'Music / Arts', 'Management']",Homelessness,ongoing
+27481537-5d8f-4b13-885d-023b9d4348bc,8930a536-9fe3-47cd-be68-65d7fd16c22e,Strategy Consulting Volunteer Role,['Strategy Consulting'],Peace and Justice,ongoing
+132889f6-be0e-4bac-95ea-fa005456bf97,f3f31008-bc68-4199-9c32-f8609f980c39,Animal Care/Handling Volunteer Role,"['Animal Care/Handling', 'Social Media']",Community Development,one-time
+68afebbd-1923-40d3-ab5f-d96d43a0f69b,d92a1ca8-22fa-4a34-a817-48bee0545e9c,Talent Recruitment Volunteer Role,['Talent Recruitment'],Mental Health,one-time
+205abe1c-2ba6-4f17-a523-f0249551384e,510e7ad8-0e04-4fee-a796-288a7166c102,Community Education Facilitator,"['General Labour', 'Research', 'Teaching/Tutoring']",Sports & Recreation,one-time
+6909c908-1422-4180-9e19-737235a91334,8de29f28-4717-48c2-9216-f9297fd48130,Fundraising Campaign Volunteer,"['Fundraising', 'Organizational Design']",Wildlife Conservation,one-time
+2308ee64-bd0c-4533-98ae-4f779271d2a8,edffe607-0bfe-4ec9-8bc3-0937c0f1f70d,Graphic Design Volunteer Role,"['Graphic Design', 'Public Relations']",Food Security,ongoing
+132a208e-24e5-4831-a8f4-7c2200895cc0,c837a571-aa37-413c-97a6-7824d7f06116,Community Education Facilitator,"['Gardening/Agriculture', 'Teaching/Tutoring']",Refugee Support,ongoing
+e9f2c112-0a4d-4bf2-8d19-b2d2dca9f6fc,bf4e936e-78a4-423d-ab39-d1f8f5275481,Public Relations Volunteer Role,"['Public Relations', 'Business Development', 'Organizational Design']",Gender Equality,one-time
+c63523e2-fbf2-4ce9-bf26-6d162a54351e,5fa5aa22-f4fa-44a0-b096-c470ed708cf6,Volunteer Web Developer for NGO,"['Talent Recruitment', 'Research', 'Web Development']",Education,ongoing
+e4867eee-54e6-47fe-9c07-e033119bea7c,5fa5aa22-f4fa-44a0-b096-c470ed708cf6,Strategy Consulting Volunteer Role,['Strategy Consulting'],Education,one-time
+2d735546-dfbf-4c11-aab2-e217b5b0e867,2eb037ec-bcee-4877-9763-3d40a79f5e55,Fundraising Campaign Volunteer,"['Organizational Design', 'Fundraising', 'Business Development']",Rural Development,ongoing
+836334a6-8f05-4451-9f83-59f589572cdb,58c9bfca-2a3c-4f7b-b048-47753935682e,Entrepreneurship Volunteer Role,"['Entrepreneurship', 'Database Administration']",Mental Health,one-time
+e83d1616-b7c0-475f-bfe3-8101534127c1,d7639ad4-84f3-40da-ae16-891a91d2fa49,Mentoring Volunteer Role,"['Mentoring', 'Engineering', 'Finance']",Environment,ongoing
+37adc8ec-4e46-4888-ab3c-09f9220a1adb,2b3f7498-ac96-4108-99b0-97d458305460,Fundraising Campaign Volunteer,"['Entrepreneurship', 'Fundraising']",Disability Support,ongoing
+fe959c45-80d9-45e1-b3fb-724fc81d0c01,fc1db530-dc38-43ca-b6dd-9c606814ffb4,Management Volunteer Role,['Management'],Community Development,one-time
+87e5dd63-153d-473c-bdc7-ccefae0a8262,0d0c4d20-1813-40ef-baed-6fd2dbd18f0b,Engineering Volunteer Role,['Engineering'],Peace and Justice,one-time
+9fea5418-fc76-4d4c-bbdb-a430b39a768f,1b2cd9da-7a8c-4d01-9897-e51da4280ea2,Graphic Design Volunteer Role,"['Graphic Design', 'Business Development', 'Human Resources']",Gender Equality,one-time
+c2d4bdcf-698d-4b82-acd7-0d7bbb76789d,797d34e8-5fec-4f10-8024-91f97da7cbee,Engineering Volunteer Role,"['Engineering', 'Graphic Design']",Youth Empowerment,ongoing
+db1332f9-85c0-416d-8185-ed3aec5b56ee,487e8728-cf0b-4bf1-8c53-00f14183af96,Translation/Interpretation Volunteer Role,"['Translation/Interpretation', 'General Labour', 'Branding']",Youth Empowerment,one-time
+1d5f8822-5c22-4377-a855-6b6c9809da4d,86e87ab1-d7cf-406f-a4d4-f71f197027e2,Community Education Facilitator,"['Accounting', 'Teaching/Tutoring', 'Information Technology']",Homelessness,one-time
+56bbeebf-2b57-4048-b5b8-717820e021df,80012911-70a3-48b9-a47d-52476cfe9524,Training Volunteer Role,['Training'],Homelessness,one-time
+8dfd9249-c9f2-47b6-9e67-4af0b1020cec,9b3330cd-5787-4052-8151-9b9e7bbcd927,Information Technology Volunteer Role,['Information Technology'],Community Development,ongoing
+fed02575-0054-41a7-a7f6-aeb043d6b1c1,728f68d2-03c2-46bd-891e-5566955608ef,Engineering Volunteer Role,"['Engineering', 'Data Analysis', 'Counseling/Mental Health Support']",Food Security,one-time
+ab84e7a1-3381-417e-8718-81e66d140b77,c1e06cac-4df9-4d2b-8aa5-7dbe8bb8c8dd,Event Media Coverage Assistant,"['Photography, Video and Sound', 'Caregiving']",Disaster Relief,one-time
+e6cc69b8-3967-415b-9db6-145408c5655f,0e1a1091-1fc5-4c25-adf8-dae00157ff26,Animal Care/Handling Volunteer Role,['Animal Care/Handling'],Disaster Relief,one-time
+c4a1f9f1-48fb-43ad-87d0-40a228d08aea,ded26183-7006-4a0c-b2ab-9a595f35348c,Organizational Design Volunteer Role,"['Organizational Design', 'Crisis Management']",Education,one-time
+b2948efa-a95d-44ca-b103-6c42694fa5db,9f711f1c-79b0-4bdf-a75d-4afb370c4696,Leadership Volunteer Role,['Leadership'],Health,ongoing
+0bc36583-74c3-42dd-b1d6-1a394297c1ae,4d55e1a6-a92d-4aa1-9112-0f5c728da275,Construction/Carpentry Volunteer Role,"['Construction/Carpentry', 'Translation/Interpretation']",Mental Health,one-time
+6f01b6fe-2508-4051-bd96-51342e5deb2a,bc32a6c8-9dd7-40a2-9cf7-c90bbe8c5b10,Leadership Volunteer Role,"['Leadership', 'Organizational Design']",Education,ongoing
+113172f5-42c5-442c-b6a1-cbb49599f634,80012911-70a3-48b9-a47d-52476cfe9524,Gardening/Agriculture Volunteer Role,"['Gardening/Agriculture', 'Public Relations']",Homelessness,ongoing
+ec2c1fb9-adf2-4509-a0cf-bbd3ca9f1e8b,cf6800e0-c59a-4281-a3fa-bcc5dd6295c6,Elder Care Support Volunteer,"['Animal Care/Handling', 'Marketing', 'Caregiving']",Refugee Support,one-time
+150ae430-34ba-4410-bccb-2c07ce54ce59,b7000e6f-0fdd-4bdc-b1de-7ec7f7d1b047,Project Management Volunteer Role,"['Project Management', 'Music / Arts']",Refugee Support,one-time
+c31ab598-251c-42f4-b89b-3dd6b1742b7d,8f8a12a9-c82c-4575-a7de-e35c39a52e2d,Leadership Volunteer Role,"['Leadership', 'Project Management', 'Management']",Wildlife Conservation,ongoing
+33ddb412-5005-449c-b3bf-9c7efa28d7a5,539252dd-c9b0-4cc3-91d8-daffb8ca6e06,Legal Assistance Volunteer Role,"['Legal Assistance', 'Project Management', 'Human Resources']",Sustainability,one-time
+234e9d0a-bcd5-4136-a7b5-a00760b69a9a,8930a536-9fe3-47cd-be68-65d7fd16c22e,Writing Volunteer Role,"['Writing', 'Research']",Peace and Justice,one-time
+1d9a6bd7-1451-4636-a310-67388704da54,25137935-d721-4e34-8d3a-6346765be9e0,Fundraising Campaign Volunteer,['Fundraising'],Rural Development,ongoing
+0cf7c463-a3d1-45b8-92ff-e238ea5ff58a,000b6770-24d1-454e-b184-10a66d7245a1,Database Administration Volunteer Role,"['Database Administration', 'Gardening/Agriculture']",Animals,ongoing
+ec86c798-918a-4a79-a0d3-d23bb03634bb,ff41b25d-b7a8-4040-ac06-ec2c643f41d4,Elder Care Support Volunteer,['Caregiving'],Disability Support,ongoing
+c1607c23-35e9-4692-be8a-e99ebf2c8730,e52bd91d-d0c5-48dc-b2ee-27405697125e,Community Event Organizer,"['Engineering', 'Digital Marketing', 'Event Planning']",Literacy,ongoing
+ff949998-61d6-4c87-bb3a-a6c1756c2760,5b10d196-64c4-470d-8880-fd53ceca4ded,Legal Assistance Volunteer Role,"['Legal Assistance', 'Gardening/Agriculture']",Water & Sanitation,ongoing
+ee596298-b673-43ca-ac3c-fb9b9e7650fc,3401d3d0-2d53-42f1-974c-ea6762751ab4,Digital Marketing Volunteer Role,"['Digital Marketing', 'Talent Recruitment', 'Crisis Management']",Wildlife Conservation,one-time
+cae0cded-58f8-43a0-b34e-e66c19888f4c,ff41b25d-b7a8-4040-ac06-ec2c643f41d4,Volunteer Web Developer for NGO,"['Leadership', 'Web Development']",Disability Support,one-time
+5cc082f4-71ff-425e-922a-23dcf5085023,fa39318c-f880-4367-ad8f-f4b075a59f94,Finance Volunteer Role,['Finance'],Health,one-time
+c5441d3e-fc97-4eae-8ec1-711b880e9d68,6ff1705c-dffb-45a3-82a8-42555aa267f0,Event Media Coverage Assistant,"['Business Development', 'Data Analysis', 'Photography, Video and Sound']",Wildlife Conservation,ongoing
+655e44a9-04b4-4ae5-9f86-bf430ff02865,1d2da803-b29a-41d1-8f39-cc8f2a55bf3d,General Labour Volunteer Role,"['General Labour', 'Management']",Water & Sanitation,one-time
+87d2aefb-18a6-4920-9895-5dd070445f93,aa3e3b0f-4f80-428c-8bf8-765f0e0f72bf,Leadership Volunteer Role,"['Leadership', 'Crisis Management', 'Database Administration']",Sustainability,ongoing
+4f4af7a7-7412-458b-8f6f-e314aa7befad,aa3e3b0f-4f80-428c-8bf8-765f0e0f72bf,Leadership Volunteer Role,"['Leadership', 'Mentoring']",Sustainability,ongoing
+8d266b50-602d-4e13-85d0-97ac63d27e7b,2a42ba40-de25-4135-8191-9f09bd9f4a30,Training Volunteer Role,"['Training', 'Business Development']",Sports & Recreation,one-time
+42499c3f-4ff2-4718-a38a-2415afcad9fa,8ae9d327-6b2a-4c5d-bf33-f9360efc68c8,Event Media Coverage Assistant,"['Photography, Video and Sound']",Gender Equality,ongoing
+6aa54e05-856f-4baf-a91e-257aee91a5e2,0adf22ef-0008-4754-a6a9-7933c6e703e6,Counseling/Mental Health Support Volunteer Role,"['Counseling/Mental Health Support', 'Crisis Management']",Gender Equality,one-time
+67eaeba0-24e4-4dd4-b4e6-28cfc963f90e,d7639ad4-84f3-40da-ae16-891a91d2fa49,Construction/Carpentry Volunteer Role,['Construction/Carpentry'],Environment,ongoing
+afe9b417-3d08-4cfd-8338-71777b121b28,4d55e1a6-a92d-4aa1-9112-0f5c728da275,Leadership Volunteer Role,['Leadership'],Mental Health,ongoing
+4e189160-9cf7-409f-ab4d-180da40c67f3,562da79c-e719-4cba-a2fc-95fa422944d4,Event Media Coverage Assistant,"['Sales', 'Photography, Video and Sound']",Human Rights,ongoing
+e2a07eb5-559c-4445-84d6-7ff5e8f7e66d,d9cdf8c9-067d-4bc6-af4c-f7d097c90fa2,Cooking/Food Preparation Volunteer Role,['Cooking/Food Preparation'],Health,ongoing
+e55330d8-a610-4b9a-bfa1-7bedaf553f8d,96b88269-14e8-4420-bba3-ea67b9d77a84,Project Management Volunteer Role,"['Project Management', 'Training', 'Cooking/Food Preparation']",Human Rights,ongoing
+c0ca6aff-7484-422e-9d0e-deefa8f8464e,9407fdfe-08bd-402b-808d-dacfa86fce56,Artificial Intelligence Volunteer Role,"['Artificial Intelligence', 'Mentoring', 'Finance']",Animals,ongoing
+3dd4d9e0-4a40-45c1-8144-23d5d303c1c4,92dfe47b-49c2-4d29-92d5-2298059802dc,Event Media Coverage Assistant,"['Engineering', 'Photography, Video and Sound']",Sports & Recreation,ongoing
+d7c053b1-5976-42af-bdca-33a99b88d432,1c27bb04-3afe-4dda-913e-ed0f5d47cdcd,Search Engine Marketing Volunteer Role,"['Search Engine Marketing', 'Finance']",Water & Sanitation,one-time
+2b805fcb-537a-4cfa-8a32-9d23d60238ad,3887fd24-adbd-4f70-82bb-a47d9dadde6b,Strategy Consulting Volunteer Role,['Strategy Consulting'],Water & Sanitation,ongoing
+a27ed734-4e32-4b4c-ba24-10c3131977ab,ad9e9971-f930-4697-b75e-c2cf7e242e64,Engineering Volunteer Role,"['Engineering', 'Business Development', 'Sports Coaching']",Elder Care,ongoing
+92e6809c-f325-436d-8d50-fe0d157a29f2,7be5ba8f-29dd-47cb-8d52-0b0dc617a05b,Elder Care Support Volunteer,['Caregiving'],Mental Health,ongoing
+a76e7c95-333d-4520-b264-151293fd0e6d,5b10d196-64c4-470d-8880-fd53ceca4ded,Graphic Design Volunteer Role,"['Graphic Design', 'Finance']",Water & Sanitation,one-time
+3fd76ff5-9bf3-4cc3-b011-aca90f786287,26ba325b-90a2-4713-95be-007b00479037,Community Event Organizer,['Event Planning'],Climate,ongoing
+61941633-51f9-4345-9729-504b861b015a,3887fd24-adbd-4f70-82bb-a47d9dadde6b,Research Volunteer Role,['Research'],Water & Sanitation,one-time
+d84d72e1-5732-4c6b-85a9-c5c7ce0f248b,f2cf8da7-6971-4223-9fb6-cb6e3a504631,Social Media Volunteer Role,['Social Media'],Health,one-time
+a8d8f300-c768-440e-abcd-180a2765de95,ec1dcbab-a8ac-47da-acd9-7587f92ec808,Search Engine Marketing Volunteer Role,"['Search Engine Marketing', 'Entrepreneurship', 'Crisis Management']",Human Rights,ongoing
+4396ca5a-d360-4efd-b4fb-bd1b5648e39b,ede83a1b-ada1-4277-abb9-295fa0899737,Animal Care/Handling Volunteer Role,"['Animal Care/Handling', 'Digital Marketing', 'Business Development']",Arts & Culture,ongoing
+a67f82ff-2d9e-4f59-9d23-225a881541f1,fcd60ea5-5153-4079-a6b6-ba82343410d6,Search Engine Marketing Volunteer Role,['Search Engine Marketing'],Arts & Culture,ongoing
+8826df75-f3aa-48d9-9a2c-d5661cd4d29e,2f1fcbc1-f7d9-4645-bfa4-104df224f5f7,Search Engine Marketing Volunteer Role,"['Search Engine Marketing', 'Cooking/Food Preparation']",Sustainability,one-time
+d64cfb71-e1e6-47b4-9924-a260d65837b2,afd0c9fc-0121-4ffe-85b3-a276204681e8,Research Volunteer Role,['Research'],Disability Support,one-time
+fe0af243-d120-4637-9cb2-79206a031e3e,001dab0a-160c-445d-9901-e1b56179bcd7,Mentoring Volunteer Role,"['Mentoring', 'Legal Assistance']",Animals,ongoing
+9102cc91-baa0-4917-a9be-08b49f4d007b,7692910a-a6a9-436b-ae1f-550bf6afae32,Elder Care Support Volunteer,"['Public Relations', 'Music / Arts', 'Caregiving']",Climate,one-time
+cbb96fcf-edf9-4f3b-a1c4-cd17b91fc0b4,6ff1705c-dffb-45a3-82a8-42555aa267f0,Fundraising Campaign Volunteer,"['Fundraising', 'Training', 'Information Technology']",Wildlife Conservation,ongoing
+6f7549bc-e876-44a1-91e6-85878b53b0d3,92dfe47b-49c2-4d29-92d5-2298059802dc,Public Relations Volunteer Role,['Public Relations'],Sports & Recreation,ongoing
+a0895f03-9b0e-49ca-96c3-81dd3ca7f9e4,cf6800e0-c59a-4281-a3fa-bcc5dd6295c6,Human Resources Volunteer Role,"['Human Resources', 'Sales', 'Engineering']",Refugee Support,one-time
+b250e41e-e888-4db9-ae24-501205f84a07,3887fd24-adbd-4f70-82bb-a47d9dadde6b,Fundraising Campaign Volunteer,"['Digital Marketing', 'Fundraising']",Water & Sanitation,ongoing
+4533fccc-a5eb-4a43-84b8-cc7d987de7b6,9fa13c47-fca8-4676-8d0b-286f6995416f,Graphic Design Volunteer Role,['Graphic Design'],Mental Health,one-time
+e02331b5-c894-4538-87ec-f8c0717c057f,9e7968c0-2da6-4f47-8f0c-971e36f8d421,Mentoring Volunteer Role,"['Mentoring', 'Public Relations']",Animals,ongoing
+a4271f49-4666-4729-ab8a-2598b5f1bbc1,aa3e3b0f-4f80-428c-8bf8-765f0e0f72bf,Search Engine Marketing Volunteer Role,"['Search Engine Marketing', 'Database Administration', 'Animal Care/Handling']",Sustainability,ongoing
+cebc06ef-02df-4058-b079-0d8a8c7cc282,ef6ee87a-c55b-46b7-9e26-e9c115915c70,Mentoring Volunteer Role,"['Mentoring', 'Crisis Management', 'Legal Assistance']",Disability Support,one-time
+944a8b3d-9dc3-41b1-83db-c24b3fca9531,edffe607-0bfe-4ec9-8bc3-0937c0f1f70d,Community Education Facilitator,"['Sales', 'Teaching/Tutoring', 'Data Analysis']",Food Security,ongoing
+f5bb4d33-0375-4229-9bda-1a5eb435f0d6,34d382ef-e72b-4458-a83a-221b6877cc39,Crisis Management Volunteer Role,"['Crisis Management', 'Digital Marketing', 'Sports Coaching']",Youth Empowerment,ongoing
+e57f2362-1af2-4cc5-b8da-f48660845585,d62b88f8-9e37-4a11-812e-09fe0bc1eba6,Community Education Facilitator,"['Sports Coaching', 'Finance', 'Teaching/Tutoring']",Rural Development,one-time
+0251860d-56db-4a23-88c7-0e854bf0d5ea,728f68d2-03c2-46bd-891e-5566955608ef,Talent Recruitment Volunteer Role,"['Talent Recruitment', 'Branding']",Food Security,one-time
+3358b83a-799e-4b2f-bc10-b09f2a8a071b,797d34e8-5fec-4f10-8024-91f97da7cbee,Elder Care Support Volunteer,"['Public Relations', 'Caregiving', 'Animal Care/Handling']",Youth Empowerment,ongoing
+ad42cae8-0a6a-4eaf-9158-cb98390093db,7a609724-e208-48a1-baf2-8aef9116e625,Information Technology Volunteer Role,"['Information Technology', 'Animal Care/Handling', 'Digital Marketing']",Refugee Support,ongoing
+8117ac60-87d6-4ff6-bbe8-9f0da51d3b71,3e802c6b-3000-4e4a-bb24-470b2deb021e,Communications Volunteer Role,['Communications'],Sports & Recreation,one-time
+ecef862d-e286-4b7f-9fde-3fe8cbce3da1,d69a737b-c7ad-4bae-b870-c602bf8020b5,Organizational Design Volunteer Role,['Organizational Design'],Food Security,one-time

@@ -1,0 +1,22 @@
+# IntelliJ / Android Studio
+Ignite_App/*.iml
+Ignite_App/.gradle/
+Ignite_App/local.properties
+Ignite_App/.idea/caches/
+Ignite_App/.idea/libraries/
+Ignite_App/.idea/modules.xml
+Ignite_App/.idea/workspace.xml
+Ignite_App/.idea/navEditor.xml
+Ignite_App/.idea/assetWizardSettings.xml
+
+# Mac
+.DS_Store
+
+# Android build outputs
+Ignite_App/build/
+Ignite_App/captures/
+Ignite_App/.externalNativeBuild/
+Ignite_App/.cxx/
+
+
+volunteer-app-backend/supabase/.env

@@ -1,0 +1,501 @@
+id,name,skills,preferred_causes,commitment_type
+4f8d9181-1903-4af6-bf55-5e04c73238ce,Anthony Walker,"['Business Development', 'Digital Marketing']",['Sports & Recreation'],one-time
+05acc815-da05-44a8-9c02-c2000c652087,Marc Gomez,"['Project Management', 'Training']",['Disability Support'],ongoing
+833606ca-e8ec-4516-9400-a6ed3bd35bfb,Kathryn Ruiz,"['Human Resources', 'Information Technology']",['Arts & Culture'],one-time
+9b20502c-e737-4582-bd89-dd40d5bfd666,Susan Moore,"['Sales', 'Event Planning', 'Research']","['Poverty', 'Human Rights', 'Elder Care']",ongoing
+6f0695aa-9b38-4fd4-8159-48ff52795dc4,Rachel Wilson,"['Accounting', 'Artificial Intelligence', 'Research', 'Caregiving']","['Refugee Support', 'Environment']",one-time
+e8151778-5fef-4f98-8524-58a9d872fab6,Jeffrey Moore,"['Management', 'Human Resources', 'Photography, Video and Sound', 'Graphic Design']","['Education', 'Rural Development']",ongoing
+0e3f95b8-10b2-4c47-9698-4689c0093e57,Brian Hester,"['Training', 'Organizational Design', 'Photography, Video and Sound', 'Human Resources', 'Construction/Carpentry']","['Arts & Culture', 'Sports & Recreation']",ongoing
+1e6c9efe-ec24-4b61-b250-7e70f5f20e72,Donald Willis,"['Sales', 'Fundraising', 'Entrepreneurship']","['Refugee Support', 'Elder Care', 'Youth Empowerment']",ongoing
+22083642-c50b-4fb9-a709-94760a3d67c0,Keith Rodriguez,"['Management', 'Photography, Video and Sound', 'Digital Marketing']","['Climate', 'Sports & Recreation']",ongoing
+b48da167-7d09-46bf-8d0e-debefb5f3ee8,Amy Davis,"['Graphic Design', 'Information Technology', 'Legal Assistance', 'Digital Marketing']","['Disaster Relief', 'Sustainability', 'Sports & Recreation']",one-time
+88565bfd-20da-4a5b-ad5d-b70c6e0a8e30,Jeffrey Robertson,"['Training', 'Translation/Interpretation', 'Branding']",['Rural Development'],ongoing
+b5ccd876-17d6-438a-b6e5-666256d63b9d,Elizabeth Matthews,"['Sports Coaching', 'Research', 'Construction/Carpentry', 'Web Development']","['Homelessness', 'Gender Equality', 'Youth Empowerment']",one-time
+6c3b0d9a-64a6-4f96-afae-e09ed177b6f1,Scott Miller,"['Search Engine Marketing', 'Writing']","['Elder Care', 'Climate']",one-time
+0c5283b1-d431-4cd2-b5b3-aee422cfa2ca,Joanne Hardin,"['Information Technology', 'Event Planning', 'Leadership', 'Writing']","['Refugee Support', 'Peace and Justice', 'Disability Support']",ongoing
+4e7fbe6b-cebd-4088-9d69-2c534cdcd9b6,Laura Chen,"['Construction/Carpentry', 'Training', 'Communications']","['Disability Support', 'Refugee Support', 'Human Rights']",ongoing
+cf0c6b69-8936-436e-ad97-5716c55e225f,Amy Bruce,"['Strategy Consulting', 'Mentoring', 'Leadership']",['Health'],one-time
+fd9872f9-132e-4e34-bcb2-16ce556952ac,Connie Mendoza,"['Sports Coaching', 'Artificial Intelligence', 'Project Management']","['Community Development', 'Rural Development']",one-time
+608ec1fd-608d-4333-9b7c-bf3cd091e345,Melissa King,"['Gardening/Agriculture', 'Crisis Management', 'Teaching/Tutoring', 'Communications', 'Construction/Carpentry']",['Homelessness'],one-time
+d51117df-a649-4b04-a10f-792be4fdd450,Linda Shannon,"['Event Planning', 'Social Media', 'Organizational Design', 'Marketing']","['Sustainability', 'Disaster Relief']",ongoing
+8b5276cd-610c-400d-9656-9fdc4c9d22f3,Donna Lopez,"['Mentoring', 'Data Analysis', 'Management', 'Sports Coaching']","['Animals', 'Sports & Recreation']",one-time
+ac5473c6-33d8-430b-ba37-18192c2148b3,Angela Mcdonald,"['Artificial Intelligence', 'Training', 'Teaching/Tutoring', 'Accounting']","['Disability Support', 'Gender Equality', 'Literacy']",one-time
+69c7f23b-2895-475d-8341-d793d2152b5d,Tracy Ho,"['Public Relations', 'Branding', 'Finance', 'Cooking/Food Preparation']",['Community Development'],one-time
+48ab6754-8eb0-446d-91e3-50cf71d0f834,Kelsey Barry,"['Fundraising', 'Training', 'Strategy Consulting', 'Legal Assistance', 'First Aid/Medical']","['Wildlife Conservation', 'Disaster Relief', 'Environment']",ongoing
+d9f7b6e0-cfe1-4305-a4b0-aaf43371f370,Jane Edwards,"['Sales', 'Public Relations', 'Writing']","['Education', 'Sports & Recreation', 'Health']",ongoing
+00afc7cc-ffa9-4a89-97f5-e4222ec2e6fb,Rachel Sexton,"['Organizational Design', 'Branding', 'Web Development', 'Fundraising', 'Social Media']",['Mental Health'],one-time
+1d48e995-eae0-427a-b210-ce15aee82e9d,Scott Sanchez,"['Accounting', 'Fundraising', 'Sales']","['Refugee Support', 'Arts & Culture', 'Elder Care']",one-time
+2f47e1c1-a5cc-408f-9e84-ba97cea2e002,Kyle Vasquez,"['Fundraising', 'Mentoring', 'Branding', 'Digital Marketing']","['Arts & Culture', 'Literacy', 'Education']",one-time
+cf9f7393-4398-4371-874a-5c9a1222c646,Holly Stevens,"['Branding', 'First Aid/Medical', 'Animal Care/Handling', 'Database Administration', 'Management']",['Wildlife Conservation'],ongoing
+b5fcd55d-6f68-4091-b2ec-d62e8c2ebadd,Joseph Rogers,"['Animal Care/Handling', 'Crisis Management', 'Translation/Interpretation', 'Finance', 'Project Management']","['Health', 'Sports & Recreation', 'Community Development']",one-time
+34d18fa5-b235-4107-9f76-fbc500343fc7,Jason Warren,"['Management', 'Branding', 'Database Administration', 'Training']","['Homelessness', 'Disability Support']",ongoing
+dfbeefb0-bb71-4fd1-80f0-020d094cfd8b,Hannah Shelton,"['Crisis Management', 'Branding', 'Fundraising', 'Counseling/Mental Health Support']","['Disaster Relief', 'Community Development', 'Arts & Culture']",one-time
+5d7c61ae-b160-425e-aa12-d7c9120a21f0,Tyler Garcia,"['Artificial Intelligence', 'Animal Care/Handling', 'Leadership']","['Climate', 'Education']",ongoing
+930d18ad-75df-4a90-8f52-966d75d2b64f,Ricardo Parrish,"['Photography, Video and Sound', 'Accounting', 'Communications']","['Arts & Culture', 'Food Security']",ongoing
+dd10e5a9-7d61-4e7b-b834-e9018db9cac6,Elizabeth Solis,"['Talent Recruitment', 'Database Administration', 'Marketing', 'Information Technology', 'Finance']","['Water & Sanitation', 'Wildlife Conservation', 'Poverty']",one-time
+3ee84334-1a33-4eef-8756-1080aad5fef6,Robert Bishop,"['Finance', 'Engineering', 'First Aid/Medical', 'Mentoring']","['Wildlife Conservation', 'Disaster Relief', 'Arts & Culture']",one-time
+09b34521-5f46-4f07-be49-a8b9511c752c,Lisa Bowen,"['Gardening/Agriculture', 'Fundraising']","['Disaster Relief', 'Elder Care', 'Homelessness']",one-time
+04083bf6-c383-421d-bc34-f50576073123,Lance Gordon,"['Engineering', 'Gardening/Agriculture', 'Entrepreneurship']","['Refugee Support', 'Climate', 'Human Rights']",ongoing
+72ce3c4f-5378-436b-a76a-3cf7cbfef4ef,Malik Burns,"['Legal Assistance', 'Sales', 'Search Engine Marketing']",['Environment'],ongoing
+20dbb525-df2f-46af-bc03-194258bee341,Michael Johnson,"['Legal Assistance', 'Event Planning', 'Public Relations']","['Homelessness', 'Gender Equality']",one-time
+00cf342a-6919-4273-a84a-7d548b67acfd,Heidi Lopez,"['General Labour', 'Cooking/Food Preparation', 'Management', 'Fundraising', 'Training']",['Animals'],ongoing
+56cb96d8-b67b-429c-a4ba-495e73a609de,Deanna Olson,"['Fundraising', 'Branding', 'Music / Arts', 'Marketing']",['Disability Support'],ongoing
+b71ce747-a167-44f4-803c-3f4b016f27a1,Annette Daniels,"['General Labour', 'Event Planning', 'Teaching/Tutoring', 'Accounting']","['Poverty', 'Poverty', 'Food Security']",one-time
+1e353683-8da4-4305-b0ae-e4125e6dd4e0,Brendan Day,"['Organizational Design', 'Management', 'Construction/Carpentry', 'Talent Recruitment']","['Disability Support', 'Food Security']",one-time
+ec4e3ea2-2bfb-4380-abea-3101ef9c9779,Benjamin Nguyen,"['Information Technology', 'Project Management', 'Sports Coaching', 'Communications']","['Water & Sanitation', 'Literacy', 'Environment']",one-time
+452bf069-753f-4f97-9ec4-aae55d0f6eba,Katrina Lewis,"['Digital Marketing', 'Entrepreneurship', 'Accounting', 'Social Media', 'Strategy Consulting']","['Climate', 'Environment', 'Disaster Relief']",ongoing
+443499ed-a9cf-4051-b7a3-245053c75219,Sabrina Burton,"['Construction/Carpentry', 'Accounting', 'Organizational Design', 'Fundraising', 'Research']",['Poverty'],one-time
+52267789-93a0-46fa-9123-24b7f6599b8e,Bryan Miles,"['Caregiving', 'Strategy Consulting', 'Entrepreneurship']","['Health', 'Health']",one-time
+3be6b79b-dccd-403e-b621-f69575e89ba3,Brittany George,"['Project Management', 'Branding', 'Legal Assistance']",['Health'],ongoing
+f13140c1-ba63-4834-989a-2dd8a932aef0,Eric Warren,"['General Labour', 'Talent Recruitment', 'Branding', 'Artificial Intelligence', 'Data Analysis']","['Youth Empowerment', 'Animals']",one-time
+037f49c7-94d7-44a8-baea-2dbed02204f3,Jeremy Watts,"['Animal Care/Handling', 'Legal Assistance', 'Branding', 'Digital Marketing']",['Wildlife Conservation'],one-time
+aeff4313-37e8-4457-b3f8-491a8e8798c9,Phillip Morales,"['First Aid/Medical', 'Web Development']",['Homelessness'],ongoing
+d166ddd0-37cb-43c9-b6bf-5f2fe25b82fa,Cindy Morgan,"['Web Development', 'Business Development', 'Legal Assistance', 'Database Administration']","['Health', 'Gender Equality']",ongoing
+e9b5c87f-b838-4fe0-88d2-daec2780003a,John Russo,"['Graphic Design', 'Event Planning', 'Mentoring', 'Writing']","['Climate', 'Poverty', 'Gender Equality']",one-time
+c9862a82-3664-409c-aa5c-84ee17cdd69d,Keith Graves,"['Data Analysis', 'Engineering', 'Communications', 'Entrepreneurship']",['Community Development'],ongoing
+586e17ea-a8a9-4f19-a9d7-27b50124802e,Donna Henderson,"['Caregiving', 'Gardening/Agriculture', 'Mentoring', 'Organizational Design']","['Health', 'Refugee Support']",one-time
+481bed60-cfcc-4f39-b1c7-1fcf96933959,Manuel Bruce,"['Sales', 'Caregiving']",['Environment'],one-time
+3ae394d8-b684-4478-b284-d4710fe9e9bf,Michael Jones,"['Fundraising', 'Legal Assistance', 'Social Media', 'General Labour', 'Search Engine Marketing']","['Health', 'Community Development', 'Wildlife Conservation']",ongoing
+87fbd02b-7af0-4b2b-a0e4-ac9a0b76de0a,Katelyn Miller,"['Legal Assistance', 'Animal Care/Handling', 'Search Engine Marketing', 'Writing']","['Mental Health', 'Food Security', 'Poverty']",one-time
+63d59e2e-7bf1-4ae3-b04c-ea51f4a3f1d1,Luke Smith,"['Legal Assistance', 'Photography, Video and Sound', 'Project Management', 'Data Analysis', 'General Labour']","['Education', 'Food Security', 'Homelessness']",one-time
+e7d9c33a-8171-4d57-9f69-416be9dd04ea,Charles Myers,"['Information Technology', 'Caregiving', 'Engineering', 'Gardening/Agriculture']","['Food Security', 'Gender Equality', 'Peace and Justice']",ongoing
+cf5c980c-729a-40be-a74a-f81145090627,Amy Rodriguez,"['Mentoring', 'First Aid/Medical', 'Artificial Intelligence']","['Peace and Justice', 'Climate', 'Food Security']",ongoing
+b9844f69-5dd7-4798-94b8-b4af36154f59,Danny Henderson,"['Project Management', 'Public Relations', 'Web Development']",['Climate'],one-time
+330d5e4b-b156-4f82-83cc-ee152a46e42b,Virginia Thompson,"['Branding', 'First Aid/Medical']","['Animals', 'Youth Empowerment', 'Climate']",ongoing
+1ee872df-02a6-4f10-8015-970fe6d60a65,Alexis Dunn,"['Sales', 'Research', 'Photography, Video and Sound']","['Human Rights', 'Homelessness']",one-time
+d0097697-8a50-4a4c-9439-5a476fe8873d,Joseph Martin,"['Management', 'Caregiving']",['Disability Support'],one-time
+c986db9a-a783-44df-b960-1a4a8c21fa39,Caitlin Graham MD,"['Finance', 'Construction/Carpentry', 'Branding', 'Organizational Design', 'Crisis Management']",['Water & Sanitation'],ongoing
+aaa720b5-6511-437d-afea-c49f1601a12f,Lee Chavez,"['Counseling/Mental Health Support', 'General Labour', 'Translation/Interpretation', 'Mentoring']","['Sustainability', 'Poverty']",ongoing
+51f07c84-66ce-4149-b5ef-cfbedad2b0c2,Crystal Klein,"['Counseling/Mental Health Support', 'Communications', 'Branding', 'Sports Coaching', 'Digital Marketing']","['Disaster Relief', 'Literacy', 'Sports & Recreation']",one-time
+1f2ec88e-dcd6-4415-9812-c9c530d8b14d,Jason Ward,"['Fundraising', 'Sales', 'Marketing', 'Branding', 'Digital Marketing']","['Environment', 'Gender Equality']",one-time
+9039d3ce-5646-47b3-a9de-beac6b8368fa,Joseph Keith PhD,"['Web Development', 'Photography, Video and Sound', 'Research']",['Disability Support'],one-time
+a799fce2-3c35-4add-a6cf-049408a0044e,Chloe Harmon,"['Animal Care/Handling', 'Social Media', 'Training', 'Crisis Management', 'Finance']",['Climate'],ongoing
+9ade0e20-ae50-456b-a727-abf9fd147cf7,Roy Russo,"['Cooking/Food Preparation', 'Photography, Video and Sound']","['Homelessness', 'Animals']",ongoing
+05044454-af2f-41a2-801f-1b54254dac05,Shannon Williams,"['Animal Care/Handling', 'Training', 'Gardening/Agriculture', 'Web Development', 'Leadership']",['Food Security'],ongoing
+f5f6d5a9-82ff-40ec-a0ff-69430c6ff001,Joanna Reyes,"['Business Development', 'Photography, Video and Sound', 'Social Media', 'Legal Assistance', 'Project Management']","['Human Rights', 'Wildlife Conservation']",one-time
+b44297b1-2451-4ede-97fa-a05deb1b2711,Jill Peterson,"['General Labour', 'Training', 'Business Development']","['Peace and Justice', 'Refugee Support']",one-time
+4e35446b-2f38-44bc-abd2-3db6c805124c,Cristina Wells,"['Strategy Consulting', 'Crisis Management', 'Data Analysis', 'Finance', 'Communications']","['Climate', 'Gender Equality']",one-time
+07f3d44d-80f5-4090-9e87-723a025744a7,Nichole Hall DDS,"['Social Media', 'Photography, Video and Sound', 'Digital Marketing', 'Animal Care/Handling']","['Peace and Justice', 'Climate']",ongoing
+f47bd38d-74cf-4ef1-ac89-11a58495d62a,Robert Sanchez,"['Graphic Design', 'Web Development']","['Animals', 'Climate', 'Youth Empowerment']",one-time
+514b0b4e-88c9-4e8c-8469-278275de1898,Ms. Tina Boyer,"['Branding', 'Database Administration']",['Youth Empowerment'],one-time
+daa7fffa-aac6-4100-80ac-a31069d32956,Heather Hamilton,"['First Aid/Medical', 'Legal Assistance', 'Organizational Design']","['Elder Care', 'Education', 'Peace and Justice']",ongoing
+0a0a490a-1108-43a9-8a60-1243960186e0,Tamara Richmond,"['Artificial Intelligence', 'Gardening/Agriculture', 'Sales', 'Organizational Design']",['Youth Empowerment'],ongoing
+95049c30-40b5-423c-a8bc-4897003a6303,Sarah Johnson,"['Public Relations', 'Cooking/Food Preparation']","['Community Development', 'Homelessness', 'Water & Sanitation']",one-time
+d7b80d28-6c81-4051-b68e-2e2872556771,Thomas Hunter,"['Management', 'Research', 'Public Relations']","['Climate', 'Rural Development', 'Community Development']",one-time
+dd4333ee-077d-45e3-9308-ca6c11a0dc79,Cameron Hernandez,"['Legal Assistance', 'Music / Arts', 'Fundraising', 'Mentoring', 'Event Planning']","['Health', 'Animals']",ongoing
+c34c781e-a1c9-4414-b804-cd6fd611df4b,Amanda Ellison,"['Caregiving', 'Music / Arts']","['Literacy', 'Peace and Justice', 'Water & Sanitation']",one-time
+b5ecb30a-7d0e-4c56-b5d4-3125511226f8,Richard Allen,"['Translation/Interpretation', 'Teaching/Tutoring', 'Event Planning']","['Human Rights', 'Rural Development']",ongoing
+ff4f01ea-4fa6-46bf-8fe3-ad68837974c6,Heather Bates,"['Translation/Interpretation', 'Engineering', 'Digital Marketing', 'Search Engine Marketing', 'Branding']",['Peace and Justice'],ongoing
+d32a7630-1e5f-47e0-ae10-eaf689241800,Jeffrey Barnes,"['Crisis Management', 'Cooking/Food Preparation', 'General Labour']","['Peace and Justice', 'Homelessness', 'Gender Equality']",one-time
+4a3436bb-e390-4415-90c1-d6cf2f8f8105,Scott Smith,"['Data Analysis', 'Leadership', 'Information Technology', 'Graphic Design']","['Literacy', 'Gender Equality']",ongoing
+7fc194ab-6f76-4274-977e-f8491875f72e,Tina Peterson,"['Construction/Carpentry', 'Accounting', 'Teaching/Tutoring', 'Database Administration']",['Rural Development'],one-time
+bbebee9a-9d0e-4b40-912a-0559ffceaf9e,Gary Hammond,"['Leadership', 'Construction/Carpentry', 'Branding', 'Research', 'First Aid/Medical']","['Wildlife Conservation', 'Water & Sanitation', 'Literacy']",ongoing
+3524633a-ed7c-40f1-a43a-afecea58d31a,Kimberly Wilson,"['Marketing', 'Web Development']","['Animals', 'Water & Sanitation']",one-time
+82e6d583-f31c-4f9d-8a0f-0da510b72284,Sydney Hill,"['First Aid/Medical', 'Construction/Carpentry', 'Teaching/Tutoring', 'Graphic Design']","['Food Security', 'Wildlife Conservation']",ongoing
+9a6e2df9-d84e-462a-a562-5254bb4f0aab,Sandy Gilmore,"['Digital Marketing', 'Public Relations', 'Communications', 'Web Development', 'Organizational Design']","['Health', 'Education', 'Gender Equality']",one-time
+3c5b7023-b705-430d-bfad-29cc1f8012dc,Melissa Wyatt,"['Database Administration', 'Information Technology', 'First Aid/Medical']","['Wildlife Conservation', 'Wildlife Conservation']",ongoing
+93ee3b24-f0bb-458b-abec-e7c4cbf8c6d4,Christopher Russell,"['Marketing', 'Web Development', 'Music / Arts']",['Community Development'],ongoing
+c8749561-b405-4be6-bc6f-9f6b3ce61aac,Olivia Porter,"['Digital Marketing', 'Entrepreneurship', 'Finance']","['Animals', 'Food Security', 'Water & Sanitation']",one-time
+b391e019-45c9-431d-a28b-15dca36cdd68,Mario Elliott,"['Management', 'Accounting', 'Cooking/Food Preparation', 'Marketing', 'First Aid/Medical']","['Sports & Recreation', 'Peace and Justice']",ongoing
+0e75de27-1986-4a0f-b77c-bcf84d71f23a,Gabriela Baker,"['Communications', 'First Aid/Medical']",['Disaster Relief'],one-time
+1a5f2f0d-1de3-4723-bf1d-9989248e2c8c,Thomas Decker,"['Fundraising', 'Cooking/Food Preparation', 'Sports Coaching', 'Project Management', 'Finance']",['Homelessness'],one-time
+8f29ffd3-55e0-4dae-97f0-9304980845a1,Samantha Brown,"['Human Resources', 'Branding', 'Organizational Design', 'Construction/Carpentry']","['Refugee Support', 'Rural Development']",one-time
+2ecbebdd-eb95-4604-b0cd-af96e39c3c52,Maureen Steele,"['Counseling/Mental Health Support', 'Public Relations', 'Engineering', 'Caregiving', 'Cooking/Food Preparation']","['Youth Empowerment', 'Arts & Culture', 'Rural Development']",one-time
+43e6a452-e2dd-464c-bb78-bf3bbfbc78f1,Phillip Ramirez,"['Sports Coaching', 'Information Technology', 'Communications']","['Youth Empowerment', 'Climate', 'Disaster Relief']",one-time
+f3dd6349-aee5-479d-aec2-113f589b2864,Charles Smith,"['Artificial Intelligence', 'Accounting']","['Disaster Relief', 'Peace and Justice']",ongoing
+3e002069-a941-4203-a633-da056fe138d3,Daniel Kelly,"['Web Development', 'Marketing']","['Food Security', 'Food Security', 'Water & Sanitation']",ongoing
+81dd5575-0327-42d6-8920-4d5650a00c07,Thomas Wilson,"['Communications', 'Sports Coaching', 'Engineering']","['Climate', 'Education', 'Human Rights']",one-time
+ace1116e-7f50-4216-9893-898a193e1357,Dr. Seth Fischer,"['Event Planning', 'Talent Recruitment', 'Digital Marketing']",['Poverty'],one-time
+65f38e81-6f90-491b-95b2-2b4bce65f4e7,Leslie Sims,"['Public Relations', 'Gardening/Agriculture', 'Cooking/Food Preparation']","['Arts & Culture', 'Peace and Justice']",one-time
+0c9f58d8-786a-4716-aaa3-b75897448712,Lisa Zhang,"['Research', 'Writing', 'Digital Marketing', 'Mentoring']","['Peace and Justice', 'Literacy', 'Peace and Justice']",one-time
+75e3a5a9-4fd0-4b7d-82e5-940f4ac7f36c,Teresa Beard,"['Caregiving', 'Search Engine Marketing']","['Rural Development', 'Environment', 'Animals']",one-time
+294487b5-cdf4-491c-ad1c-7f337c57be18,Bethany Pacheco,"['Project Management', 'Digital Marketing']","['Elder Care', 'Arts & Culture', 'Youth Empowerment']",one-time
+dd6d3a52-6269-45da-8db3-dbb7e97dd99f,Zachary Lee,"['Digital Marketing', 'Data Analysis', 'Engineering', 'Caregiving', 'Sports Coaching']","['Literacy', 'Climate']",ongoing
+3c58e415-3b05-4006-8ba4-16d698aed1c6,Jason Patrick,"['Social Media', 'Search Engine Marketing', 'Legal Assistance', 'Management', 'Artificial Intelligence']","['Health', 'Human Rights']",ongoing
+b04f2e6a-2a6f-498a-918c-ee18a328568d,Corey Young,"['Construction/Carpentry', 'Entrepreneurship', 'Crisis Management', 'Human Resources', 'Search Engine Marketing']","['Food Security', 'Gender Equality']",one-time
+a408ffda-2d51-46c4-b4fd-9216e37cb518,Michelle Norman,"['Mentoring', 'Accounting', 'Legal Assistance', 'Training', 'Crisis Management']","['Youth Empowerment', 'Arts & Culture']",one-time
+637d62b3-bbab-4d13-b2a8-b400ec90a1ff,Nicole Brown,"['General Labour', 'Leadership', 'Sports Coaching', 'Counseling/Mental Health Support']",['Mental Health'],one-time
+4023c63d-da2e-4f4c-8ce6-0c6e1bb7959d,Deborah Vasquez,"['Marketing', 'Counseling/Mental Health Support', 'Research']","['Environment', 'Community Development']",one-time
+c84d5654-d861-4657-84ee-329af53f13fd,Patrick Phillips,"['Sales', 'Artificial Intelligence', 'Public Relations']","['Sports & Recreation', 'Animals', 'Poverty']",ongoing
+fecb601d-613f-45ec-8e43-2ad1e808d8ed,Rebecca Smith,"['Organizational Design', 'Crisis Management', 'Event Planning']",['Climate'],ongoing
+dc48fa05-568d-4a28-9a7e-cd7a7387b2dd,Laura Smith,"['Mentoring', 'Sales', 'Digital Marketing', 'Animal Care/Handling']","['Water & Sanitation', 'Literacy']",one-time
+ebf17ae6-52e4-4928-b236-19883b5848a8,Rebecca Koch,"['Photography, Video and Sound', 'Database Administration', 'Gardening/Agriculture']","['Peace and Justice', 'Wildlife Conservation', 'Disability Support']",one-time
+b8ea86d4-921c-4c93-9906-b0cc40b4f12c,Renee Espinoza,"['Social Media', 'Mentoring', 'Digital Marketing', 'Accounting', 'Marketing']","['Environment', 'Food Security', 'Refugee Support']",ongoing
+8a893792-e976-49fa-a7d8-0b902ea8591f,Leonard Hines,"['Training', 'First Aid/Medical', 'Graphic Design', 'Social Media', 'Construction/Carpentry']","['Disability Support', 'Homelessness', 'Peace and Justice']",ongoing
+e1689f28-4a51-49bb-a556-a009e0d00cd3,John Kelly,"['Cooking/Food Preparation', 'Photography, Video and Sound', 'Web Development']","['Education', 'Arts & Culture']",ongoing
+6dcb09e6-4fd6-4bbc-b92d-893c3af6891e,Willie Diaz MD,"['Sales', 'Photography, Video and Sound', 'Legal Assistance', 'Event Planning', 'Talent Recruitment']","['Wildlife Conservation', 'Arts & Culture']",one-time
+aafcda46-7cd9-4849-9023-242c6103feee,Kelly Carpenter,"['Management', 'Counseling/Mental Health Support', 'Teaching/Tutoring', 'Crisis Management']",['Mental Health'],one-time
+a323772e-1d0b-4f80-a62f-94cd155c330f,Victoria Clark,"['Fundraising', 'First Aid/Medical', 'Communications']","['Human Rights', 'Rural Development']",ongoing
+7177ace6-3874-4c4a-b98b-2d8a335b434f,Julie Gomez,"['Social Media', 'Project Management']","['Sports & Recreation', 'Homelessness', 'Gender Equality']",ongoing
+be7de9ef-0a92-4fc3-9024-4a3409a56460,Justin Camacho,"['General Labour', 'Fundraising']",['Poverty'],ongoing
+b2c88cb1-3b80-472e-a554-f03268c9ebd7,Karen Gonzales,"['Caregiving', 'Management']","['Elder Care', 'Water & Sanitation', 'Community Development']",ongoing
+d64dbabb-e642-4fc6-a651-bd223bdd690c,Gary Hanson,"['Business Development', 'Entrepreneurship', 'Search Engine Marketing', 'Finance']","['Disaster Relief', 'Health']",ongoing
+476c5759-e9cb-4c05-addf-0664c3b52e7f,Jenna Best,"['Branding', 'Teaching/Tutoring', 'Animal Care/Handling']","['Human Rights', 'Sustainability', 'Disaster Relief']",one-time
+3dd3285e-a203-4dec-8ce1-9ffc4affb8f2,Crystal Martin,"['General Labour', 'Photography, Video and Sound']","['Disaster Relief', 'Sustainability', 'Elder Care']",ongoing
+9af55973-453c-4b2a-b6db-fe8260d87249,Andrea Yang,"['Web Development', 'Crisis Management', 'Sports Coaching']","['Refugee Support', 'Peace and Justice']",ongoing
+47a4191f-ae7a-4d11-9dc4-122aba968f30,Kristen Clark,"['Crisis Management', 'Marketing']","['Sustainability', 'Poverty', 'Disaster Relief']",one-time
+431e7d57-ade3-49e9-b646-bf0d786eba27,Debra Owens,"['Engineering', 'Public Relations', 'Sports Coaching', 'Caregiving']","['Peace and Justice', 'Environment', 'Peace and Justice']",ongoing
+e1312567-48b7-4b4c-87dd-6893d695d85a,Melissa Booth,"['First Aid/Medical', 'Management', 'Branding', 'Photography, Video and Sound', 'Cooking/Food Preparation']","['Education', 'Refugee Support']",ongoing
+508b7597-449e-4460-8248-a74db0096019,Lauren Taylor,"['Business Development', 'Legal Assistance', 'Writing', 'Digital Marketing']",['Water & Sanitation'],one-time
+23cd4eb9-5a07-4bdb-b3de-4171b38793bf,Mrs. Jennifer Williams,"['Marketing', 'Web Development', 'Gardening/Agriculture', 'Graphic Design', 'Sports Coaching']",['Rural Development'],ongoing
+4234e33e-fdeb-421e-8380-85a5a388e0c4,Richard Smith,"['Sports Coaching', 'Management', 'Event Planning']",['Sustainability'],ongoing
+67f8800d-66dc-4bd1-9dd3-8126af0039b5,Heather Lewis,"['Engineering', 'Music / Arts']","['Peace and Justice', 'Disability Support', 'Climate']",ongoing
+d91002be-d4cf-4721-8047-95ed4bbb615e,Katherine Alvarado,"['Data Analysis', 'Database Administration', 'Strategy Consulting', 'Training', 'Music / Arts']","['Gender Equality', 'Mental Health', 'Environment']",one-time
+b2be44e0-4155-4180-a534-285abd04393e,Mrs. Amy Cruz,"['Marketing', 'Social Media', 'Organizational Design', 'Crisis Management', 'Fundraising']",['Environment'],one-time
+f8e1a6eb-023b-470a-b91e-b69a1f3805cf,Meghan Rogers,"['Construction/Carpentry', 'Music / Arts', 'Human Resources', 'Writing', 'Accounting']","['Sustainability', 'Poverty']",one-time
+a54cf90b-d3bb-4888-902c-5c43229ab755,Veronica Johnson,"['Project Management', 'Communications', 'Engineering', 'Photography, Video and Sound']","['Peace and Justice', 'Health', 'Community Development']",one-time
+81b4d806-66a1-42df-af09-d91848e00022,Julie Gibson,"['General Labour', 'Construction/Carpentry']","['Literacy', 'Rural Development']",one-time
+78c743e3-2743-4cec-ad6e-01e72b3b1571,Helen Barajas,"['Sports Coaching', 'Crisis Management']","['Sports & Recreation', 'Food Security', 'Sports & Recreation']",ongoing
+50c03286-70c7-4e02-9931-82171c7b0564,Benjamin Stone,"['Entrepreneurship', 'Public Relations', 'Leadership']",['Community Development'],one-time
+5a0c3643-23ba-429c-a689-3e1b34797295,Daniel Knight,"['Photography, Video and Sound', 'Crisis Management', 'Music / Arts']","['Elder Care', 'Wildlife Conservation', 'Water & Sanitation']",ongoing
+7a608e72-ace0-466e-a155-a243b24d4384,Angela Perkins,"['Animal Care/Handling', 'Event Planning', 'Management']","['Refugee Support', 'Rural Development']",ongoing
+76394e9b-cf0d-4933-9ba9-6a9306a0473f,David Clark,"['Research', 'Music / Arts']",['Environment'],ongoing
+065ec0eb-39d2-4a60-85a0-3eb668ea7a6c,Shelia Brown,"['Music / Arts', 'Management', 'Project Management']","['Peace and Justice', 'Poverty']",ongoing
+b2d2e40f-90f6-4cbc-9043-579d094cdd40,Shawn Hicks,"['Digital Marketing', 'Database Administration', 'Organizational Design', 'Crisis Management', 'Human Resources']","['Arts & Culture', 'Education', 'Sports & Recreation']",one-time
+de4d2239-54fc-451b-922a-b2c6aeef00af,Cassandra Conrad,"['Branding', 'Strategy Consulting', 'Cooking/Food Preparation', 'Information Technology']",['Arts & Culture'],one-time
+d634d2b0-fa68-40a5-88c2-5794982c6624,Brandon Rodriguez,"['Web Development', 'Social Media', 'Talent Recruitment']","['Refugee Support', 'Animals', 'Environment']",one-time
+c814919d-3f01-4fb9-87d6-b6e931ae6e92,Luis Branch,"['Data Analysis', 'Organizational Design', 'Legal Assistance', 'Business Development']",['Disability Support'],one-time
+a68246a5-a4ef-4102-879a-e969e15da1d0,James Welch,"['Engineering', 'Search Engine Marketing', 'Business Development']",['Health'],ongoing
+b0c8975a-c08a-4e42-bc4c-113df64e4404,Crystal Braun,"['Animal Care/Handling', 'Teaching/Tutoring', 'Organizational Design']","['Arts & Culture', 'Climate', 'Literacy']",ongoing
+cbd10c6b-fd25-408e-b255-858ddc6e1c06,Sandra Vargas,"['Mentoring', 'Engineering', 'Management', 'Counseling/Mental Health Support']","['Youth Empowerment', 'Elder Care', 'Rural Development']",one-time
+9c436eea-a331-4b69-880b-a2359bb8aeec,Eugene Morse,"['Crisis Management', 'Event Planning', 'Business Development', 'Finance']","['Wildlife Conservation', 'Homelessness']",ongoing
+658af9ef-a803-4e80-8d6b-ceb90588c6ee,Isaac Green Jr.,"['Leadership', 'Sales']","['Sustainability', 'Climate']",one-time
+f5d5039b-bd5d-44b8-8cfe-9f1ca1568489,Connor Gibbs,"['Fundraising', 'Strategy Consulting', 'Digital Marketing']","['Gender Equality', 'Sports & Recreation', 'Refugee Support']",ongoing
+f4ee8b17-627c-4176-a36a-c4e4cb4cce2e,Daniel Love,"['Crisis Management', 'Mentoring', 'Gardening/Agriculture', 'Caregiving']",['Homelessness'],one-time
+6133b50c-da48-4355-9767-b2ef30a7e7ed,Scott Olson,"['Caregiving', 'Counseling/Mental Health Support', 'Web Development']","['Sports & Recreation', 'Gender Equality']",ongoing
+65d4b4e0-51dc-469c-82ab-e514c4e363ca,Adam Johnson,"['Translation/Interpretation', 'Management', 'Search Engine Marketing', 'Caregiving', 'Legal Assistance']","['Homelessness', 'Health']",one-time
+b322f78c-10e7-4cdd-90b7-032a467240e6,Mary Blair,"['Fundraising', 'Human Resources', 'Caregiving', 'Management', 'Music / Arts']",['Sustainability'],one-time
+f3dcc305-114c-44b5-acfc-031fd763c30c,Jeffery Johnson,"['Legal Assistance', 'Organizational Design', 'Animal Care/Handling', 'Graphic Design']","['Refugee Support', 'Youth Empowerment', 'Human Rights']",one-time
+aecffcc9-5fa5-44b1-bd9a-f4a62b65207d,Peter Coleman,"['Graphic Design', 'Management', 'Cooking/Food Preparation', 'Mentoring']",['Food Security'],one-time
+9678e084-244a-457b-bdad-033fb8b75f26,David Lewis,"['Web Development', 'Management', 'Graphic Design', 'Construction/Carpentry', 'Music / Arts']",['Sustainability'],ongoing
+101f8752-1c14-446f-9edb-89858bed6ae0,Joanna Harrison,"['Caregiving', 'Construction/Carpentry', 'General Labour']","['Refugee Support', 'Sustainability', 'Sports & Recreation']",one-time
+ce62deb5-b67c-4db1-aff9-d535bae7dcf0,Kristi Baker,"['Business Development', 'Data Analysis', 'Digital Marketing', 'Research']","['Rural Development', 'Gender Equality']",ongoing
+4ca2fa85-aa18-4b49-8921-e8244201f7f9,Terrance Cohen,"['Talent Recruitment', 'Cooking/Food Preparation', 'Legal Assistance']","['Animals', 'Climate']",one-time
+18061d45-9380-4ce5-96aa-4b9ce9a6b20d,Colton Orr,"['Human Resources', 'Teaching/Tutoring']",['Wildlife Conservation'],ongoing
+cbd1a261-a87d-4550-9d3f-93b1bc25d3f0,David Forbes,"['Social Media', 'Artificial Intelligence', 'Music / Arts', 'Public Relations', 'Translation/Interpretation']","['Human Rights', 'Youth Empowerment']",one-time
+c980704d-24de-4f19-8014-aac2e01f8056,Christina Collins,"['Artificial Intelligence', 'General Labour', 'Finance']","['Arts & Culture', 'Climate', 'Environment']",ongoing
+6934f4ae-50bb-4051-ad64-54e27ed06f2c,Stacey Payne,"['Leadership', 'Gardening/Agriculture', 'Counseling/Mental Health Support', 'Animal Care/Handling', 'Digital Marketing']",['Sustainability'],one-time
+26513f33-c98d-4e6e-acb8-c0e663336939,Amanda Flores,"['Organizational Design', 'Marketing', 'Project Management', 'Engineering', 'Leadership']","['Health', 'Sustainability', 'Food Security']",one-time
+3c3bf6d3-3abc-4eea-9e08-cb17729c4536,Suzanne Christensen,"['Gardening/Agriculture', 'Finance', 'Accounting', 'Information Technology', 'Public Relations']",['Elder Care'],one-time
+e7ba37dd-f4a1-4bbb-82ea-fda754e2d333,Danielle Wilson,"['Marketing', 'Search Engine Marketing', 'Organizational Design', 'Accounting']","['Youth Empowerment', 'Wildlife Conservation']",ongoing
+d2baf553-d8a9-4485-8bb9-e17d7eba73bb,Randy Mendoza,"['Photography, Video and Sound', 'Training', 'Sales']",['Disaster Relief'],ongoing
+4ca7ee0f-a7ad-4b8d-99a1-941dfb69302c,John White,"['Entrepreneurship', 'Caregiving', 'Business Development', 'Crisis Management', 'Fundraising']","['Climate', 'Refugee Support']",ongoing
+78e4a8ca-a0ce-4b71-9712-de974f09de66,Ashley Scott,"['Sales', 'Sports Coaching', 'Animal Care/Handling', 'Marketing', 'Organizational Design']","['Refugee Support', 'Animals']",ongoing
+cbf4506a-9be9-48ed-acfc-8590cf74f0e5,Margaret Cross,"['Research', 'Music / Arts', 'Human Resources', 'Caregiving', 'Management']",['Disaster Relief'],ongoing
+59754821-ce08-4c86-9560-f503ff428ac5,Robin Garcia,"['Teaching/Tutoring', 'Human Resources', 'Writing', 'Public Relations', 'Social Media']",['Refugee Support'],ongoing
+d5b16d54-3a4a-4882-8b4e-ddfd4d626d68,Lori Bryant,"['Fundraising', 'Mentoring', 'Sports Coaching']",['Youth Empowerment'],one-time
+2bb3d89d-3244-48eb-bd39-34a9cd638c1e,Benjamin Bowen,"['Graphic Design', 'Translation/Interpretation', 'Event Planning', 'Talent Recruitment']",['Youth Empowerment'],one-time
+ddab5bce-1b8d-423c-9903-7a40103766fa,David Atkins,"['Database Administration', 'Data Analysis', 'Gardening/Agriculture', 'Talent Recruitment']","['Disability Support', 'Climate', 'Disaster Relief']",ongoing
+9a272574-4285-40f7-846d-e6917daebcab,John Logan,"['Project Management', 'Cooking/Food Preparation', 'Event Planning', 'Sports Coaching', 'General Labour']","['Peace and Justice', 'Sports & Recreation']",ongoing
+437b3eb9-59a2-482f-abee-09faf6db7de9,Kayla Patterson,"['Fundraising', 'First Aid/Medical', 'Counseling/Mental Health Support', 'Sports Coaching', 'Public Relations']","['Disability Support', 'Refugee Support']",one-time
+3de9f560-1a72-4507-bcd0-1e0175e11c93,Terry Valdez,"['Public Relations', 'Crisis Management']","['Health', 'Arts & Culture']",one-time
+e9b3c7c7-177a-499a-9eca-077652665385,Jeffery Richardson,"['Fundraising', 'Event Planning', 'Human Resources', 'General Labour']","['Health', 'Mental Health', 'Homelessness']",ongoing
+c8df7588-ec89-47a6-a277-3f65aff9b5a6,Justin Roach,"['Counseling/Mental Health Support', 'Cooking/Food Preparation']","['Refugee Support', 'Education', 'Gender Equality']",ongoing
+3eeff5c4-048b-40f7-bf91-08b9ec04aefa,Emily King,"['Finance', 'Counseling/Mental Health Support', 'Management']","['Mental Health', 'Water & Sanitation']",one-time
+2c9d3c42-2386-4028-bc59-52952c0a40b1,April Davidson,"['Entrepreneurship', 'Branding', 'Sales']","['Mental Health', 'Peace and Justice']",one-time
+82e6fc5a-2354-4010-8e70-8e8da27459b9,Kaitlyn Rivera,"['Marketing', 'Photography, Video and Sound', 'Animal Care/Handling', 'Social Media']","['Health', 'Rural Development', 'Arts & Culture']",ongoing
+1652feee-a67e-4b04-a58a-38a23b5acfe6,John Smith,"['Management', 'Construction/Carpentry', 'Project Management', 'Photography, Video and Sound']","['Climate', 'Environment']",one-time
+338aaf6e-68bb-4fdc-8e8e-5ecc85a18943,Courtney Gentry,"['Engineering', 'Legal Assistance']",['Gender Equality'],ongoing
+e47a60bb-5896-40fe-8268-01b330b95cb9,Joann James,"['Strategy Consulting', 'Gardening/Agriculture', 'Sales', 'Human Resources', 'Public Relations']","['Food Security', 'Homelessness', 'Sports & Recreation']",ongoing
+08b4fcc5-8338-4eaa-9e91-387f55338421,David Conley,"['Event Planning', 'Legal Assistance']","['Disability Support', 'Mental Health']",ongoing
+49e57ffc-857a-42c8-92be-7629bc4410f4,Mr. Michael Patrick,"['Public Relations', 'Data Analysis', 'Information Technology', 'Social Media']","['Animals', 'Education']",one-time
+9ca74eee-b191-4894-9fc1-df0ea57bc26d,Michael Scott,"['Fundraising', 'Marketing', 'Management']","['Disability Support', 'Youth Empowerment', 'Poverty']",one-time
+6747f330-05dd-48a6-9804-bd1267bf7fe0,Sean Saunders,"['General Labour', 'Strategy Consulting', 'Gardening/Agriculture', 'Photography, Video and Sound']",['Sustainability'],one-time
+8a5380ab-5f9b-44a1-b866-32968615a0fe,Alan Bush,"['Translation/Interpretation', 'Counseling/Mental Health Support', 'Entrepreneurship']","['Disaster Relief', 'Health']",one-time
+a84eca03-4613-4353-92be-fa08feb05903,Mariah Alexander,"['Counseling/Mental Health Support', 'Web Development', 'Training', 'Branding']","['Peace and Justice', 'Literacy']",one-time
+ee3cad60-c135-42d2-8472-097aec36a5df,Brooke Li,"['Crisis Management', 'Marketing', 'Photography, Video and Sound', 'Mentoring', 'Teaching/Tutoring']","['Health', 'Disaster Relief']",one-time
+e36374fb-f851-4e96-8169-43492e1f191d,Christine Vasquez,"['Communications', 'Finance', 'Event Planning']","['Rural Development', 'Health']",one-time
+64f4510d-87de-4acd-871c-ea191c418e58,Chelsea Acosta,"['Marketing', 'Human Resources']",['Water & Sanitation'],ongoing
+b053e142-40b3-48d3-a4fe-3803869f1d25,Carol Le,"['Caregiving', 'Human Resources', 'Web Development']","['Peace and Justice', 'Health']",one-time
+e8559fb3-9554-4571-86a2-e2b6d4154a8b,Angela Edwards,"['Writing', 'Mentoring']","['Human Rights', 'Elder Care']",ongoing
+06bebc95-0dcf-48f7-8d87-1003e54d172b,Lisa Thomas,"['Web Development', 'Business Development', 'Search Engine Marketing', 'Management']","['Climate', 'Sports & Recreation', 'Gender Equality']",one-time
+ed09fd28-32e4-497d-8fbe-4d9c14b67403,Veronica Bright,"['Marketing', 'First Aid/Medical']","['Disability Support', 'Disability Support', 'Youth Empowerment']",ongoing
+31c0965d-971d-4cd5-8539-bd17a0438831,David Mccoy,"['Human Resources', 'Business Development']","['Peace and Justice', 'Education']",one-time
+dc9746c0-13b8-4def-864f-591caaafaa43,Mike Johnson,"['Organizational Design', 'Marketing', 'Branding', 'Public Relations', 'Finance']",['Poverty'],ongoing
+1f21a313-ef83-47c4-80eb-bfd204217d35,Tracy Sanchez,"['Fundraising', 'Organizational Design', 'Leadership', 'Gardening/Agriculture', 'Training']",['Sports & Recreation'],one-time
+b6314d73-d06e-4ca7-91a9-9e21c4b6cda1,Susan Moore,"['Marketing', 'Caregiving', 'Accounting']","['Water & Sanitation', 'Health', 'Elder Care']",ongoing
+1e29ead6-afdc-49f1-bfb9-cc952c547add,Ronald Torres,"['Teaching/Tutoring', 'Music / Arts']",['Disaster Relief'],one-time
+0d5a363a-0a2a-4e76-980f-498572532d9e,Megan Tucker,"['Entrepreneurship', 'Sports Coaching', 'Photography, Video and Sound', 'Music / Arts', 'Communications']","['Homelessness', 'Animals', 'Health']",one-time
+bc345801-61cc-4dcd-a4ca-40fb91e14d3a,Ronald Barnes,"['Translation/Interpretation', 'Legal Assistance', 'Sports Coaching']",['Health'],ongoing
+7581f99a-9da2-4d4c-8f9b-bb4969a3516e,Peggy Hill,"['Graphic Design', 'Training']","['Disability Support', 'Sports & Recreation']",one-time
+be78bfcd-ba13-4139-85f7-b87eb1a3702d,Alexander Andrade,"['Research', 'First Aid/Medical', 'Sports Coaching', 'Data Analysis', 'Strategy Consulting']",['Youth Empowerment'],ongoing
+051afaea-228e-4728-88ef-f97f47dac3d7,Kayla Carter,"['Database Administration', 'Entrepreneurship', 'Search Engine Marketing', 'Public Relations']","['Arts & Culture', 'Homelessness', 'Poverty']",ongoing
+1c6c5a42-ed9a-4503-b22e-30a721fa285c,Kelli Ortiz,"['Event Planning', 'Database Administration']","['Environment', 'Health']",one-time
+22f4dd49-ecab-45ca-ae8b-70bf629de465,Joseph Patterson,"['Digital Marketing', 'Organizational Design', 'Music / Arts', 'Caregiving']","['Sports & Recreation', 'Wildlife Conservation']",ongoing
+9a10d155-36e5-4597-8d39-966c840c174e,Danielle Rose,"['Data Analysis', 'Leadership', 'Research', 'Music / Arts']","['Homelessness', 'Environment', 'Climate']",ongoing
+1921be3e-c4ff-4c03-994a-8fc6435968d8,Joseph Peterson,"['Gardening/Agriculture', 'Data Analysis', 'Training', 'Marketing', 'Search Engine Marketing']",['Climate'],one-time
+c58ca535-7729-4947-8d3c-5b866cb55684,Christopher Fisher,"['Public Relations', 'Counseling/Mental Health Support', 'Gardening/Agriculture', 'Sales']","['Gender Equality', 'Disaster Relief']",ongoing
+cc9a1c3f-befc-4e2e-80a2-a0841c03d4d7,Miss Samantha Lewis DDS,"['Entrepreneurship', 'Translation/Interpretation', 'Graphic Design', 'General Labour', 'Caregiving']","['Health', 'Sports & Recreation']",one-time
+2117073c-1ff4-4a05-a5fe-6e35130e3f6d,Gabriel Jordan,"['Music / Arts', 'Mentoring', 'Project Management', 'Artificial Intelligence', 'Business Development']",['Climate'],ongoing
+4ccf132b-54ad-42ab-859a-4eceafe5bd83,Catherine Brown,"['Fundraising', 'Branding', 'Event Planning']","['Arts & Culture', 'Health']",ongoing
+c993bd9b-3de3-4e99-8d4b-941852fab5a8,William Stevens,"['Gardening/Agriculture', 'Talent Recruitment']","['Refugee Support', 'Peace and Justice', 'Health']",ongoing
+373a0b37-80fc-4a0c-8d15-10015bac1383,Jimmy Wilson,"['Cooking/Food Preparation', 'Strategy Consulting']","['Peace and Justice', 'Health', 'Homelessness']",ongoing
+b8667657-1dd1-4530-9cd6-f2a48c7e1001,Nicholas Kidd,"['Branding', 'Organizational Design', 'Business Development', 'Data Analysis']","['Sports & Recreation', 'Mental Health']",ongoing
+4f754b32-971f-436f-bedd-712bb5711298,Elizabeth Fernandez,"['Communications', 'Sales']","['Poverty', 'Education']",ongoing
+5eb2521b-6cc9-429d-8e36-28b6d79cd0cc,Thomas Chavez,"['Database Administration', 'Organizational Design', 'Strategy Consulting', 'Fundraising', 'Counseling/Mental Health Support']",['Water & Sanitation'],ongoing
+0b1f3cdb-a74b-4931-aeba-a84380c70df5,Sheila Rivera,"['Legal Assistance', 'Graphic Design', 'Sales', 'Fundraising']","['Climate', 'Poverty', 'Food Security']",ongoing
+0aec1d7a-c811-41c1-b67a-dbee46cf9b9e,Douglas Frank,"['Music / Arts', 'Mentoring', 'Web Development']",['Disaster Relief'],one-time
+9bf8bd53-bb04-44bf-867c-b2c72c8b4b70,Alexis Taylor,"['Leadership', 'Business Development', 'Music / Arts']","['Disability Support', 'Refugee Support', 'Health']",ongoing
+1556531e-ef9f-4c57-8505-49f5beaec2b6,Matthew Hernandez,"['General Labour', 'Human Resources', 'Fundraising']","['Poverty', 'Homelessness']",ongoing
+8f31a315-941c-4bf1-ab69-2aaf16cf853c,Wendy Pope,"['Animal Care/Handling', 'Cooking/Food Preparation', 'Fundraising', 'Strategy Consulting', 'Search Engine Marketing']","['Mental Health', 'Climate', 'Peace and Justice']",ongoing
+5f8453e3-54cb-4eb3-92c2-d1f7ddb15cc5,Cameron Robinson,"['Strategy Consulting', 'Construction/Carpentry', 'Sports Coaching', 'Engineering']",['Sustainability'],one-time
+268183bb-3e12-44b0-93b3-5f325d87350b,Daniel Horne,"['Organizational Design', 'Teaching/Tutoring']",['Human Rights'],ongoing
+67a479fd-d26c-44d4-abde-a9c534b8f582,Gary Smith,"['Search Engine Marketing', 'Sales', 'Web Development']","['Disaster Relief', 'Mental Health']",ongoing
+ee425237-9350-49f8-9dda-af591f008272,Jennifer Andrade,"['Database Administration', 'Sports Coaching', 'Construction/Carpentry', 'Digital Marketing']",['Climate'],ongoing
+554f0dc6-5a4f-48a4-a2a6-8f7062756431,Miss Hannah Jordan,"['Mentoring', 'Event Planning']",['Rural Development'],one-time
+86446581-14a4-46a7-910b-dc8e6a39cb8a,Scott Mclaughlin,"['Cooking/Food Preparation', 'Entrepreneurship', 'Business Development', 'Human Resources']",['Disaster Relief'],ongoing
+097fde03-d206-4a78-a3b7-d2ffbc4b3363,Jason Lara,"['Cooking/Food Preparation', 'Animal Care/Handling', 'General Labour']","['Sports & Recreation', 'Animals', 'Literacy']",ongoing
+4efb5fc5-c114-40c9-a93e-fc22bafdfc4a,Peter Harris,"['First Aid/Medical', 'Branding', 'Project Management', 'Writing']","['Sports & Recreation', 'Peace and Justice']",one-time
+840531cf-a7f6-4631-89e2-561ff0f0aa96,Ryan Mann,"['Artificial Intelligence', 'Counseling/Mental Health Support']","['Water & Sanitation', 'Literacy']",ongoing
+860ca12b-99e0-4546-8519-773ba5c03252,Jennifer Salas,"['Gardening/Agriculture', 'Talent Recruitment', 'Search Engine Marketing', 'Sales']","['Education', 'Wildlife Conservation']",ongoing
+6b4c65ff-724b-4b0a-888e-b88965b73d22,Ann Duran,"['Music / Arts', 'Mentoring', 'Construction/Carpentry']",['Homelessness'],ongoing
+353ac2c8-e0be-475a-9b70-029476f7fd29,Heather Ramirez,"['Organizational Design', 'Digital Marketing', 'Counseling/Mental Health Support', 'Branding', 'Talent Recruitment']",['Elder Care'],one-time
+6a386ac3-61fd-4f99-bfb3-0d48dd86b2af,Anthony Barber,"['General Labour', 'Animal Care/Handling', 'Branding', 'Artificial Intelligence', 'Search Engine Marketing']","['Food Security', 'Wildlife Conservation', 'Gender Equality']",one-time
+1d986b4d-9575-45ea-945a-d9083ab44e41,Melinda Massey,"['Leadership', 'Mentoring', 'Crisis Management']","['Youth Empowerment', 'Food Security']",ongoing
+d1a5ac78-874a-4648-9508-315ae11b6bc3,Travis Mccullough,"['Writing', 'Mentoring']","['Animals', 'Elder Care']",one-time
+7a8dcb67-00d0-4a0a-88ae-a1a883428426,Gina Evans,"['Finance', 'Marketing', 'Leadership', 'Gardening/Agriculture']","['Refugee Support', 'Sustainability', 'Literacy']",ongoing
+fc748da8-b871-4d77-aec7-497b301868f0,Kelly Petty,"['Management', 'Caregiving']",['Poverty'],ongoing
+9af1b65f-a4f9-4dc6-8364-062c95e48045,Nicholas Smith,"['Writing', 'Music / Arts', 'Entrepreneurship', 'Finance']","['Wildlife Conservation', 'Poverty', 'Education']",ongoing
+1df92c15-22bb-4535-a779-10e4ee76d28d,Timothy Carlson,"['Fundraising', 'Photography, Video and Sound', 'Mentoring', 'Counseling/Mental Health Support']","['Poverty', 'Environment', 'Rural Development']",one-time
+4593e172-4b17-4578-9ab4-894efd4dee57,Jeanette Alvarez,"['Writing', 'Music / Arts']","['Disability Support', 'Poverty']",ongoing
+814a340a-b106-4d0a-b3b6-ec9ee558924c,Brian Holmes,"['Database Administration', 'Gardening/Agriculture', 'Mentoring']","['Youth Empowerment', 'Mental Health']",one-time
+882ce671-79c5-4954-8488-498beb19df8f,Allen Williams,"['Strategy Consulting', 'Sales']","['Arts & Culture', 'Literacy']",ongoing
+a9a9a039-c62f-4bf4-9b1b-6861bc4de1e1,Lydia Thompson,"['Search Engine Marketing', 'General Labour', 'Artificial Intelligence']","['Disability Support', 'Rural Development']",ongoing
+844a34a0-968d-4924-8e23-cd08ff4c7175,Monica Garza,"['Mentoring', 'Training', 'Leadership', 'Sales']","['Refugee Support', 'Food Security', 'Literacy']",one-time
+9a47cc62-b7b4-4b6d-8272-2e623413d4b6,Heather Galloway,"['Project Management', 'Organizational Design', 'Animal Care/Handling', 'Engineering']","['Health', 'Wildlife Conservation']",one-time
+85620d5c-9c99-4b4a-9ef9-c832b22b970c,Joshua Austin,"['Communications', 'Event Planning', 'Engineering', 'Cooking/Food Preparation', 'Web Development']","['Rural Development', 'Arts & Culture', 'Refugee Support']",ongoing
+be0c1aa0-418e-47ca-ae5c-544f79be7bff,Angelica Massey,"['Talent Recruitment', 'Project Management', 'Branding', 'Entrepreneurship', 'Cooking/Food Preparation']","['Disaster Relief', 'Community Development', 'Education']",one-time
+f21c6607-bd1e-43e2-b967-6cc6cdc4eb6a,David Prince,"['Animal Care/Handling', 'Talent Recruitment', 'Research', 'Information Technology']","['Peace and Justice', 'Mental Health']",ongoing
+d74b023e-8497-4546-b910-1754b8dfdd96,Leonard Hopkins,"['Sales', 'Strategy Consulting']","['Wildlife Conservation', 'Education', 'Poverty']",ongoing
+58308ba7-4580-466e-aa44-8adec1a128a9,John Lambert,"['Teaching/Tutoring', 'Photography, Video and Sound', 'Search Engine Marketing', 'Data Analysis', 'Crisis Management']","['Sustainability', 'Gender Equality', 'Poverty']",ongoing
+1170c264-aa25-45f3-aba8-ce001c9a8b16,Kimberly Stokes,"['General Labour', 'First Aid/Medical', 'Database Administration', 'Branding']","['Sustainability', 'Poverty']",ongoing
+99b700a2-f6dd-4933-97eb-f0a8f5a47d37,Christopher Ramos,"['Marketing', 'Sales', 'Information Technology', 'Research']","['Elder Care', 'Literacy', 'Gender Equality']",ongoing
+f6c378b5-9bd4-43c7-8027-1e67bfea4075,Kimberly Lee,"['Marketing', 'Organizational Design', 'Cooking/Food Preparation', 'Project Management']","['Health', 'Homelessness', 'Health']",one-time
+cf70b964-f2a0-4222-87fb-aa1a8b1c7c79,Peter Mccarthy,"['Marketing', 'Sales']",['Food Security'],ongoing
+0e55173b-79f5-4a45-8fe8-302260512f68,Anthony Hernandez,"['First Aid/Medical', 'Information Technology', 'Database Administration', 'Training']","['Peace and Justice', 'Poverty']",ongoing
+8e5f79c4-ee45-4d05-84f5-b660b2c39f61,Calvin Sosa,"['General Labour', 'Engineering']",['Disability Support'],one-time
+917e943f-6ee9-4496-83a7-af87ffca16df,Brandy Williamson,"['Sports Coaching', 'Web Development', 'Finance']",['Arts & Culture'],ongoing
+dfc14928-9fe6-468d-b0a5-af39eec14cd0,Kimberly Simmons,"['Management', 'Project Management', 'Strategy Consulting', 'Accounting', 'Construction/Carpentry']",['Gender Equality'],ongoing
+e7a55c4f-deea-4031-b338-1602f82dc6f4,Roberta Davis,"['First Aid/Medical', 'Event Planning', 'Database Administration', 'Marketing', 'Search Engine Marketing']","['Sports & Recreation', 'Sports & Recreation']",one-time
+dd15e2af-19eb-43e7-a6e6-08f826ae5b6e,Carolyn Richardson PhD,"['Event Planning', 'Cooking/Food Preparation']",['Youth Empowerment'],one-time
+5ff66b90-579e-484e-979a-ef1d705eab7d,Andrea Campbell,"['Data Analysis', 'Entrepreneurship', 'Writing', 'Leadership', 'Marketing']",['Disaster Relief'],one-time
+8da078d1-1146-4cbc-94a2-fdf542069cd4,Mitchell Stewart,"['Social Media', 'Marketing']","['Food Security', 'Sports & Recreation']",ongoing
+c354f31c-7855-4946-967f-e90ea94642ac,Shawna Chase,"['Digital Marketing', 'Database Administration', 'Organizational Design', 'Social Media', 'Artificial Intelligence']","['Disability Support', 'Peace and Justice', 'Sports & Recreation']",ongoing
+af7f1d6c-356f-49cb-a912-20a80181b026,Vanessa Floyd,"['Accounting', 'Social Media', 'Marketing']","['Water & Sanitation', 'Sustainability', 'Youth Empowerment']",one-time
+57d8606d-fde9-43ed-ad4c-f2bb9d6ceb1c,Taylor Dodson,"['Caregiving', 'Mentoring', 'Search Engine Marketing', 'Human Resources', 'Writing']","['Disaster Relief', 'Community Development', 'Disaster Relief']",one-time
+cad27282-7986-41b8-9df7-55ddac84d7ba,Mark Wilson,"['Branding', 'Accounting', 'Communications', 'Photography, Video and Sound']",['Literacy'],ongoing
+8a406ae2-b51e-49e0-8a4f-c3f33d7f7bff,Chelsea Melton,"['Social Media', 'Public Relations', 'Engineering', 'Translation/Interpretation']","['Youth Empowerment', 'Animals', 'Environment']",ongoing
+4ca1fe65-046e-42fa-a73e-484a884888bb,David Martin,"['Finance', 'Legal Assistance', 'Organizational Design']","['Water & Sanitation', 'Food Security']",one-time
+04d55a68-5414-4993-ac75-e3a1d98881f9,Sarah Davis,"['Research', 'Organizational Design', 'Sports Coaching', 'Marketing']","['Homelessness', 'Rural Development']",one-time
+d77087e3-5143-4ff9-9dbb-3d139534bfb7,Donald Williams MD,"['First Aid/Medical', 'Talent Recruitment', 'Crisis Management']","['Elder Care', 'Rural Development', 'Health']",ongoing
+698b771a-c9a2-4379-8325-7f7295d6a699,Heidi Nelson,"['Training', 'Legal Assistance', 'Information Technology', 'Branding', 'Project Management']","['Water & Sanitation', 'Climate', 'Mental Health']",ongoing
+9ccf4627-b709-4518-81f1-174b38c10578,Brenda Anderson,"['Fundraising', 'Cooking/Food Preparation', 'Organizational Design', 'Finance']","['Mental Health', 'Mental Health', 'Education']",one-time
+7ab85424-a7e4-4c48-8b30-6a570eb6e60c,Daniel Johnson,"['Teaching/Tutoring', 'Counseling/Mental Health Support', 'Organizational Design', 'Project Management']",['Disaster Relief'],ongoing
+597a446a-6b31-4e2c-a16b-73237249cbaa,Makayla Smith,"['Finance', 'Crisis Management', 'Strategy Consulting', 'Mentoring', 'Animal Care/Handling']","['Climate', 'Refugee Support']",one-time
+e5019d15-7403-421b-adec-f5c2632be391,Karen Perez,"['Project Management', 'Public Relations', 'Translation/Interpretation', 'Business Development', 'Writing']","['Poverty', 'Animals']",one-time
+ef1e10c0-2bd5-4459-86dd-97545a3a5a04,Christopher Scott,"['Entrepreneurship', 'Caregiving']","['Refugee Support', 'Water & Sanitation']",one-time
+5dbdc173-8a59-4e6e-a22d-070477aa290e,Steven Beasley,"['Fundraising', 'First Aid/Medical']",['Poverty'],ongoing
+1740591f-63e0-40c2-86ca-49a474cf9377,Gregory Grant,"['Strategy Consulting', 'Event Planning', 'Translation/Interpretation']","['Human Rights', 'Human Rights', 'Health']",ongoing
+b26ea519-a360-46ce-ad4d-3cc1ba0011cc,Jeremy Miller,"['Photography, Video and Sound', 'Human Resources', 'Project Management', 'Legal Assistance', 'Training']",['Peace and Justice'],ongoing
+777b269e-6b16-4d07-b7f5-7149e2b15f20,Richard Crane,"['Training', 'Writing', 'Teaching/Tutoring']",['Community Development'],one-time
+029d4032-10c2-4210-be41-70d0da284ea8,David Smith,"['Public Relations', 'Crisis Management']","['Animals', 'Wildlife Conservation', 'Poverty']",ongoing
+56849d87-9e1e-48b7-a6a7-cf64b94ea1e5,Alexander Howell,"['Web Development', 'Branding', 'Crisis Management', 'Graphic Design', 'Talent Recruitment']","['Poverty', 'Education']",one-time
+8d638de7-ea27-4504-afc8-fd1872cf61bd,Robert Martinez,"['General Labour', 'Business Development', 'Branding', 'Information Technology', 'Fundraising']",['Arts & Culture'],one-time
+787b6687-3f14-4567-85ea-846ca86c49bf,Marco Tran,"['Branding', 'Entrepreneurship']","['Peace and Justice', 'Peace and Justice']",one-time
+81f69cfb-24e7-452e-8be6-803b838bc20a,Leslie Edwards,"['Finance', 'Strategy Consulting', 'Mentoring']","['Poverty', 'Elder Care']",ongoing
+ea6fd84d-9f67-4503-a6ce-ae5f985ca3f7,Jerome Bryant,"['Branding', 'Public Relations', 'Talent Recruitment', 'Legal Assistance']","['Refugee Support', 'Elder Care', 'Human Rights']",ongoing
+a2fe0f5e-770d-4e5d-9d49-bcec74b290da,Noah Taylor,"['Construction/Carpentry', 'Engineering']","['Environment', 'Disaster Relief', 'Sports & Recreation']",ongoing
+8a705dce-5865-4458-b467-31df37f333d6,Dawn Armstrong DVM,"['Finance', 'Graphic Design', 'Event Planning', 'Legal Assistance', 'Photography, Video and Sound']","['Poverty', 'Gender Equality', 'Water & Sanitation']",ongoing
+3b372d92-6d7d-4f39-ab53-5633829ca60f,Alexis Martinez,"['Public Relations', 'Photography, Video and Sound', 'Data Analysis']","['Human Rights', 'Literacy', 'Elder Care']",one-time
+b8c7cb71-1516-419b-a2ec-f2784996a2d9,Timothy Silva,"['Crisis Management', 'Finance', 'Construction/Carpentry']","['Food Security', 'Human Rights']",one-time
+5a3cf939-b379-47f2-805b-21f10905d625,Michael Stephens,"['Communications', 'Information Technology', 'Social Media']","['Homelessness', 'Climate', 'Peace and Justice']",ongoing
+a6d6da1f-04bc-4fd5-a5ac-f37cca2fdc0f,Joanna Williamson,"['Finance', 'Digital Marketing', 'Photography, Video and Sound']","['Climate', 'Rural Development', 'Arts & Culture']",one-time
+4755082c-358c-41b7-81ed-1fe524603dce,Sara Roberts DDS,"['First Aid/Medical', 'Information Technology', 'Social Media']","['Education', 'Animals']",one-time
+66f8f6d2-26bd-4e1b-ad56-79affb7a8bf7,Timothy Curtis,"['First Aid/Medical', 'Branding']","['Education', 'Rural Development', 'Water & Sanitation']",one-time
+f9ea258f-bde2-4a8d-a71d-32b377a06dc2,John Evans,"['Construction/Carpentry', 'Search Engine Marketing', 'Marketing']","['Homelessness', 'Peace and Justice']",ongoing
+782a6ce4-9b5f-439e-b129-4d5746df2c30,Gary Greene,"['Music / Arts', 'Mentoring', 'Leadership', 'Crisis Management']",['Food Security'],ongoing
+a29060dd-e26f-4b95-bd8a-aa1d0811f111,Jeffrey Mcdaniel,"['Information Technology', 'Music / Arts', 'Search Engine Marketing', 'Animal Care/Handling']",['Youth Empowerment'],one-time
+5fe26aba-e43d-4f22-9403-d4c01904c74e,Brian Martinez,"['Business Development', 'Communications', 'Construction/Carpentry']","['Wildlife Conservation', 'Refugee Support', 'Wildlife Conservation']",ongoing
+9b6edb49-f0cc-47f4-8cfe-b86669884985,Mr. Jonathan Figueroa,"['Database Administration', 'Social Media', 'Web Development']","['Food Security', 'Refugee Support']",one-time
+e665ff3c-56cb-42d7-be64-a942f22a4e99,Stephanie Perkins,"['Communications', 'Leadership', 'Translation/Interpretation', 'Event Planning']","['Literacy', 'Literacy', 'Peace and Justice']",one-time
+9d5af215-9c56-4221-bb2d-5019045097cc,Antonio Hall,"['Artificial Intelligence', 'Strategy Consulting', 'Translation/Interpretation', 'Training']","['Wildlife Conservation', 'Disaster Relief']",one-time
+c50c3e36-2824-484b-b77f-285e792a7964,Robert Rhodes,"['Fundraising', 'Legal Assistance']",['Mental Health'],one-time
+815f83da-b01f-46c0-8a07-e8ab4baa6d55,Jason Perez,"['Sports Coaching', 'Web Development', 'Fundraising']","['Human Rights', 'Disability Support', 'Animals']",one-time
+af6e0c61-69a9-4f7a-87ba-42143236fecc,Jennifer Herrera,"['Music / Arts', 'Finance', 'General Labour', 'Sports Coaching', 'Legal Assistance']","['Mental Health', 'Literacy', 'Sustainability']",ongoing
+7acaa9a1-add8-4f1d-83da-2e1de4192400,Robert Davis,"['Training', 'Construction/Carpentry']","['Animals', 'Animals']",one-time
+e3c280a7-efec-4487-b0cf-7cfcd04b5652,Shawn Snow,"['Training', 'Marketing', 'Business Development', 'Mentoring']","['Mental Health', 'Sustainability', 'Human Rights']",one-time
+8ac20278-77ce-4e20-9559-a9aeec868c6b,Jennifer Glass,"['Teaching/Tutoring', 'Talent Recruitment']",['Community Development'],one-time
+8def7c62-8553-41de-9195-1b46791b1af6,Catherine Figueroa,"['Graphic Design', 'Digital Marketing', 'Writing', 'Human Resources']","['Rural Development', 'Homelessness']",ongoing
+9aed4576-4d20-45a7-ae34-c598e216f44f,Tyler Gonzales,"['Research', 'Web Development', 'Public Relations']","['Refugee Support', 'Climate', 'Sports & Recreation']",one-time
+15bddd30-591c-47da-a165-121abb434871,Jeremiah Hall,"['Photography, Video and Sound', 'Construction/Carpentry', 'First Aid/Medical', 'Finance', 'Sports Coaching']",['Climate'],one-time
+08288cde-5aba-4fd1-9a51-2d79245dffda,Paula Webb,"['Caregiving', 'Event Planning', 'Social Media', 'Cooking/Food Preparation', 'Management']","['Climate', 'Arts & Culture', 'Elder Care']",one-time
+3ff9c029-40b4-4957-b9db-b17cfb3a7393,Michael Sexton,"['Digital Marketing', 'Entrepreneurship', 'Fundraising', 'Project Management', 'Training']","['Water & Sanitation', 'Sustainability', 'Arts & Culture']",one-time
+7ffd6a41-e02f-4021-9824-0369773e9441,Jason Soto,"['Information Technology', 'Engineering']",['Gender Equality'],ongoing
+544efb49-d1eb-48e7-b866-599ec27ff440,Jenna Love,"['Artificial Intelligence', 'Cooking/Food Preparation', 'Branding', 'Photography, Video and Sound']","['Climate', 'Poverty', 'Gender Equality']",ongoing
+10ccde11-d48e-48b1-aa63-0d3a9da32ac3,Laura Allen,"['Research', 'Translation/Interpretation', 'Human Resources']","['Youth Empowerment', 'Wildlife Conservation', 'Health']",one-time
+067907bc-be63-4676-ac46-6ea5b2129bda,Howard Webster,"['Web Development', 'Fundraising', 'Social Media', 'Gardening/Agriculture', 'General Labour']","['Community Development', 'Homelessness', 'Youth Empowerment']",ongoing
+74892e6c-c56c-434a-86e6-27554959d733,Steven Dorsey,"['Counseling/Mental Health Support', 'Leadership', 'Web Development', 'Graphic Design']","['Animals', 'Homelessness', 'Human Rights']",one-time
+a59e9a72-cd8c-416c-be18-a1fd78347717,Darlene Page,"['Human Resources', 'General Labour', 'Marketing', 'Branding', 'Sales']",['Sustainability'],one-time
+0f6eac07-9f6e-4629-b3f8-d22bd314682e,Mrs. Joyce Hunt,"['Photography, Video and Sound', 'Sales', 'Sports Coaching']",['Environment'],ongoing
+585f9c2f-f94e-4813-87fd-e68d7fadb00b,Robert Diaz,"['Management', 'Human Resources', 'Accounting', 'Public Relations']","['Gender Equality', 'Health']",ongoing
+0e5ab2cb-f93d-48c1-a5f8-27c544ce164d,Natalie Vasquez,"['Human Resources', 'Data Analysis', 'Caregiving']","['Community Development', 'Poverty']",ongoing
+0c7563fa-9620-43af-b68a-8edf5dd57040,Ashley Hawkins,"['Human Resources', 'Graphic Design']","['Community Development', 'Climate', 'Rural Development']",ongoing
+8c561596-3511-45af-9f3c-190478bcd6eb,Matthew Hood,"['Marketing', 'Animal Care/Handling']","['Homelessness', 'Youth Empowerment']",one-time
+23d59cd1-4a69-4dec-a6b0-891c674a7d12,Cynthia Allen,"['Cooking/Food Preparation', 'Teaching/Tutoring', 'Artificial Intelligence']","['Wildlife Conservation', 'Homelessness', 'Disaster Relief']",one-time
+0e6972d5-e046-4d88-9644-69c25b014a02,George Smith,"['Digital Marketing', 'Leadership', 'Talent Recruitment', 'Fundraising']",['Environment'],ongoing
+8524dc9c-5395-4d0a-b272-a3ea0fbf3921,Deanna Scott,"['Public Relations', 'First Aid/Medical', 'Fundraising', 'Music / Arts', 'Communications']",['Environment'],ongoing
+1495c310-9299-4f07-952f-5ef3291682f3,Michael Rogers,"['Crisis Management', 'Management', 'Strategy Consulting']","['Rural Development', 'Animals']",ongoing
+4ae3b62a-ff64-4bcc-a421-0ad69092617d,Alicia Contreras,"['Social Media', 'Counseling/Mental Health Support', 'Caregiving', 'Event Planning', 'Gardening/Agriculture']",['Gender Equality'],ongoing
+39e95b91-66de-44a3-9ae1-8b0e603a3eb6,Desiree Lewis,"['First Aid/Medical', 'Search Engine Marketing', 'Data Analysis']","['Gender Equality', 'Gender Equality']",ongoing
+12c183f0-499c-45d3-8d16-0d741e662d46,Shannon Reyes,"['Cooking/Food Preparation', 'Branding', 'Search Engine Marketing', 'Photography, Video and Sound', 'Digital Marketing']","['Wildlife Conservation', 'Health']",one-time
+e5a5a1c2-b786-451b-994a-ee0ee3a2cfdd,Sarah Grimes,"['Engineering', 'Training', 'Data Analysis']","['Refugee Support', 'Youth Empowerment', 'Poverty']",one-time
+ff599a1a-211f-44c0-b707-29738f0067cd,Victoria Cain,"['Sales', 'Information Technology', 'Counseling/Mental Health Support', 'Marketing', 'Research']",['Wildlife Conservation'],ongoing
+1c8568c9-5288-411d-a00e-b1cd086a385e,Casey Hill,"['Strategy Consulting', 'Sports Coaching', 'Public Relations', 'Branding', 'Communications']","['Sustainability', 'Disability Support', 'Water & Sanitation']",ongoing
+954132c3-21f5-4a38-879a-bb6ff80337e1,Ronald Anderson,"['Counseling/Mental Health Support', 'Gardening/Agriculture']","['Homelessness', 'Refugee Support']",ongoing
+44d22466-d703-43a8-807a-ba6b80ae31e4,Walter Lopez,"['Training', 'Entrepreneurship', 'Music / Arts', 'Research', 'Gardening/Agriculture']","['Poverty', 'Climate', 'Community Development']",one-time
+94523d94-b2d9-44f5-bc11-c90c68a1c78c,Nicole Hill,"['Artificial Intelligence', 'Event Planning', 'General Labour', 'Entrepreneurship']","['Sustainability', 'Sports & Recreation', 'Sustainability']",ongoing
+68a27aee-32f7-47cc-924e-db411021df8d,Philip Mann,"['Caregiving', 'Management', 'Accounting', 'Communications']",['Youth Empowerment'],one-time
+cb47f838-5e95-44e8-a808-6b58d317e24c,Carol Smith,"['Writing', 'Crisis Management', 'Project Management', 'Engineering']","['Peace and Justice', 'Mental Health', 'Disability Support']",ongoing
+10147c8b-3b9f-4744-84ee-ac239e2542d5,Charles Gallagher,"['Management', 'Marketing', 'Animal Care/Handling', 'Human Resources', 'Organizational Design']","['Animals', 'Disability Support', 'Health']",ongoing
+dc820d3f-1b0e-4a91-b898-ec883e7b43cf,Bryce Stone,"['Information Technology', 'Teaching/Tutoring', 'First Aid/Medical', 'Graphic Design', 'Management']","['Gender Equality', 'Wildlife Conservation']",ongoing
+e58ca6c0-69ba-4f62-8b32-c3068e400c81,Henry Lewis,"['Public Relations', 'Entrepreneurship']","['Gender Equality', 'Community Development', 'Animals']",ongoing
+6675f4c5-e008-44cb-b65f-fb173cdc8b14,Jorge Williams,"['Project Management', 'Artificial Intelligence']","['Sports & Recreation', 'Elder Care', 'Mental Health']",one-time
+c2ede84f-12e3-4698-9d24-836d6bb32f17,Christopher Bauer,"['Social Media', 'Construction/Carpentry', 'Caregiving']","['Poverty', 'Elder Care']",ongoing
+ba450ddd-bb08-40ae-a772-5fa43cd583f1,Billy Stevens,"['Data Analysis', 'Sports Coaching', 'Legal Assistance']","['Sports & Recreation', 'Homelessness']",one-time
+faf69e45-cfa2-4ad9-a80b-81a578d1f6e1,Jill Thornton,"['Counseling/Mental Health Support', 'Engineering', 'Caregiving']","['Wildlife Conservation', 'Animals']",one-time
+9068196e-bca0-4a63-8bb5-7ae084bbe7d4,Carolyn Clements,"['Sales', 'Fundraising', 'Cooking/Food Preparation', 'Management']","['Education', 'Disaster Relief', 'Health']",ongoing
+532eb0f6-8c82-4171-91af-50c0df142a2c,Chloe Martinez,"['Organizational Design', 'Communications', 'Legal Assistance', 'Leadership', 'Teaching/Tutoring']","['Education', 'Gender Equality', 'Rural Development']",ongoing
+c2c3bd33-d289-46e4-b43a-d76d5e8f65b1,Rebecca Hill,"['Engineering', 'Organizational Design', 'Graphic Design', 'Crisis Management', 'General Labour']",['Rural Development'],ongoing
+860e9f2f-c594-4335-9069-a507c1433b5f,Andrew Simpson,"['Project Management', 'Strategy Consulting']","['Rural Development', 'Community Development']",one-time
+2812278b-9b52-4e17-9cb6-ed47558ab2ae,Tina Ward,"['Data Analysis', 'Music / Arts']","['Food Security', 'Disability Support', 'Mental Health']",ongoing
+327edf37-160d-4124-b9cc-12038128b546,Amber Williams,"['Cooking/Food Preparation', 'Photography, Video and Sound', 'Caregiving']",['Human Rights'],ongoing
+7d155ca3-72cb-4ba5-b5a9-fe0876c9676b,Jasmine Johnson DVM,"['Construction/Carpentry', 'Artificial Intelligence', 'Leadership']","['Sports & Recreation', 'Disability Support']",one-time
+8e232162-5822-4701-8881-6248c9a5d993,Robert Lopez,"['General Labour', 'Finance', 'Graphic Design', 'Accounting', 'Leadership']",['Gender Equality'],one-time
+cde0ee25-8e1c-4c2c-b316-2909469b6361,Elijah Hood,"['Animal Care/Handling', 'Project Management', 'Leadership', 'Sales', 'Counseling/Mental Health Support']","['Homelessness', 'Disaster Relief']",one-time
+28576264-d228-48a2-b3a1-ea0e8df8e6f4,Gary Aguilar,"['Web Development', 'Marketing']",['Refugee Support'],ongoing
+d1b1aee7-9799-4380-bed7-dd24bdcc1681,Leroy Hammond,"['Artificial Intelligence', 'Crisis Management', 'Cooking/Food Preparation', 'Leadership']","['Elder Care', 'Mental Health', 'Community Development']",one-time
+e46c71cc-0abf-44f8-b8ec-357307fbbf39,James Dunn,"['Training', 'Entrepreneurship', 'Translation/Interpretation', 'Counseling/Mental Health Support']","['Environment', 'Education', 'Human Rights']",one-time
+e6065589-f67e-4d1a-a186-34aab1197c7f,Kristine Rodriguez,"['Public Relations', 'Entrepreneurship', 'Counseling/Mental Health Support']","['Wildlife Conservation', 'Health']",one-time
+482e4945-a85d-44c3-8a51-5c5cac7e5439,Eric Foster,"['Branding', 'Information Technology']","['Peace and Justice', 'Refugee Support', 'Water & Sanitation']",ongoing
+fbe387c0-b797-4daa-be98-eada7f486731,Todd Brooks,"['Artificial Intelligence', 'General Labour', 'Strategy Consulting', 'Information Technology', 'Finance']","['Water & Sanitation', 'Health', 'Poverty']",ongoing
+8becef1f-033f-488d-9e57-844d34b8bc7a,Tina Neal,"['Search Engine Marketing', 'Sales', 'Marketing']","['Rural Development', 'Refugee Support']",ongoing
+fbccee4d-e54a-4cda-81e5-057aa918a3ad,Rachael Bennett,"['Strategy Consulting', 'Animal Care/Handling']",['Mental Health'],ongoing
+020c1040-56cb-41c9-96de-e8883db5d41d,Donald Clark,"['Research', 'Strategy Consulting', 'Branding']",['Sports & Recreation'],ongoing
+d3418518-d7b0-4af5-b25b-7ba7dd412508,Jenna Brown,"['Leadership', 'Talent Recruitment', 'Cooking/Food Preparation', 'Sports Coaching', 'Digital Marketing']","['Elder Care', 'Human Rights', 'Homelessness']",ongoing
+25d74113-0f6e-4081-b4b0-b5e3bf28dd9f,Julie Martinez,"['Writing', 'Mentoring']","['Climate', 'Environment', 'Water & Sanitation']",ongoing
+e105f567-630b-4c2b-b830-2677f51022d4,Henry Casey,"['Search Engine Marketing', 'Engineering', 'Accounting', 'Translation/Interpretation', 'Human Resources']","['Peace and Justice', 'Peace and Justice', 'Sports & Recreation']",ongoing
+b6b0e00f-7d2b-4914-8650-d01db0fd7b8f,Elizabeth Stokes,"['Information Technology', 'Caregiving', 'Leadership', 'Digital Marketing', 'Search Engine Marketing']","['Climate', 'Gender Equality']",one-time
+f2371a00-c1dc-4cea-a01d-12e90f422a22,Gabriel Barker,"['Social Media', 'Project Management', 'Finance', 'Entrepreneurship', 'Management']","['Refugee Support', 'Peace and Justice', 'Animals']",one-time
+b2fdab03-2df8-4e89-8019-aa037fbd0c0f,Johnathan Mendoza,"['Crisis Management', 'Accounting', 'Caregiving', 'Database Administration', 'Research']",['Disaster Relief'],ongoing
+20d64f1c-5880-4b9b-a971-accc104f5804,Evan Carlson,"['Human Resources', 'Event Planning', 'Music / Arts', 'Communications']",['Disaster Relief'],ongoing
+06e2bb83-583d-4fe7-90d1-ec7ec98eaefa,Catherine Hamilton,"['Finance', 'Writing', 'Sports Coaching']","['Sustainability', 'Wildlife Conservation']",one-time
+24f33c9a-ec01-4ee7-8909-932c5488ed49,Claudia Thompson,"['Sales', 'Management']",['Human Rights'],one-time
+3f8b963f-5890-4ef3-bf09-15335f4ebf65,Vanessa Pope,"['Strategy Consulting', 'Engineering']",['Literacy'],ongoing
+7898b0f6-e53e-4f28-ad0b-411285fb0140,Jennifer Wilkerson,"['Research', 'Social Media']",['Animals'],ongoing
+dade40f6-09af-45bd-9e49-df26586a6604,Jose Ryan,"['First Aid/Medical', 'Fundraising', 'Web Development']","['Water & Sanitation', 'Climate']",one-time
+8724fae4-c20d-445d-b574-b514a7eadf42,Jennifer Hernandez,"['Music / Arts', 'Public Relations', 'Strategy Consulting', 'Photography, Video and Sound']",['Community Development'],one-time
+448bd8b6-ec73-4826-8209-a46b7d2388b1,Sarah Santos,"['General Labour', 'Event Planning']",['Climate'],ongoing
+a5041324-dafe-4d2b-9851-aa25a3418db4,Theresa Williams,"['Sports Coaching', 'Talent Recruitment', 'Animal Care/Handling']","['Health', 'Sustainability', 'Peace and Justice']",one-time
+dcf6e6a0-9e2c-4a5c-9a80-d48f02f16a43,Amanda Payne,"['Strategy Consulting', 'Organizational Design']","['Climate', 'Wildlife Conservation', 'Homelessness']",ongoing
+a7a79dec-feec-4bae-b9e1-1c69e603d647,Paul Johnson,"['Strategy Consulting', 'Branding', 'Digital Marketing', 'Event Planning']",['Human Rights'],one-time
+a8c933c4-b78f-4fc3-bd70-8a450a9efc51,Ashley Jones,"['Research', 'Business Development', 'Legal Assistance', 'Public Relations']",['Poverty'],one-time
+63bec02e-f30d-44ca-a5ed-b9e598d2ebb4,Alan Johnston,"['Marketing', 'Event Planning', 'Finance', 'Branding', 'Leadership']","['Wildlife Conservation', 'Community Development']",one-time
+e1bff3ab-9e90-4e18-b565-f9894372e5f8,Nicholas Newton,"['Teaching/Tutoring', 'Accounting']","['Literacy', 'Gender Equality']",one-time
+77bcb0f4-595d-4199-9bb4-7756996d9e07,Andrew Dixon,"['Music / Arts', 'Training', 'Project Management', 'Data Analysis', 'First Aid/Medical']",['Homelessness'],one-time
+c8229f63-a7a6-48e4-b9f2-d11ff1378f9b,Destiny Jackson,"['Accounting', 'Communications']",['Refugee Support'],one-time
+36cfab09-a544-49c7-9c87-a550dd8bba63,Amanda Mendoza,"['Mentoring', 'Marketing', 'Sports Coaching', 'Sales', 'Animal Care/Handling']","['Arts & Culture', 'Water & Sanitation']",ongoing
+742120be-b3a5-4725-9214-2664f38be09d,Shelia Garrett,"['Digital Marketing', 'Human Resources', 'Public Relations']",['Climate'],one-time
+3283c1f1-a68c-40c7-9b20-b40337058f18,Patricia Bryant,"['Writing', 'Engineering', 'Sports Coaching', 'Event Planning']","['Disability Support', 'Sports & Recreation', 'Climate']",ongoing
+96a687e4-aa27-4570-a655-90c157a00087,Lauren Johnson,"['Translation/Interpretation', 'Branding', 'Finance', 'Human Resources', 'Caregiving']",['Water & Sanitation'],ongoing
+5ea04821-5321-4296-b4d7-7bca88be7ab8,Regina Jordan,"['Public Relations', 'Legal Assistance']","['Rural Development', 'Sustainability', 'Wildlife Conservation']",one-time
+722bc434-3e67-46fe-9987-d0b51e1bd202,Melissa Davis,"['Sales', 'Strategy Consulting']","['Community Development', 'Animals', 'Disaster Relief']",ongoing
+e5f77f43-ec45-4441-b6d0-4e6b57640aab,Amber Burns,"['Artificial Intelligence', 'Music / Arts', 'Strategy Consulting', 'Digital Marketing']","['Health', 'Community Development', 'Youth Empowerment']",one-time
+38d3c153-982c-42b8-82e2-f13abca4a719,Christopher Khan,"['Digital Marketing', 'Teaching/Tutoring', 'Fundraising', 'Communications', 'Sales']","['Gender Equality', 'Sports & Recreation', 'Climate']",ongoing
+7088fc37-b8a9-454b-8af5-ee6b3531814b,Christian Roberts,"['Finance', 'Leadership', 'Cooking/Food Preparation', 'Artificial Intelligence']","['Peace and Justice', 'Disaster Relief']",ongoing
+27ff3521-02fb-4e87-91ec-884892d69933,Lisa Jones,"['Cooking/Food Preparation', 'Project Management']","['Youth Empowerment', 'Community Development', 'Elder Care']",one-time
+ecf337ab-210e-4a7f-a282-dfeed3927960,Bryan Rodriguez,"['Branding', 'Entrepreneurship']","['Arts & Culture', 'Health']",ongoing
+ecf54c6a-a16d-4c5c-8e10-b20b18bb04f4,Amanda Mcconnell,"['Entrepreneurship', 'Construction/Carpentry', 'Sales']","['Disability Support', 'Sports & Recreation', 'Human Rights']",one-time
+c24f016c-a89f-4177-bf2b-033ee86dca04,Jennifer Ramirez,"['Animal Care/Handling', 'Translation/Interpretation', 'Search Engine Marketing']","['Gender Equality', 'Climate']",ongoing
+c3c95e8d-66bc-4c4a-bf5c-39516a03d020,Christina Monroe,"['Data Analysis', 'Web Development']","['Community Development', 'Arts & Culture', 'Homelessness']",one-time
+1bba91bf-be1e-4df7-9281-578777eacfe3,Theodore Campbell,"['Public Relations', 'Search Engine Marketing', 'Human Resources', 'Construction/Carpentry']","['Peace and Justice', 'Animals']",ongoing
+13b5ef78-0247-4319-9e21-b07c52b8298e,Dr. Megan Christensen,"['Cooking/Food Preparation', 'Public Relations', 'General Labour', 'Branding']","['Education', 'Health']",ongoing
+acd846bf-29f1-46b7-a84b-281ae6488fc9,Travis Carroll,"['Translation/Interpretation', 'Training', 'Branding']",['Youth Empowerment'],one-time
+576b9b1f-a6e2-4955-af05-f99289cf2495,Timothy Franco,"['Web Development', 'Training']","['Human Rights', 'Sports & Recreation']",one-time
+98f4790d-1994-4887-8162-f7b2e2c2462e,Alexis Gilmore,"['Legal Assistance', 'Photography, Video and Sound']","['Gender Equality', 'Wildlife Conservation', 'Food Security']",one-time
+e93d6e13-06ec-4464-b0d1-5974171c8d99,Frank Moss,"['Animal Care/Handling', 'Leadership', 'Finance']",['Education'],ongoing
+41154987-1e47-4dfb-82cf-4ec63bd9fb81,Gary Howell,"['Web Development', 'Teaching/Tutoring']","['Climate', 'Water & Sanitation']",ongoing
+267d9b19-d518-479d-9039-fc909e90dcb3,Michael Stewart,"['Engineering', 'Management']","['Peace and Justice', 'Disability Support', 'Sports & Recreation']",ongoing
+b32899cf-2690-4253-bd6d-16431f9ddb5c,Toni Davis,"['Caregiving', 'Legal Assistance']",['Climate'],one-time
+0f3d8d89-e88e-4c18-9a09-31fc43020974,Ellen Ward,"['Search Engine Marketing', 'Writing', 'Research', 'Counseling/Mental Health Support']","['Food Security', 'Elder Care']",one-time
+a18c81f7-8415-4114-b4d7-19a8571cbe7f,Brooke Cardenas,"['Engineering', 'Management', 'Talent Recruitment']",['Education'],one-time
+4b7f9fbb-ba3b-4c9c-882e-cad67d0f3825,Elizabeth Orr,"['Search Engine Marketing', 'Animal Care/Handling', 'Organizational Design', 'Training', 'Graphic Design']",['Peace and Justice'],ongoing
+752163b2-dc04-440f-a481-48670572a9ee,Abigail Barrett,"['Communications', 'Organizational Design', 'Human Resources', 'Artificial Intelligence', 'Project Management']","['Food Security', 'Water & Sanitation']",one-time
+0e4f1f51-aa01-49a1-98af-18925e015f0f,Derek Johnson,"['Talent Recruitment', 'Human Resources', 'Sales', 'Branding']","['Education', 'Homelessness']",one-time
+9ac02fd1-952f-471a-b30b-79dc57869c98,Scott Cole,"['Communications', 'Data Analysis', 'Business Development', 'Writing']","['Sustainability', 'Poverty']",one-time
+bb7d77a2-06e9-46dc-b4fb-e21a8d11425e,Barbara Lynch,"['Management', 'Strategy Consulting', 'Organizational Design', 'Accounting', 'Finance']",['Community Development'],one-time
+b372b055-cae3-4616-a23f-1d9101900355,Gail Hart,"['Music / Arts', 'Project Management', 'Sports Coaching', 'Event Planning', 'Human Resources']","['Education', 'Refugee Support', 'Environment']",one-time
+4f3c0d5a-894b-4b41-b997-25e1fc577e46,Michael Harris,"['Database Administration', 'Event Planning']","['Animals', 'Disability Support']",one-time
+0a80f1ba-c6fe-4d92-9279-927ee4968c69,Joseph Smith,"['Entrepreneurship', 'Crisis Management']",['Gender Equality'],one-time
+5defa910-a754-4cc8-a884-92174857c32e,Daniel Black,"['Translation/Interpretation', 'Writing', 'Leadership', 'Business Development', 'Photography, Video and Sound']","['Refugee Support', 'Human Rights', 'Disaster Relief']",ongoing
+5d52593d-ea2d-4116-91dd-bbe7d2958858,Charles Price,"['Digital Marketing', 'Counseling/Mental Health Support', 'Talent Recruitment']",['Education'],one-time
+2940959b-c123-4c42-b160-4185f10ab524,Samantha Miller,"['Leadership', 'Animal Care/Handling', 'Construction/Carpentry', 'First Aid/Medical']",['Sports & Recreation'],one-time
+954d449a-db8e-48c4-8c81-49c9f9384e1f,Felicia Roman,"['Strategy Consulting', 'Animal Care/Handling', 'Database Administration', 'Event Planning', 'Teaching/Tutoring']",['Environment'],one-time
+cfa693d3-1d35-4440-9924-205c7dff53b9,Mallory Flores,"['First Aid/Medical', 'Training', 'Leadership', 'Graphic Design']","['Homelessness', 'Mental Health', 'Gender Equality']",ongoing
+274e87b3-c204-47aa-8df0-3015f0360a6a,Randy Mccarthy,"['Business Development', 'Search Engine Marketing', 'Gardening/Agriculture']",['Environment'],one-time
+0280060b-d712-4103-ab6c-1d86d7805b4d,Bryan Stevens,"['Finance', 'First Aid/Medical', 'Teaching/Tutoring', 'Graphic Design']","['Youth Empowerment', 'Elder Care', 'Disaster Relief']",one-time
+b1202dd5-e0aa-4689-acfa-c8f5b8727077,Diana Reeves,"['Digital Marketing', 'Training', 'Finance']",['Elder Care'],ongoing
+26d1aeaf-c998-4528-8453-8b14af63633c,Robert White,"['Data Analysis', 'Branding', 'Engineering']","['Health', 'Wildlife Conservation']",ongoing
+3545833d-1606-4e0c-8ec3-1d889e56711f,Grace Ford,"['Sales', 'Research']","['Refugee Support', 'Refugee Support']",one-time
+dcf526e4-3d69-4308-b448-e30a356892a0,Sarah Obrien,"['Leadership', 'Training', 'Public Relations']",['Refugee Support'],ongoing
+ddd35fc6-435e-4131-aaea-8d30c2d26ce7,Spencer Davis,"['Finance', 'Web Development']","['Arts & Culture', 'Elder Care', 'Animals']",ongoing
+30125132-453c-4362-8b76-d57149fac9fa,Jacob Montgomery,"['General Labour', 'Database Administration', 'Strategy Consulting', 'Social Media']","['Animals', 'Disaster Relief', 'Gender Equality']",one-time
+9f42e52d-ee07-4198-a5e4-644eb7dad5e5,Kimberly Fischer,"['Engineering', 'Sales', 'Talent Recruitment']",['Animals'],ongoing
+7dd6eaf3-05c7-44e4-8c86-6ed835c35aa1,Derek Miller,"['Sales', 'Legal Assistance', 'Writing', 'Engineering']",['Climate'],ongoing
+c1d5a513-ffda-40fb-bfda-2ab02dcae164,Bradley Bell,"['Strategy Consulting', 'Artificial Intelligence', 'Translation/Interpretation', 'Caregiving']","['Food Security', 'Literacy', 'Sports & Recreation']",ongoing
+1c994339-45b9-4bf1-9025-19f06d9fe64b,Karen Graves,"['Web Development', 'Legal Assistance', 'Engineering', 'Data Analysis']","['Disaster Relief', 'Food Security']",ongoing
+6cb8f45f-881b-4081-a064-4e9daa8b6aba,Zachary Bowman,"['Translation/Interpretation', 'Accounting', 'Research']","['Disability Support', 'Homelessness', 'Youth Empowerment']",one-time
+91865e5d-3591-4e56-8194-ec1e71feb8f8,Katherine Miller,"['General Labour', 'Web Development', 'Sports Coaching', 'Cooking/Food Preparation']",['Disaster Relief'],ongoing
+d9d91144-a61c-4557-9996-e61d554f223e,Crystal Sanchez,"['Fundraising', 'Branding', 'Graphic Design', 'Search Engine Marketing']",['Disability Support'],one-time
+4fb4d11a-c1e1-4027-a306-835078f8fe10,Dylan Rush,"['Counseling/Mental Health Support', 'Accounting', 'Communications', 'Information Technology']",['Water & Sanitation'],one-time
+c2818649-840e-4912-888e-bcc634f9af04,Mark Massey,"['Management', 'Translation/Interpretation', 'Accounting', 'Finance']","['Health', 'Peace and Justice']",ongoing
+adc22105-4590-482b-98d0-5223c3815056,Amber Garcia,"['Leadership', 'Photography, Video and Sound', 'Graphic Design', 'Training', 'Management']","['Disaster Relief', 'Refugee Support']",one-time
+9e8b9757-6409-4b94-81b7-cf8c10ecc185,Catherine Ferguson,"['Fundraising', 'Entrepreneurship', 'Marketing', 'Business Development', 'Search Engine Marketing']","['Disaster Relief', 'Community Development']",one-time
+2e7287bf-b2d1-47cb-b9e5-0c82e87a2c58,Melanie Craig,"['Photography, Video and Sound', 'Artificial Intelligence', 'Translation/Interpretation']",['Gender Equality'],one-time
+41571c5f-e4b3-4970-a312-5dc92677a0b0,Miranda Smith,"['Sales', 'Business Development', 'Caregiving', 'Event Planning', 'Artificial Intelligence']","['Gender Equality', 'Human Rights', 'Disaster Relief']",one-time
+670a5738-8c91-4b59-9d2a-e7ca30980caa,Derrick Simmons,"['Information Technology', 'Database Administration', 'Animal Care/Handling', 'Research']","['Community Development', 'Wildlife Conservation', 'Poverty']",ongoing
+8eb3d158-a0df-4434-9501-0fb765c0fe8f,Allison Day,"['Public Relations', 'Branding', 'Management', 'Finance']","['Sustainability', 'Refugee Support']",ongoing
+478613f7-aaed-4a4d-8df2-c9d7b2fda8e1,Samuel Holmes,"['Music / Arts', 'Accounting']","['Disability Support', 'Climate']",ongoing
+7a159734-20b1-4809-91c4-1fc0c0d5ce3c,Melissa Owens,"['Database Administration', 'Management', 'Business Development', 'Information Technology', 'Artificial Intelligence']","['Sustainability', 'Food Security', 'Climate']",ongoing
+f0d89e96-f006-454e-af1a-f4d17894556b,Jacob Bruce,"['Writing', 'First Aid/Medical', 'Leadership', 'Legal Assistance']","['Community Development', 'Climate']",ongoing
+cd27bfb8-7f21-4950-9535-5a3bf78f5f98,Gary Cook,"['Photography, Video and Sound', 'Music / Arts', 'Data Analysis', 'Counseling/Mental Health Support']",['Disaster Relief'],ongoing
+3c8447b7-bd22-41b5-9d4c-5a1e0dc0991f,Dean Mccormick,"['Communications', 'Web Development', 'Digital Marketing', 'Cooking/Food Preparation', 'Finance']",['Peace and Justice'],one-time
+fab3778d-6a7c-42fe-86f0-d1036b9a3c77,Charles Boone,"['Training', 'Animal Care/Handling', 'Engineering', 'Web Development']","['Climate', 'Arts & Culture', 'Homelessness']",ongoing
+ba5db992-8db8-4ea0-a5a2-d4a2a5937a4f,Carla Wood,"['Cooking/Food Preparation', 'Branding', 'First Aid/Medical', 'Public Relations', 'Human Resources']","['Poverty', 'Water & Sanitation']",one-time
+64ae5ead-919a-4310-8489-557d8aff8f13,Terry Rivera,"['Organizational Design', 'Counseling/Mental Health Support', 'Data Analysis']",['Mental Health'],one-time
+24b8c963-d6fb-4361-9962-c74e5da679b5,Ricky Matthews,"['Entrepreneurship', 'Caregiving', 'Human Resources']","['Education', 'Human Rights', 'Education']",one-time
+d341bd71-1b9f-43b4-84f0-d3fb222c875a,Carolyn Butler,"['Search Engine Marketing', 'Translation/Interpretation', 'Fundraising', 'Human Resources']","['Rural Development', 'Poverty']",ongoing
+683da1d9-c118-4eed-96e7-01ae70e733bc,Regina Kelley,"['Digital Marketing', 'Teaching/Tutoring', 'Crisis Management', 'Accounting']","['Poverty', 'Rural Development', 'Refugee Support']",ongoing
+9c876d1b-dd4e-4ec7-b306-08b1de7ccfe1,Christine Larson,"['Talent Recruitment', 'Cooking/Food Preparation', 'Engineering', 'Management', 'Marketing']","['Community Development', 'Health', 'Human Rights']",ongoing
+ee45ab6d-763f-4d43-8068-15835cc90649,Kelly Watts,"['Cooking/Food Preparation', 'Gardening/Agriculture', 'First Aid/Medical', 'Entrepreneurship', 'Data Analysis']","['Homelessness', 'Homelessness']",one-time
+384b4bc0-6f31-4474-9d33-8f86379aa986,Sherry Miller,"['Entrepreneurship', 'Writing', 'Social Media', 'Research', 'Branding']",['Rural Development'],ongoing
+d284f2cd-b1de-423c-8318-834ef1eb8ef7,Adam Graham,"['Business Development', 'Social Media', 'Public Relations', 'Digital Marketing']","['Environment', 'Water & Sanitation']",one-time
+5708e756-9d8f-4477-8713-5bf38a6c48a1,Thomas Mercer,"['Public Relations', 'Counseling/Mental Health Support', 'Search Engine Marketing']","['Elder Care', 'Wildlife Conservation']",ongoing
+a431e3a7-b1d1-4e54-884a-9d4b04649c61,Heather May,"['Database Administration', 'Counseling/Mental Health Support']",['Rural Development'],ongoing
+7c8a8534-b582-4cfc-9d93-d62bd36dfec8,James Marquez,"['Teaching/Tutoring', 'Music / Arts', 'Finance', 'Mentoring', 'Artificial Intelligence']",['Wildlife Conservation'],ongoing
+ec072cee-6c60-47a6-a518-48ee2bd9f212,Christopher Lloyd,"['Strategy Consulting', 'Teaching/Tutoring', 'Cooking/Food Preparation', 'Business Development', 'Data Analysis']",['Water & Sanitation'],one-time
+3425c907-4398-4f71-8d07-8ed09910aa72,Kathleen Campbell,"['Entrepreneurship', 'Crisis Management', 'Finance']","['Arts & Culture', 'Water & Sanitation']",one-time
+f4838b54-86f5-4873-b798-83929dbb188f,Matthew Massey,"['Crisis Management', 'Mentoring', 'Writing', 'Sports Coaching']",['Environment'],one-time
+32590277-f10c-4dad-9553-78090ff7a748,Holly Kim,"['Leadership', 'Gardening/Agriculture', 'Counseling/Mental Health Support', 'Data Analysis']","['Elder Care', 'Refugee Support']",ongoing
+2c54367e-40bc-4961-a2b6-07b7de5b2104,Rhonda Lopez,"['Communications', 'Research', 'Human Resources']","['Health', 'Animals']",ongoing
+a6e23e74-2339-4a27-ba32-d60126b3d291,Lori Sanchez,"['Cooking/Food Preparation', 'Information Technology', 'Web Development']","['Arts & Culture', 'Elder Care', 'Sustainability']",one-time
+bfd13a03-d5cb-4a5e-8212-8716cc9d2ed4,Alexis Cobb,"['Mentoring', 'Business Development', 'Project Management', 'Accounting', 'First Aid/Medical']",['Environment'],one-time
+86c12f95-183c-45c9-b01b-62ef17e49634,Bryan Barnes,"['Web Development', 'Communications']","['Rural Development', 'Food Security', 'Water & Sanitation']",ongoing
+e1904ce7-a324-4e47-a614-b96b2f8aae8d,David Knight,"['Graphic Design', 'Crisis Management', 'Communications', 'Information Technology', 'Public Relations']","['Human Rights', 'Mental Health', 'Rural Development']",ongoing
+278a4a5b-3bc7-40ab-b2e2-c5b5425972b5,Brian Parks,"['Accounting', 'Mentoring']","['Refugee Support', 'Health', 'Poverty']",ongoing
+0586f1ae-a886-4a4a-90ce-043265004dba,Patricia Shepherd,"['First Aid/Medical', 'Fundraising']","['Food Security', 'Environment']",ongoing
+4f2c20ae-19f3-49d9-95d5-1df02ed9e111,John Richardson,"['Event Planning', 'Sales', 'Public Relations', 'Database Administration']",['Environment'],one-time
+83b41394-8986-498b-9e7c-41b74714712f,Kayla Hines,"['Legal Assistance', 'Search Engine Marketing', 'Project Management', 'Strategy Consulting', 'Translation/Interpretation']",['Arts & Culture'],ongoing
+d93e1744-fc12-47a5-ac91-d2cc1e5c1655,Kayla Wilkinson,"['Animal Care/Handling', 'Writing', 'Photography, Video and Sound', 'Entrepreneurship']","['Food Security', 'Water & Sanitation', 'Refugee Support']",one-time
+7393699c-d225-4b21-83e6-afa0437b93ee,Patrick Cain,"['Project Management', 'Training', 'Sports Coaching']","['Gender Equality', 'Sustainability']",ongoing
+3eafc51d-1e7d-43ca-b226-94046119b27c,Trevor Williams,"['Artificial Intelligence', 'Legal Assistance', 'Construction/Carpentry', 'Data Analysis']","['Mental Health', 'Community Development']",ongoing
+245fbfc5-c41c-400d-a855-8f2881bd1d5f,Kimberly Randolph MD,"['Translation/Interpretation', 'Construction/Carpentry', 'Data Analysis', 'Project Management']","['Disability Support', 'Sports & Recreation']",one-time
